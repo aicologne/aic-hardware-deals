@@ -1,6 +1,6 @@
 # Facebook Marketplace — watchlist
 
-_Generated 2026-12-01 23:27 UTC · links pasted from your own browsing · deep links only — no scraping._
+_Generated 2026-12-03 04:36 UTC · links pasted from your own browsing · deep links only — no scraping._
 
 ## Searches you're tracking
 
