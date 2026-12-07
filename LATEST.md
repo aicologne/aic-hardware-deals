@@ -1,31 +1,31 @@
 # 🛒 eBay.de Used Hardware — Price Report
 
-_Generated 2026-12-06 14:11 UTC · 709 items across 29 categories · marketplace EBAY_DE · used · EUR · index **+2,4 %**_
+_Generated 2026-12-07 16:40 UTC · 712 items across 29 categories · marketplace EBAY_DE · used · EUR · index **+2,2 %**_
 
 **Market context (2026):** the DRAM/GDDR shortage keeps used prices elevated. Used RTX 3090s ask €1000–1500 on eBay.de; DDR5 German retail is ~4.2–4.5× its July-2025 level; DDR4 RDIMM shops ask €219–230 for 32 GB while private sellers still move pre-shortage stock at €60–120. Note the new-price anchors: a BOSGAME M5 (Strix Halo, 128 GB) costs €1581–1700 new — used Strix Halo above that is not a deal. Verify everything live — prices move weekly.
 
 ## 🎯 Shortlist — ranked by expected margin
 
-Expected margin = resale estimate × (1 − 13 % fee) − asking, weighted by **market churn** — the share of that category's tracked listings that left the market (market churn 79% overall). Resale estimates are **asking medians** — the sold-price anchors are off (repo Variable EBAY_SOLD_ANCHORS=1), so read these margins as asking-price ceilings, not money in hand.
+Expected margin = resale estimate × (1 − 13 % fee) − asking, weighted by **market churn** — the share of that category's tracked listings that left the market (market churn 80% overall). Resale estimates are **asking medians** — the sold-price anchors are off (repo Variable EBAY_SOLD_ANCHORS=1), so read these margins as asking-price ceilings, not money in hand.
 
 | # | Category | Price | Est. resale | Margin | Clears ≈ | Title | Note |
 |---|---|---|---|---|---|---|---|
-| 1 | Mac Studio Ultra | **€3.700,00** | €4.990,00 | **€641,30** | 72% | [Apple Mac Studio M2 Ultra 2023 \| 24C CPU \| 60C GPU \| 64 GB RAM \| 1 TB SSD](https://www.ebay.de/itm/960222357264?_skw=Mac+Studio+Ultra&hash=itemdf91b66710:g:kBgAAeSwPH1rBggj) | churn 72% of 36 tracked · est: asking median · was €4.367,16 on 2026-11-25 |
-| 2 | Mac Studio Ultra | **€3.806,81** | €4.990,00 | **€534,49** | 72% | [Apple Mac Studio 2022 M1 Ultra-Chip / 20C CPU / 48C GPU / 64GB / 1TB SSD](https://www.ebay.de/itm/296590641248?_skw=Mac+Studio+Ultra&hash=item450e2e0860:g:XCMAAOSwrslmojZV) | churn 72% of 36 tracked · est: asking median |
-| 3 | RTX 4080 Super | **€1.249,00** | €1.650,00 | **€186,50** | 71% | [MSI GeForce RTX 4080 Super Expert 16GB GDDR6X PCIe 4.0 HDMI&DP - Limited Edition](https://www.ebay.de/itm/257875132895?_skw=RTX+4080+Super&hash=item3c0a8e41df:g:QPwAAeSwqW5rCZIU) | churn 71% of 59 tracked · est: asking median · was €1.499,00 on 2026-11-27 |
-| 4 | RTX 4070 Ti Super | **€1.200,00** | €1.524,50 | **€126,32** | 83% | [Palit GeForce RTX 4070 Ti SUPER GamingPro 16GB](https://www.ebay.de/itm/920100676382?_skw=RTX+4070+Ti+Super&hash=itemd63a46231e:g:ATsAAeSwRbtq6c8i) | churn 83% of 42 tracked · est: asking median · was €1.300,00 on 2026-11-03 |
-| 5 | RTX 4080 Super | **€1.300,00** | €1.650,00 | **€135,50** | 71% | [GIGABYTE NVIDIA GeForce RTX 4080 SUPER 16GB GAMING OC 16G Grafikkarte](https://www.ebay.de/itm/336904144448?_skw=RTX+4080+Super&hash=item4e710d4640:g:OQQAAeSwu-1q3ggZ) | churn 71% of 59 tracked · est: asking median |
-| 6 | RTX 5070 16GB | **€1.269,00** | €1.589,00 | **€113,43** | 76% | [Gainward GeForce RTX 5070 Ti Phoenix-S NVIDIA 16 GB GDDR7](https://www.ebay.de/itm/327459944830?_skw=RTX+5070+16GB&hash=item4c3e22397e:g:c~gAAeSwU-tq-1IU) | churn 76% of 51 tracked · est: asking median · was €1.300,00 on 2026-11-17 |
-| 7 | RTX 5060 | **€750,00** | €962,08 | **€87,01** | 92% | [Gainward GeForce RTX 5060 Ti Ghost OC 16GB GDDR7 PCIe x16 HDMI/DP](https://www.ebay.de/itm/820440237715?_skw=RTX+5060+16GB&hash=itembf060c8693:g:xpEAAeSwauFrFAJ4) | churn 92% of 38 tracked · est: asking median |
-| 8 | RTX 5070 16GB | **€1.299,00** | €1.589,00 | **€83,43** | 76% | [GIGABYTE GeForce RTX 5070 Ti WINDFORCE OC SFF 16G Grafikkarte - 16GB GDDR7 2.1a](https://www.ebay.de/itm/257881033700?_skw=RTX+5070+16GB&hash=item3c0ae84be4:g:5CcAAeSwWrJrDzqy) | churn 76% of 51 tracked · est: asking median · was €1.333,00 on 2026-12-01 |
-| 9 | HP Z8 G4 Workstation | **€1.089,00** | €1.302,50 | **€44,17** | 94% | [24-Core HP Z840 Workstation 2x Intel Xeon E5-2678v3 RAM SSD AMD RX RTX Quadro](https://www.ebay.de/itm/264728950400?_skw=HP+Z8+G4&hash=item3da3133680:g:ZjgAAOSwUb9i0Xex) | churn 94% of 86 tracked · est: asking median · was €1.019,00 on 2026-10-04 |
-| 10 | Gaming PC mit RTX 3080 | **€1.199,99** | €1.500,00 | **€105,01** | 39% | [* ASUS ROG Strix GT15 G15CF Gaming PC * Win 11 i7-12700 32GB 1TB RTX 3080-10GB *](https://www.ebay.de/itm/327340158132?_skw=Gaming+PC+RTX+3080&hash=item4c36fe6cb4:g:sFUAAeSwjPFqmY65) | churn 39% of 79 tracked · est: asking median |
+| 1 | Mac Studio Ultra | **€3.700,00** | €4.711,44 | **€398,96** | 72% | [Apple Mac Studio M2 Ultra 2023 \| 24C CPU \| 60C GPU \| 64 GB RAM \| 1 TB SSD](https://www.ebay.de/itm/960222357264?_skw=Mac+Studio+Ultra&hash=itemdf91b66710:g:kBgAAeSwPH1rBggj) | churn 72% of 36 tracked · est: asking median · was €4.367,16 on 2026-11-25 |
+| 2 | Mac Studio Ultra | **€3.799,00** | €4.711,44 | **€299,96** | 72% | [Apple Mac Studio M2 Ultra 2023 \| 24C CPU \| 60C GPU \| 64 GB RAM \| 4 TB SSD MwSt.](https://www.ebay.de/itm/117560421732?_skw=Mac+Studio+Ultra&hash=item1b5f25ad64:g:WggAAeSwAUNq~xTI) | churn 72% of 36 tracked · est: asking median |
+| 3 | RTX 5070 16GB | **€1.272,31** | €1.649,00 | **€162,32** | 79% | [GIGABYTE GeForce RTX 5070 Ti WINDFORCE OC SFF 16G Grafikkarte - 16GB GDDR7 2.1a](https://www.ebay.de/itm/257881033700?_skw=RTX+5070+16GB&hash=item3c0ae84be4:g:5CcAAeSwWrJrDzqy) | churn 79% of 53 tracked · est: asking median · was €1.333,00 on 2026-12-01 |
+| 4 | RTX 5070 16GB | **€1.300,00** | €1.649,00 | **€134,63** | 79% | [MSI GeForce RTX 5070 Ti 16G VENTUS 3X OC 16GB GDDR7 Grafikkarte OVP + Zubehör](https://www.ebay.de/itm/377606352843?_skw=RTX+5070+16GB&hash=item57eb17afcb:g:qaoAAeSwdzJq44qF) | churn 79% of 53 tracked · est: asking median |
+| 5 | RTX 4080 Super | **€1.300,00** | €1.650,00 | **€135,50** | 73% | [GIGABYTE NVIDIA GeForce RTX 4080 SUPER 16GB GAMING OC 16G Grafikkarte](https://www.ebay.de/itm/336904144448?_skw=RTX+4080+Super&hash=item4e710d4640:g:OQQAAeSwu-1q3ggZ) | churn 73% of 59 tracked · est: asking median |
+| 6 | RTX 4070 Ti Super | **€1.200,00** | €1.499,00 | **€104,13** | 83% | [Palit GeForce RTX 4070 Ti SUPER GamingPro 16GB](https://www.ebay.de/itm/920100676382?_skw=RTX+4070+Ti+Super&hash=itemd63a46231e:g:ATsAAeSwRbtq6c8i) | churn 83% of 42 tracked · est: asking median · was €1.300,00 on 2026-11-03 |
+| 7 | HP Z8 G4 Workstation | **€1.089,00** | €1.305,00 | **€46,35** | 94% | [24-Core HP Z840 Workstation 2x Intel Xeon E5-2678v3 RAM SSD AMD RX RTX Quadro](https://www.ebay.de/itm/264728950400?_skw=HP+Z8+G4&hash=item3da3133680:g:ZjgAAOSwUb9i0Xex) | churn 94% of 88 tracked · est: asking median · was €1.019,00 on 2026-10-04 |
+| 8 | Lenovo ThinkStation P920 | **€1.999,00** | €2.350,00 | **€45,50** | 88% | [LENOVO P920 THINKSTATION 2x XEON Gold 6128 256GB NVIDIA P4000 CAD-WORKSTATION](https://www.ebay.de/itm/840009496505?_skw=ThinkStation+P920&hash=itemc39477b7b9:g:WTEAAeSwjKdqyzyk) | churn 88% of 41 tracked · est: asking median · was €2.500,00 on 2026-10-11 |
+| 9 | Lenovo ThinkStation P920 | **€1.999,00** | €2.350,00 | **€45,50** | 88% | [Lenovo p920 Thinkstation 2x CPU Xeon 6154/  128 GB RAM / 3,8 TB SSD Radeon W5700](https://www.ebay.de/itm/117443122431?_skw=ThinkStation+P920&hash=item1b5827d4ff:g:-N8AAeSwcdJqv5zF) | churn 88% of 41 tracked · est: asking median |
+| 10 | Gaming PC mit RTX 3080 | **€1.199,99** | €1.500,00 | **€105,01** | 38% | [* ASUS ROG Strix GT15 G15CF Gaming PC * Win 11 i7-12700 32GB 1TB RTX 3080-10GB *](https://www.ebay.de/itm/327340158132?_skw=Gaming+PC+RTX+3080&hash=item4c36fe6cb4:g:sFUAAeSwjPFqmY65) | churn 38% of 77 tracked · est: asking median |
 
-_593 of 709 listings have a negative expected margin at these estimates and are not listed; 4 categories are too thin (< 5 listings) to rank._
+_607 of 712 listings have a negative expected margin at these estimates and are not listed; 3 categories are too thin (< 5 listings) to rank._
 
 ## 🔥 Deal highlights — the raw buy-low flags
 
-Every listing at or within 15 % of its buy-low target (126 of 709 — the flag is broad by design; the ranked shortlist above is the actionable view):
+Every listing at or within 15 % of its buy-low target (127 of 712 — the flag is broad by design; the ranked shortlist above is the actionable view):
 
 | Category | Price | Net (−13 %) | Buy-low target | Title | Seller | Note |
 |---|---|---|---|---|---|---|
@@ -35,150 +35,151 @@ Every listing at or within 15 % of its buy-low target (126 of 709 — the flag i
 | DDR4 RDIMM 32GB | **€120,00** | €104,40 | €119,99 | [Samsung DDR4 32GB (2x16GB) PC4 2400T M393A2K40CB1-CRC4Q Server Arbeitsspeiche...](https://www.ebay.de/itm/168379524648?_skw=DDR4+RDIMM+32GB&hash=item273433a628:g:zn0AAeSwIDhqCE0u) | logihanns | 🔥 at/near buy-low target |
 | DDR4 RDIMM 32GB | **€125,00** | €108,75 | €119,99 | [32 GB (2x16 GB) SK hynix DDR4 2400MHz HMA42GR7AFR4N-UH 2Rx4 RDIMM ECC Server RAM](https://www.ebay.de/itm/336914641506?_skw=DDR4+RDIMM+32GB&hash=item4e71ad7262:g:cHYAAeSw6WBrBbY5) | gear_bulimia | 🔥 at/near buy-low target |
 | DDR4 RDIMM 32GB | **€125,00** | €108,75 | €119,99 | [32GB DDR4-2400 ECC REG RDIMM SK hynix HMA84GR7MFR4N-UH](https://www.ebay.de/itm/227635273837?_skw=DDR4+RDIMM+32GB&hash=item35001ea06d:g:-U8AAeSwS8prCa9e) | darkwing_duck4 | was €139,00 on 2026-11-28 |
-| DDR4 RDIMM 32GB | **€125,00** | €108,75 | €119,99 | [HP Server RAM Samsung M393A4K40CB2-CVFBY 32GB 2Rx4 PC4 DDR4 ECC HPE P03052-91](https://www.ebay.de/itm/206744047789?_skw=DDR4+RDIMM+32GB&hash=item3022e7d0ad:g:ZwEAAeSwXFBrEXYz) | peter.pan83 | 🔥 at/near buy-low target |
 | DDR4 RDIMM 32GB | **€129,00** | €112,23 | €119,99 | [SK Hynix 32GB 2x16GB DDR4 2400MHz ECC Registered RDIMM Server RAM 1Rx4 HP](https://www.ebay.de/itm/198558526885?_skw=DDR4+RDIMM+32GB&hash=item2e3b02ada5:g:0isAAeSwmiFqeGJV) | *pseil* | 🔥 at/near buy-low target |
 | DDR4 RDIMM 32GB | **€135,00** | €117,45 | €119,99 | [Micron 32GB 2x 16GB DDR4-2666 RDIMM SDRAM Server ECC RAM MTA18ASF2G72PDZ-2G6E1](https://www.ebay.de/itm/800965454378?_skw=DDR4+RDIMM+32GB&hash=itemba7d42ea2a:g:~DkAAeSw-hpq6TcV) | sternjaeger_57 | was €170,00 on 2026-11-25 |
 | X99 Mainboard | **€155,00** | €134,85 | €151,16 | [MSI X99A Raider MS-7885 Ver. 5.2 Intel X99 Mainboard ATX Sockel 2011-3   #338277](https://www.ebay.de/itm/128225336358?_skw=X99+Mainboard&hash=item1ddad35c26:g:ZCIAAeSw-o5rDXgS) | computer-store-berlin | 🔥 at/near buy-low target |
 | X99 Mainboard | **€159,00** | €138,33 | €151,16 | [Asus X99-A Mainboard Sockel 2011-3 ATX  DDR4 SATA 6Gb/s, USB 3.0, PCIe 3.0, M.2](https://www.ebay.de/itm/860079440718?_skw=X99+Mainboard&hash=itemc840bac34e:g:nUkAAeSwYsZq5gWi) | avrora_1984 | was €169,00 on 2026-11-01 |
 | X99 Mainboard | **€159,00** | €138,33 | €151,16 | [MSI X99A GODLIKE + Intel i7-6850K + be quiet! Dark Rock 3 (CPU perf issue)](https://www.ebay.de/itm/168274812263?_skw=X99+Mainboard&hash=item272df5dd67:g:eXkAAeSw0z9pyx9H) | ahmedyk | 🔥 at/near buy-low target |
 | X99 Mainboard | **€160,72** | €139,83 | €151,16 | [MSI X99A SLI PLUS MS-7885 Ver. 1.1 DDR4 ATX Mainboard LGA 2011-3 + I/O Shield](https://www.ebay.de/itm/306589261534?_skw=X99+Mainboard&hash=item476224dede:g:hrgAAeSwstBpDfPx) | d-jane2011 | 🔥 at/near buy-low target |
-| X99 Mainboard | **€163,28** | €142,05 | €151,16 | [ASUS X99-A: LGA2011-3 X99 ATX DDR4 Unterstützt ECC/REG RAM](https://www.ebay.de/itm/820324891654?_skw=X99+Mainboard&hash=itembeff2c7c06:g:kSUAAeSwUtlrAyE~) | clnplus | 🔥 at/near buy-low target |
 | X99 Mainboard | **€163,90** | €142,59 | €151,16 | [MSI X99A SLI Plus X99 Intel X99 Mainboard ATX Sockel 2011-3 TEILDEFEKT   #327282](https://www.ebay.de/itm/117488908664?_skw=X99+Mainboard&hash=item1b5ae27978:g:QUcAAeSw339q37u4) | computer-store-berlin | was €139,00 on 2026-10-27 |
-| ThinkCentre M720q | **€166,00** | €144,42 | €160,20 | [*3Jahre GEWL* Lenovo ThinkCentre M720q Tiny i3 8Gen 8GB 240GB SSD 2.5' wi10](https://www.ebay.de/itm/117480422721?_skw=ThinkCentre+M720q&hash=item1b5a60fd41:g:4ZwAAeSwGb9q2eZc) | dealo24_de | 🔥 at/near buy-low target |
-| NVMe SSD 2TB | **€168,00** | €146,16 | €167,20 | [Terra Business System Tower Ryzen 3 3200G GTX 1050 Ti 8GB 512NVME 2TB HDD W11](https://www.ebay.de/itm/900145757763?_skw=NVMe+2TB&hash=itemd194de3e43:g:4oUAAeSw~9lrEuMN) | mbhonda007 | 🔥 at/near buy-low target |
-| NVMe SSD 2TB | **€169,95** | €147,86 | €167,20 | [Office-PC \| 2,8 GHz \| bis 32GB RAM \| bis 2 TB SSD \| Win 11 Pro \| Office 2024 Pro](https://www.ebay.de/itm/198071390916?_skw=NVMe+2TB&hash=item2e1df992c4:g:NQcAAeSwTyJq1vtm) | secondlife_it-solution | was €144,95 on 2026-10-20 |
-| ThinkCentre M720q | **€169,99** | €147,89 | €160,20 | [Lenovo ThinkCentre M720q  i3-9100T 8GB 250GB SSD Win 11 Pro HDMI DEFEKT](https://www.ebay.de/itm/307007740004?_skw=ThinkCentre+M720q&hash=item477b165864:g:gSgAAeSwzqVqMqXX) | bodymatrix_eu | 🔥 at/near buy-low target |
-| ThinkCentre M720q | **€170,00** | €147,90 | €160,20 | [Lenovo ThinkCentre M720q Tiny Mini PC i5-8400T 8GB 128GB SSD Win11 Pro](https://www.ebay.de/itm/168907320240?_skw=ThinkCentre+M720q&hash=item2753a92bb0:g:FskAAeSwFZBrFEDE) | fffan0_3 | 🔥 at/near buy-low target |
-| ThinkCentre M720q | **€173,00** | €150,51 | €160,20 | [*3Jahre GEWL* Lenovo ThinkCentre M720q Tiny i3 8Gen 8GB 160GB HDD 2.5' W11H](https://www.ebay.de/itm/117480647197?_skw=ThinkCentre+M720q&hash=item1b5a646a1d:g:nVYAAeSwx3lq2glG) | dealo24_de | 🔥 at/near buy-low target |
-| OptiPlex 3070 Micro | **€175,00** | €152,25 | €168,20 | [Dell OptiPlex 3070 Micro PC i3-9100T 8GB RAM 256GB NVMe SSD WLAN Win 11 Pro](https://www.ebay.de/itm/127729502585?_skw=OptiPlex+3070+Micro&hash=item1dbd458979:g:B6MAAeSwgBlprwD6) | onero_tekno | 🔥 at/near buy-low target |
-| ThinkCentre M720q | **€175,00** | €152,25 | €160,20 | [*3Jahre GEWL* Lenovo ThinkCentre M720q Tiny i3 9Gen 8GB 160GB HDD 2.5' wi10](https://www.ebay.de/itm/128150350799?_skw=ThinkCentre+M720q&hash=item1dd65b2bcf:g:NU8AAeSwt8tq2gmx) | dealo24_de | 🔥 at/near buy-low target |
-| ThinkCentre M720q | **€175,00** | €152,25 | €160,20 | [🔥🔥 Lenovo ThinkCentre M720q Tiny PC - i5-8400T - 8GB DDR4 RAM M.2  inkl PSU](https://www.ebay.de/itm/257823669311?_skw=ThinkCentre+M720q&hash=item3c077cfc3f:g:5tAAAeSwTpVp3Lon) | steffi.graf | 🔥 at/near buy-low target |
-| OptiPlex 3070 Micro | **€176,00** | €153,12 | €168,20 | [*3Jahre GEWL* Dell OptiPlex Micro 3070m i3 8Gen 8GB 240GB SSD wi10 WiFi](https://www.ebay.de/itm/128091245722?_skw=OptiPlex+3070+Micro&hash=item1dd2d54c9a:g:pdoAAeSwABRqsTVE) | dealo24_de | 🔥 at/near buy-low target |
-| OptiPlex 3070 Micro | **€179,00** | €155,73 | €168,20 | [Dell OptiPlex 3070 Micro Intel i3 9. Gen \| 16GB RAM](https://www.ebay.de/itm/880030959737?_skw=OptiPlex+3070+Micro&hash=itemcce5eec879:g:4bcAAeSwYHxq1d7L) | digi-verkaeufer | was €229,00 on 2026-10-19 |
-| NVMe SSD 2TB | **€180,00** | €156,60 | €167,20 | [Fanxiang M.2 2280 2TB NVMe SSD Heatsink PCIe 4.0 PS5 Interne Festplatte 7300MB/S](https://www.ebay.de/itm/406688312079?_skw=NVMe+2TB&hash=item5eb0832b0f:g:nbAAAeSwiqxpi08P) | adredze62 | 🔥 at/near buy-low target |
-| NVMe SSD 2TB | **€180,07** | €156,66 | €167,20 | [Crucial P3 Plus 2TB NVMe PCIe 4.0 M.2 2280 interne SSD CT2000P3PSSD8](https://www.ebay.de/itm/880183142513?_skw=NVMe+2TB&hash=itemccef00e871:g:Z9AAAeSwpJRrFTH6) | daviyuzhalki0 | 🔥 at/near buy-low target |
-| ThinkCentre M720q | **€181,00** | €157,47 | €160,20 | [*3Jahre GEWL* Lenovo ThinkCentre M720q Tiny i3 8Gen 8GB 240GB SSD 2.5' W11H](https://www.ebay.de/itm/117480422703?_skw=ThinkCentre+M720q&hash=item1b5a60fd2f:g:24wAAeSw~R9q2eZX) | dealo24_de | 🔥 at/near buy-low target |
-| OptiPlex 3070 Micro | **€183,00** | €159,21 | €168,20 | [*3Jahre GEWL* Dell OptiPlex Micro 3070m i3 8Gen 8GB 160GB HDD W11H WiFi](https://www.ebay.de/itm/128097847277?_skw=OptiPlex+3070+Micro&hash=item1dd33a07ed:g:8ssAAeSwRddqtihE) | dealo24_de | 🔥 at/near buy-low target |
-| ThinkCentre M720q | **€183,00** | €159,21 | €160,20 | [*3Jahre GEWL* Lenovo ThinkCentre M720q Tiny i3 9Gen 8GB 240GB SSD 2.5' wi10](https://www.ebay.de/itm/128150149905?_skw=ThinkCentre+M720q&hash=item1dd6581b11:g:JTwAAeSwCuBq2edt) | dealo24_de | 🔥 at/near buy-low target |
-| NVMe SSD 2TB | **€183,00** | €159,21 | €167,20 | [Crucial P2 M.2 NVMe SSD / Model: CT2000P2SSD8 / PCIe Gen 3.0 x4 / 2 TB](https://www.ebay.de/itm/267861262164?_skw=NVMe+2TB&hash=item3e5dc67f54:g:4KEAAeSw89drED7a) | smelektronik | 🔥 at/near buy-low target |
-| OptiPlex 3070 Micro | **€185,00** | €160,95 | €168,20 | [*3Jahre GEWL* Dell OptiPlex Micro 3070m i3 9Gen 8GB 160GB HDD wi10 WiFi](https://www.ebay.de/itm/117430521008?_skw=OptiPlex+3070+Micro&hash=item1b57678cb0:g:Z6kAAeSwHJdqtikJ) | dealo24_de | 🔥 at/near buy-low target |
-| OptiPlex 3070 Micro | **€185,10** | €161,04 | €168,20 | [Dell OptiPlex 3070 Micro PC i3-9100T, 8 GB RAM, 256 GB NVMe, WLAN, Win 11 Pro](https://www.ebay.de/itm/136649749830?_skw=OptiPlex+3070+Micro&hash=item1fd0f5b546:g:nX0AAeSwzFhphdFE) | it42life | was €179,10 on 2026-08-18 |
-| NVMe SSD 2TB | **€189,00** | €164,43 | €167,20 | [Apple MacBook Pro 13" (A1502) Early 2015 bis zu 2TB NVMe SSD Upgrade](https://www.ebay.de/itm/264094788032?_skw=NVMe+2TB&hash=item3d7d46a9c0:g:1oQAAOSwzDFcGj0k) | tronicspot | was €119,00 on 2026-08-23 |
-| NVMe SSD 2TB | **€189,00** | €164,43 | €167,20 | [Transcend TS2TMTE220S 2 TB M.2 PCI Express 3.0 NVMe 3D NAND 1 GB Cache 3500 MB/s](https://www.ebay.de/itm/880177367833?_skw=NVMe+2TB&hash=itemcceea8cb19:g:D7UAAeSwhJlq2zpP) | senca99 | 🔥 at/near buy-low target |
-| NVMe SSD 2TB | **€189,00** | €164,43 | €167,20 | [Crucial P1 2TB NVMe SSD  (CT2000P1SSD8)](https://www.ebay.de/itm/407414542606?_skw=NVMe+2TB&hash=item5edbcc910e:g:Ck4AAeSwpxBrFSM0) | koehntopp_2 | 🔥 at/near buy-low target |
-| NVMe SSD 2TB | **€189,90** | €165,21 | €167,20 | [Fanxiang S660 2TB M.2 2280 NVMe PCIe 4.0 SSD mit Kühlkörper PS5](https://www.ebay.de/itm/307320313509?_skw=NVMe+2TB&hash=item478db7d6a5:g:HaAAAeSwnfBrFH~G) | wi-6654 | 🔥 at/near buy-low target |
-| NVMe SSD 2TB | **€190,00** | €165,30 | €167,20 | [2TB Externe SSD USB-C NVME Festplatte 10 Gbit/s Gbps](https://www.ebay.de/itm/137699176371?_skw=NVMe+2TB&hash=item200f82afb3:g:vsMAAeSw5NJqmwkZ) | nanox1000 | 🔥 at/near buy-low target |
-| OptiPlex 3070 Micro | **€192,00** | €167,04 | €168,20 | [*3Jahre GEWL* Dell OptiPlex Micro 3070m i3 8Gen 8GB 240GB SSD W11H WiFi](https://www.ebay.de/itm/128091240903?_skw=OptiPlex+3070+Micro&hash=item1dd2d539c7:g:ouMAAeSwaENqsTSh) | dealo24_de | 🔥 at/near buy-low target |
-| OptiPlex 3070 Micro | **€193,00** | €167,91 | €168,20 | [*3Jahre GEWL* Dell OptiPlex Micro 3070m i3 9Gen 8GB 240GB SSD wi10 WiFi](https://www.ebay.de/itm/117423870643?_skw=OptiPlex+3070+Micro&hash=item1b570212b3:g:BagAAeSw~H9qsTcO) | dealo24_de | 🔥 at/near buy-low target |
+| X99 Mainboard | **€165,42** | €143,92 | €151,16 | [ASUS X99-A: LGA2011-3 X99 ATX DDR4 Unterstützt ECC/REG RAM](https://www.ebay.de/itm/820324891654?_skw=X99+Mainboard&hash=itembeff2c7c06:g:jhsAAeSw039q7fJm) | clnplus | 🔥 at/near buy-low target |
+| ThinkCentre M720q | **€166,00** | €144,42 | €160,80 | [*3Jahre GEWL* Lenovo ThinkCentre M720q Tiny i3 8Gen 8GB 240GB SSD 2.5' wi10](https://www.ebay.de/itm/117480422721?_skw=ThinkCentre+M720q&hash=item1b5a60fd41:g:4ZwAAeSwGb9q2eZc) | dealo24_de | 🔥 at/near buy-low target |
+| OptiPlex 3070 Micro | **€169,00** | €147,03 | €168,80 | [Dell OptiPlex 3070 Micro Mini PC i5-9500T 8GB RAM 256GB NVMe WLAN Windows 11 Pro](https://www.ebay.de/itm/307284181748?_skw=OptiPlex+3070+Micro&hash=item478b9082f4:g:w-cAAeSwytNq-gsK) | zweitlaufshop | 🔥 at/near buy-low target |
+| NVMe SSD 2TB | **€169,95** | €147,86 | €167,30 | [Office-PC \| 2,8 GHz \| bis 32GB RAM \| bis 2 TB SSD \| Win 11 Pro \| Office 2024 Pro](https://www.ebay.de/itm/198071390916?_skw=NVMe+2TB&hash=item2e1df992c4:g:NQcAAeSwTyJq1vtm) | secondlife_it-solution | was €144,95 on 2026-10-20 |
+| ThinkCentre M720q | **€169,99** | €147,89 | €160,80 | [Lenovo ThinkCentre M720q  i3-9100T 8GB 250GB SSD Win 11 Pro HDMI DEFEKT](https://www.ebay.de/itm/307007740004?_skw=ThinkCentre+M720q&hash=item477b165864:g:gSgAAeSwzqVqMqXX) | bodymatrix_eu | 🔥 at/near buy-low target |
+| ThinkCentre M720q | **€173,00** | €150,51 | €160,80 | [*3Jahre GEWL* Lenovo ThinkCentre M720q Tiny i3 8Gen 8GB 160GB HDD 2.5' W11H](https://www.ebay.de/itm/117480647197?_skw=ThinkCentre+M720q&hash=item1b5a646a1d:g:nVYAAeSwx3lq2glG) | dealo24_de | 🔥 at/near buy-low target |
+| OptiPlex 3070 Micro | **€175,00** | €152,25 | €168,80 | [Dell OptiPlex 3070 Micro PC i3-9100T 8GB RAM 256GB NVMe SSD WLAN Win 11 Pro](https://www.ebay.de/itm/127729502585?_skw=OptiPlex+3070+Micro&hash=item1dbd458979:g:B6MAAeSwgBlprwD6) | onero_tekno | 🔥 at/near buy-low target |
+| ThinkCentre M720q | **€175,00** | €152,25 | €160,80 | [*3Jahre GEWL* Lenovo ThinkCentre M720q Tiny i3 9Gen 8GB 160GB HDD 2.5' wi10](https://www.ebay.de/itm/128150350799?_skw=ThinkCentre+M720q&hash=item1dd65b2bcf:g:NU8AAeSwt8tq2gmx) | dealo24_de | 🔥 at/near buy-low target |
+| ThinkCentre M720q | **€175,00** | €152,25 | €160,80 | [🔥🔥 Lenovo ThinkCentre M720q Tiny PC - i5-8400T - 8GB DDR4 RAM M.2  inkl PSU](https://www.ebay.de/itm/257823669311?_skw=ThinkCentre+M720q&hash=item3c077cfc3f:g:5tAAAeSwTpVp3Lon) | steffi.graf | 🔥 at/near buy-low target |
+| OptiPlex 3070 Micro | **€176,00** | €153,12 | €168,80 | [*3Jahre GEWL* Dell OptiPlex Micro 3070m i3 8Gen 8GB 240GB SSD wi10 WiFi](https://www.ebay.de/itm/128091245722?_skw=OptiPlex+3070+Micro&hash=item1dd2d54c9a:g:pdoAAeSwABRqsTVE) | dealo24_de | 🔥 at/near buy-low target |
+| OptiPlex 3070 Micro | **€179,00** | €155,73 | €168,80 | [Dell OptiPlex 3070 Micro Intel i3 9. Gen \| 16GB RAM](https://www.ebay.de/itm/880030959737?_skw=OptiPlex+3070+Micro&hash=itemcce5eec879:g:4bcAAeSwYHxq1d7L) | digi-verkaeufer | was €229,00 on 2026-10-19 |
+| NVMe SSD 2TB | **€180,00** | €156,60 | €167,30 | [Fanxiang M.2 2280 2TB NVMe SSD Heatsink PCIe 4.0 PS5 Interne Festplatte 7300MB/S](https://www.ebay.de/itm/406688312079?_skw=NVMe+2TB&hash=item5eb0832b0f:g:nbAAAeSwiqxpi08P) | adredze62 | 🔥 at/near buy-low target |
+| NVMe SSD 2TB | **€180,07** | €156,66 | €167,30 | [Crucial P3 Plus 2TB NVMe PCIe 4.0 M.2 2280 interne SSD CT2000P3PSSD8](https://www.ebay.de/itm/880183142513?_skw=NVMe+2TB&hash=itemccef00e871:g:Z9AAAeSwpJRrFTH6) | daviyuzhalki0 | 🔥 at/near buy-low target |
+| ThinkCentre M720q | **€181,00** | €157,47 | €160,80 | [*3Jahre GEWL* Lenovo ThinkCentre M720q Tiny i3 8Gen 8GB 240GB SSD 2.5' W11H](https://www.ebay.de/itm/117480422703?_skw=ThinkCentre+M720q&hash=item1b5a60fd2f:g:24wAAeSw~R9q2eZX) | dealo24_de | 🔥 at/near buy-low target |
+| OptiPlex 3070 Micro | **€183,00** | €159,21 | €168,80 | [*3Jahre GEWL* Dell OptiPlex Micro 3070m i3 8Gen 8GB 160GB HDD W11H WiFi](https://www.ebay.de/itm/128097847277?_skw=OptiPlex+3070+Micro&hash=item1dd33a07ed:g:8ssAAeSwRddqtihE) | dealo24_de | 🔥 at/near buy-low target |
+| ThinkCentre M720q | **€183,00** | €159,21 | €160,80 | [*3Jahre GEWL* Lenovo ThinkCentre M720q Tiny i3 9Gen 8GB 240GB SSD 2.5' wi10](https://www.ebay.de/itm/128150149905?_skw=ThinkCentre+M720q&hash=item1dd6581b11:g:JTwAAeSwCuBq2edt) | dealo24_de | 🔥 at/near buy-low target |
+| NVMe SSD 2TB | **€183,00** | €159,21 | €167,30 | [Crucial P2 M.2 NVMe SSD / Model: CT2000P2SSD8 / PCIe Gen 3.0 x4 / 2 TB](https://www.ebay.de/itm/267861262164?_skw=NVMe+2TB&hash=item3e5dc67f54:g:4KEAAeSw89drED7a) | smelektronik | 🔥 at/near buy-low target |
+| OptiPlex 3070 Micro | **€185,00** | €160,95 | €168,80 | [*3Jahre GEWL* Dell OptiPlex Micro 3070m i3 9Gen 8GB 160GB HDD wi10 WiFi](https://www.ebay.de/itm/117430521008?_skw=OptiPlex+3070+Micro&hash=item1b57678cb0:g:Z6kAAeSwHJdqtikJ) | dealo24_de | 🔥 at/near buy-low target |
+| OptiPlex 3070 Micro | **€185,10** | €161,04 | €168,80 | [Dell OptiPlex 3070 Micro PC i3-9100T, 8 GB RAM, 256 GB NVMe, WLAN, Win 11 Pro](https://www.ebay.de/itm/136649749830?_skw=OptiPlex+3070+Micro&hash=item1fd0f5b546:g:nX0AAeSwzFhphdFE) | it42life | was €179,10 on 2026-08-18 |
+| NVMe SSD 2TB | **€189,00** | €164,43 | €167,30 | [Apple MacBook Pro 13" (A1502) Early 2015 bis zu 2TB NVMe SSD Upgrade](https://www.ebay.de/itm/264094788032?_skw=NVMe+2TB&hash=item3d7d46a9c0:g:1oQAAOSwzDFcGj0k) | tronicspot | was €119,00 on 2026-08-23 |
+| NVMe SSD 2TB | **€189,00** | €164,43 | €167,30 | [Transcend TS2TMTE220S 2 TB M.2 PCI Express 3.0 NVMe 3D NAND 1 GB Cache 3500 MB/s](https://www.ebay.de/itm/880177367833?_skw=NVMe+2TB&hash=itemcceea8cb19:g:D7UAAeSwhJlq2zpP) | senca99 | 🔥 at/near buy-low target |
+| NVMe SSD 2TB | **€189,00** | €164,43 | €167,30 | [Crucial P1 2TB NVMe SSD  (CT2000P1SSD8)](https://www.ebay.de/itm/407414542606?_skw=NVMe+2TB&hash=item5edbcc910e:g:Ck4AAeSwpxBrFSM0) | koehntopp_2 | 🔥 at/near buy-low target |
+| NVMe SSD 2TB | **€189,00** | €164,43 | €167,30 | [Intel SSD 660p 2 TB M.2 2280 NVMe SSDPEKNW020T8 SSM   #326123](https://www.ebay.de/itm/117491996375?_skw=NVMe+2TB&hash=item1b5b1196d7:g:KWAAAeSw6zBq4kD0) | computer-store-berlin | was €219,00 on 2026-11-11 |
+| NVMe SSD 2TB | **€189,90** | €165,21 | €167,30 | [Fanxiang S660 2TB M.2 2280 NVMe PCIe 4.0 SSD mit Kühlkörper PS5](https://www.ebay.de/itm/307320313509?_skw=NVMe+2TB&hash=item478db7d6a5:g:HaAAAeSwnfBrFH~G) | wi-6654 | 🔥 at/near buy-low target |
+| NVMe SSD 2TB | **€190,00** | €165,30 | €167,30 | [2TB Externe SSD USB-C NVME Festplatte 10 Gbit/s Gbps](https://www.ebay.de/itm/137699176371?_skw=NVMe+2TB&hash=item200f82afb3:g:vsMAAeSw5NJqmwkZ) | nanox1000 | 🔥 at/near buy-low target |
+| NVMe SSD 2TB | **€190,00** | €165,30 | €167,30 | [Samsung 980 PRO NVMe M.2 SSD 2TB PCIe 4.0 inkl. OVP – Top Zustand](https://www.ebay.de/itm/147718452558?_skw=NVMe+2TB&hash=item2264b4b54e:g:82UAAeSw-~FrFtvn) | superzo94 | 🔥 at/near buy-low target |
+| OptiPlex 3070 Micro | **€192,00** | €167,04 | €168,80 | [*3Jahre GEWL* Dell OptiPlex Micro 3070m i3 8Gen 8GB 240GB SSD W11H WiFi](https://www.ebay.de/itm/128091240903?_skw=OptiPlex+3070+Micro&hash=item1dd2d539c7:g:ouMAAeSwaENqsTSh) | dealo24_de | 🔥 at/near buy-low target |
+| OptiPlex 3070 Micro | **€193,00** | €167,91 | €168,80 | [*3Jahre GEWL* Dell OptiPlex Micro 3070m i3 9Gen 8GB 240GB SSD wi10 WiFi](https://www.ebay.de/itm/117423870643?_skw=OptiPlex+3070+Micro&hash=item1b570212b3:g:BagAAeSw~H9qsTcO) | dealo24_de | 🔥 at/near buy-low target |
+| EliteDesk 800 G5 Mini | **€209,00** | €181,83 | €193,18 | [HP EliteDesk 800 G5 Mini PC i5-9500 16GB 512GB NVMe SSD WLAN, Win11-fähig](https://www.ebay.de/itm/147717987401?_skw=EliteDesk+800+G5+Mini&hash=item2264ad9c49:g:TUsAAeSwSaprFnkR) | flotas-5 | 🔥 at/near buy-low target |
 | EliteDesk 800 G5 Mini | **€209,99** | €182,69 | €193,18 | [HP EliteDesk 800 G5 Mini PC 256GB NVMe SSD  Intel Core i5-9500T 8GB RAM](https://www.ebay.de/itm/146940173958?_skw=EliteDesk+800+G5+Mini&hash=item2236511e86:g:QwoAAeSwG8dpCfUh) | berlin-shop | 🔥 at/near buy-low target |
-| ThinkCentre M920q | **€237,00** | €206,19 | €226,80 | [*3Jahre GEWL* Lenovo ThinkCentre M920q Tiny i3 8Gen 8GB 240GB SSD wi10 RX560](https://www.ebay.de/itm/128213893208?_skw=ThinkCentre+M920q&hash=item1dda24c058:g:h~oAAeSwLetrBVlu) | dealo24_de | 🔥 at/near buy-low target |
-| Tesla P40 | **€249,67** | €217,21 | €219,15 | [Nvidia Tesla P40 24GB GPU GDDR5 PCI-E 3.0 x16 Accelerator Grafikkarte](https://www.ebay.de/itm/407338249641?_skw=Tesla+P40&hash=item5ed7406da9:g:dIUAAeSwA7Bq6pjj) | a30-136 | was €240,99 on 2026-11-04 |
-| ThinkCentre M920q | **€250,00** | €217,50 | €226,80 | [Lenovo ThinkCentre M920q,Mini-PC,Win 11P, Intel Core i5-8500T 8GB RAM 256GB SSD](https://www.ebay.de/itm/227629756494?_skw=ThinkCentre+M920q&hash=item34ffca704e:g:kdEAAeSwihprBWac) | billy300fps | 🔥 at/near buy-low target |
-| Tesla P40 | **€251,00** | €218,37 | €219,15 | [Nvidia Tesla P40 24GB GDDR5 PCI-E 3.0 x16 GPU Accelerator  Graphics Card](https://www.ebay.de/itm/377574576876?_skw=Tesla+P40&hash=item57e932d2ec:g:Lv8AAeSwad1qTg0v) | sichuanqingyangansh-0 | was €241,00 on 2026-10-17 |
-| Tesla P40 | **€251,00** | €218,37 | €219,15 | [Free shipping NVIDIA Tesla P40 24GB GDDR5 PCI-E 3.0 x16 GPU Accelerator Card](https://www.ebay.de/itm/377574585586?_skw=Tesla+P40&hash=item57e932f4f2:g:5ykAAOSwFExkZvOk) | sichuanqingyangansh-0 | was €245,00 on 2026-10-17 |
-| Tesla P40 | **€251,00** | €218,37 | €219,15 | [Free shipping NVIDIA Tesla P40 24GB GDDR5 PCI-E 3.0 x16 GPU Accelerator Card](https://www.ebay.de/itm/147668813981?_skw=Tesla+P40&hash=item2261bf489d:g:5ykAAOSwFExkZvOk) | bloodgin_20 | was €245,00 on 2026-11-06 |
-| Tesla P40 | **€251,00** | €218,37 | €219,15 | [Nvidia Tesla P40 24GB GDDR5 PCI-E 3.0 x16 GPU Accelerator  Graphics Card](https://www.ebay.de/itm/147668816352?_skw=Tesla+P40&hash=item2261bf51e0:g:Lv8AAeSwad1qTg0v) | bloodgin_20 | was €241,00 on 2026-11-06 |
-| ThinkCentre M920q | **€252,00** | €219,24 | €226,80 | [*3Jahre GEWL* Lenovo ThinkCentre M920q Tiny i3 8Gen 8GB 240GB SSD W11H RX560](https://www.ebay.de/itm/128213893145?_skw=ThinkCentre+M920q&hash=item1dda24c019:g:kwQAAeSwcQxrBVlm) | dealo24_de | 🔥 at/near buy-low target |
-| ThinkCentre M920q | **€254,00** | €220,98 | €226,80 | [*3Jahre GEWL* Lenovo ThinkCentre M920q Tiny i3 9Gen 8GB 240GB SSD wi10 RX560](https://www.ebay.de/itm/117539543182?_skw=ThinkCentre+M920q&hash=item1b5de7188e:g:mhUAAeSwEalrBVrQ) | dealo24_de | 🔥 at/near buy-low target |
-| ThinkCentre M920q | **€254,90** | €221,76 | €226,80 | [Lenovo ThinkCentre M720q TINY Core i5-9400T 8GB 256GB SSD WLAN+BT Win11 Pro](https://www.ebay.de/itm/168243497803?_skw=ThinkCentre+M920q&hash=item272c180b4b:g:Q04AAOSwghZoJxv-) | hells_dells | was €269,90 on 2026-08-23 |
-| ThinkCentre M920q | **€259,90** | €226,11 | €226,80 | [Lenovo ThinkCentre M920q TINY Core i5-8500T 8/16/32GB 256/512GB WLAN Windows 11](https://www.ebay.de/itm/136972551563?_skw=ThinkCentre+M920q&hash=item1fe433458b:g:n2oAAOSwlThn6pw9) | dockingshop_de | 🔥 at/near buy-low target |
-| ThinkCentre M920q | **€259,99** | €226,19 | €226,80 | [Lenovo ThinkCentre M920Q Core i5-9500T 8GB 256GB WLAN Fair](https://www.ebay.de/itm/158115680642?_skw=ThinkCentre+M920q&hash=item24d06dd182:g:KyIAAeSwC~ZqY1cp) | laptoria_de | 🔥 at/near buy-low target |
-| DDR5 32GB | **€289,00** | €251,43 | €272,20 | [1 x Corsair Vengeance DDR5 16GB (from dual module) 6000MHz - 1 Module Only](https://www.ebay.de/itm/820418444202?_skw=DDR5+32GB&hash=itembf04bffbaa:g:hFoAAeSwqJFrDcYY) | thinkp4d | 🔥 at/near buy-low target |
-| DDR5 32GB | **€289,90** | €252,21 | €272,20 | [16GB Corsair Vengeance DDR5 6000MHz DIMM CMK5X16G1D60Z38A2 - RAM Arbeitsspeicher](https://www.ebay.de/itm/227641465692?_skw=DDR5+32GB&hash=item35007d1b5c:g:7asAAeSwukRrDuJN) | *technicx* | 🔥 at/near buy-low target |
-| DDR5 32GB | **€291,61** | €253,70 | €272,20 | [TEAMGROUP T-CREATE EXPERT 16GB 2x8GB DDR5 6000 CL38 White CTCWD58G6000HC38ABK](https://www.ebay.de/itm/398356273394?_skw=DDR5+32GB&hash=item5cbfe258f2:g:gmUAAeSwmKhqmezp) | devino_solutions | was €281,81 on 2026-10-12 |
-| DDR5 32GB | **€299,00** | €260,13 | €272,20 | [Kingston FURY Beast RGB 16GB DDR5-6000 UDIMM HP60U40S8HA-16FRE](https://www.ebay.de/itm/840158119702?_skw=DDR5+32GB&hash=itemc39d538716:g:TDAAAeSwVXNrA~~C) | notebooks-clever-kaufen | 🔥 at/near buy-low target |
-| DDR5 32GB | **€299,00** | €260,13 | €272,20 | [Samsung DDR5 SO-DIMM 2*16GB Speicher PC5-4800 – 32GB  MemTest86  geprüft](https://www.ebay.de/itm/820418037368?_skw=DDR5+32GB&hash=itembf04b9c678:g:oBMAAeSwLNVrDbKB) | hytebytes | was €349,00 on 2026-12-04 |
-| DDR5 32GB | **€299,00** | €260,13 | €272,20 | [Corsair Vengeance - EIN RIEGEL - grau 16GB DDR5 RAM (1x16GB), DDR5-6000, CL30](https://www.ebay.de/itm/117512833514?_skw=DDR5+32GB&hash=item1b5c4f89ea:g:W14AAeSw5DFq8gSo) | www*tachowelt*de | 🔥 at/near buy-low target |
-| DDR5 32GB | **€300,00** | €261,00 | €272,20 | [Kingston FURY Beast Schwarz 16GB Kit (2x8GB) DDR5-6000 EXPO CL36](https://www.ebay.de/itm/287769593426?_skw=DDR5+32GB&hash=item4300678652:g:ICsAAeSw4PVrDXvZ) | ernie_410 | 🔥 at/near buy-low target |
+| ThinkCentre M920q | **€237,00** | €206,19 | €227,50 | [*3Jahre GEWL* Lenovo ThinkCentre M920q Tiny i3 8Gen 8GB 240GB SSD wi10 RX560](https://www.ebay.de/itm/128213893208?_skw=ThinkCentre+M920q&hash=item1dda24c058:g:h~oAAeSwLetrBVlu) | dealo24_de | 🔥 at/near buy-low target |
+| Tesla P40 | **€249,67** | €217,21 | €221,01 | [Nvidia Tesla P40 24GB GPU GDDR5 PCI-E 3.0 x16 Accelerator Grafikkarte](https://www.ebay.de/itm/407338249641?_skw=Tesla+P40&hash=item5ed7406da9:g:dIUAAeSwA7Bq6pjj) | a30-136 | was €240,99 on 2026-11-04 |
+| ThinkCentre M920q | **€250,00** | €217,50 | €227,50 | [Lenovo ThinkCentre M920q Tiny / Core i5-8500T 2.1GHz / 16 GB / 256 GB + 1 TB](https://www.ebay.de/itm/267865421083?_skw=ThinkCentre+M920q&hash=item3e5e05f51b:g:8JcAAeSw4qBrA0QR) | gordons_edv | 🔥 at/near buy-low target |
+| ThinkCentre M920q | **€250,00** | €217,50 | €227,50 | [Lenovo ThinkCentre M920q,Mini-PC,Win 11P, Intel Core i5-8500T 8GB RAM 256GB SSD](https://www.ebay.de/itm/227629756494?_skw=ThinkCentre+M920q&hash=item34ffca704e:g:kdEAAeSwihprBWac) | billy300fps | 🔥 at/near buy-low target |
+| Tesla P40 | **€251,00** | €218,37 | €221,01 | [Nvidia Tesla P40 24GB GDDR5 PCI-E 3.0 x16 GPU Accelerator  Graphics Card](https://www.ebay.de/itm/377574576876?_skw=Tesla+P40&hash=item57e932d2ec:g:Lv8AAeSwad1qTg0v) | sichuanqingyangansh-0 | was €241,00 on 2026-10-17 |
+| Tesla P40 | **€251,00** | €218,37 | €221,01 | [Free shipping NVIDIA Tesla P40 24GB GDDR5 PCI-E 3.0 x16 GPU Accelerator Card](https://www.ebay.de/itm/377574585586?_skw=Tesla+P40&hash=item57e932f4f2:g:5ykAAOSwFExkZvOk) | sichuanqingyangansh-0 | was €245,00 on 2026-10-17 |
+| Tesla P40 | **€251,00** | €218,37 | €221,01 | [Free shipping NVIDIA Tesla P40 24GB GDDR5 PCI-E 3.0 x16 GPU Accelerator Card](https://www.ebay.de/itm/147668813981?_skw=Tesla+P40&hash=item2261bf489d:g:5ykAAOSwFExkZvOk) | bloodgin_20 | was €245,00 on 2026-11-06 |
+| Tesla P40 | **€251,00** | €218,37 | €221,01 | [Nvidia Tesla P40 24GB GDDR5 PCI-E 3.0 x16 GPU Accelerator  Graphics Card](https://www.ebay.de/itm/147668816352?_skw=Tesla+P40&hash=item2261bf51e0:g:Lv8AAeSwad1qTg0v) | bloodgin_20 | was €241,00 on 2026-11-06 |
+| ThinkCentre M920q | **€252,00** | €219,24 | €227,50 | [*3Jahre GEWL* Lenovo ThinkCentre M920q Tiny i3 8Gen 8GB 240GB SSD W11H RX560](https://www.ebay.de/itm/128213893145?_skw=ThinkCentre+M920q&hash=item1dda24c019:g:kwQAAeSwcQxrBVlm) | dealo24_de | 🔥 at/near buy-low target |
+| ThinkCentre M920q | **€254,00** | €220,98 | €227,50 | [*3Jahre GEWL* Lenovo ThinkCentre M920q Tiny i3 9Gen 8GB 240GB SSD wi10 RX560](https://www.ebay.de/itm/117539543182?_skw=ThinkCentre+M920q&hash=item1b5de7188e:g:mhUAAeSwEalrBVrQ) | dealo24_de | 🔥 at/near buy-low target |
+| ThinkCentre M920q | **€254,90** | €221,76 | €227,50 | [Lenovo ThinkCentre M720q TINY Core i5-9400T 8GB 256GB SSD WLAN+BT Win11 Pro](https://www.ebay.de/itm/168243497803?_skw=ThinkCentre+M920q&hash=item272c180b4b:g:Q04AAOSwghZoJxv-) | hells_dells | was €269,90 on 2026-08-23 |
+| ThinkCentre M920q | **€259,90** | €226,11 | €227,50 | [Lenovo ThinkCentre M920q TINY Core i5-8500T 8/16/32GB 256/512GB WLAN Windows 11](https://www.ebay.de/itm/136972551563?_skw=ThinkCentre+M920q&hash=item1fe433458b:g:n2oAAOSwlThn6pw9) | dockingshop_de | 🔥 at/near buy-low target |
+| ThinkCentre M920q | **€259,99** | €226,19 | €227,50 | [Lenovo ThinkCentre M920Q Core i5-9500T 8GB 256GB WLAN Fair](https://www.ebay.de/itm/158115680642?_skw=ThinkCentre+M920q&hash=item24d06dd182:g:KyIAAeSwC~ZqY1cp) | laptoria_de | 🔥 at/near buy-low target |
+| DDR5 32GB | **€289,00** | €251,43 | €271,70 | [1 x Corsair Vengeance DDR5 16GB (from dual module) 6000MHz - 1 Module Only](https://www.ebay.de/itm/820418444202?_skw=DDR5+32GB&hash=itembf04bffbaa:g:hFoAAeSwqJFrDcYY) | thinkp4d | 🔥 at/near buy-low target |
+| DDR5 32GB | **€289,90** | €252,21 | €271,70 | [16GB Corsair Vengeance DDR5 6000MHz DIMM CMK5X16G1D60Z38A2 - RAM Arbeitsspeicher](https://www.ebay.de/itm/227641465692?_skw=DDR5+32GB&hash=item35007d1b5c:g:7asAAeSwukRrDuJN) | *technicx* | 🔥 at/near buy-low target |
+| DDR5 32GB | **€291,61** | €253,70 | €271,70 | [TEAMGROUP T-CREATE EXPERT 16GB 2x8GB DDR5 6000 CL38 White CTCWD58G6000HC38ABK](https://www.ebay.de/itm/398356273394?_skw=DDR5+32GB&hash=item5cbfe258f2:g:gmUAAeSwmKhqmezp) | devino_solutions | was €281,81 on 2026-10-12 |
+| DDR5 32GB | **€299,00** | €260,13 | €271,70 | [Corsair Vengeance - EIN RIEGEL - grau 16GB DDR5 RAM (1x16GB), DDR5-6000, CL30](https://www.ebay.de/itm/117512833514?_skw=DDR5+32GB&hash=item1b5c4f89ea:g:W14AAeSw5DFq8gSo) | www*tachowelt*de | 🔥 at/near buy-low target |
+| DDR5 32GB | **€299,00** | €260,13 | €271,70 | [Samsung 32GB DDR5 4800 SO-DIMM RAM M425R4GA3BB0-CQK0D 2Rx8 MemTest geprüft](https://www.ebay.de/itm/117558265061?_skw=DDR5+32GB&hash=item1b5f04c4e5:g:XwQAAeSw3p9rFEIq) | mminem | 🔥 at/near buy-low target |
+| DDR5 32GB | **€300,00** | €261,00 | €271,70 | [Kingston FURY Beast Schwarz 16GB Kit (2x8GB) DDR5-6000 EXPO CL36](https://www.ebay.de/itm/287769593426?_skw=DDR5+32GB&hash=item4300678652:g:ICsAAeSw4PVrDXvZ) | ernie_410 | 🔥 at/near buy-low target |
 | DDR4 RDIMM 64GB | **€382,00** | €332,34 | €349,20 | [MTA36ASF8G72PZ-2G9B2 MICRON 64GB 2RX4 PC4-2933Y DDR4 RDIMM Server Speicher](https://www.ebay.de/itm/880100447753?_skw=DDR4+RDIMM+64GB&hash=itemccea131609:g:ZikAAOSw2ddoLEBB) | cloud_storage_corp | was €415,43 on 2026-11-10 |
 | DDR4 RDIMM 64GB | **€382,00** | €332,34 | €349,20 | [Micron MTA36ASF8G72PZ-2G9E1 64GB DDR4 RDIMM Server RAM 2933MHz 1x64GB 2Rx4](https://www.ebay.de/itm/840112300895?_skw=DDR4+RDIMM+64GB&hash=itemc39a98635f:g:3c4AAOSwJdRhpc7N) | cloud_storage_corp | was €415,43 on 2026-11-10 |
 | DDR4 RDIMM 64GB | **€382,81** | €333,04 | €349,20 | [64GB (4x16GB) DDR4 PC4-17000P-R ECC Reg Speicher Supermicro MEM-DR416L-SL01-ER21](https://www.ebay.de/itm/168453367057?_skw=DDR4+RDIMM+64GB&hash=item27389a6511:i:168453367057) | memorymasters | was €272,02 on 2026-08-23 |
 | DDR4 RDIMM 64GB | **€388,00** | €337,56 | €349,20 | [Hynix DDR4 64GB (2x32Gb) PC4-2933Y HMA84GR7JJR4N-WM ECC Reg Server Arbeitsspe...](https://www.ebay.de/itm/168792868625?_skw=DDR4+RDIMM+64GB&hash=item274cd6c711:g:AeYAAeSwkOVqz9Jc) | logihanns | 🔥 at/near buy-low target |
+| DDR4 RDIMM 64GB | **€397,17** | €345,54 | €349,20 | [01KR356 Lenovo 64GB DDR4 Server Arbeitsspeicher 2RX4 RDIMM Registered 4ZC7A08710](https://www.ebay.de/itm/840191373144?_skw=DDR4+RDIMM+64GB&hash=itemc39f4eef58:g:R6wAAOSwY7BnLBcC) | cloud_storage_corp | 🔥 at/near buy-low target |
 | DDR4 RDIMM 64GB | **€399,99** | €347,99 | €349,20 | [HYNIX HMAA8GL7CPR4N-VK 64GB DDR4 RDIMM PC4-2666V REG SERVER RAM HPE 840759-091](https://www.ebay.de/itm/287229633970?_skw=DDR4+RDIMM+64GB&hash=item42e03865b2:g:OHQAAeSwOchpwtEA) | m-comp | was €599,99 on 2026-10-17 |
 | DDR4 RDIMM 64GB | **€401,33** | €349,16 | €349,20 | [M393A8G40AB2-CVF Samsung 64GB DDR4 RDIMM ECC Registered RAM 2933Y](https://www.ebay.de/itm/840102312141?_skw=DDR4+RDIMM+64GB&hash=itemc399fff8cd:g:6p8AAOSwoJNjDbuR) | cloud_storage_corp | was €438,00 on 2026-11-07 |
-| DDR4 RDIMM 64GB | **€401,47** | €349,28 | €349,20 | [M393A8G40MB2-CVF SAMSUNG 64GB 2RX4 DDR4 RDIMM Registered RAM](https://www.ebay.de/itm/880090805987?_skw=DDR4+RDIMM+64GB&hash=itemcce97ff6e3:g:UhwAAOSwR6lie70A) | cloud_storage_corp | was €438,00 on 2026-11-07 |
-| EliteDesk 800 G4 Mini | **€439,00** | €381,93 | €435,20 | [HP EliteDesk 800 G4 SFF Office PC Intel Core i7 64GB RAM 2 TB SSD NVIDIA W11](https://www.ebay.de/itm/257544043259?_skw=EliteDesk+800+G4+Mini&hash=item3bf6d23afb:g:n-MAAeSwvGZqIB26) | workstation4u | was €429,00 on 2026-09-20 |
-| EliteDesk 800 G4 Mini | **€439,00** | €381,93 | €435,20 | [HP EliteDesk 800 G4 Mini PC Intel Core i7 32GB RAM 4 TB SSD W11 WLAN + BT](https://www.ebay.de/itm/257544211547?_skw=EliteDesk+800+G4+Mini&hash=item3bf6d4cc5b:g:3uAAAeSw37xqIC75) | workstation4u | was €429,00 on 2026-09-20 |
-| EliteDesk 800 G4 Mini | **€463,00** | €402,81 | €435,20 | [HP EliteDesk 800 G4 Mini Intel Core i5-8500T 16GB RAM 250GB SSD Win 11 WLAN](https://www.ebay.de/itm/257575043512?_skw=EliteDesk+800+G4+Mini&hash=item3bf8ab41b8:g:AjgAAeSw60hqNTN4) | workstation4u | 🔥 at/near buy-low target |
-| EliteDesk 800 G4 Mini | **€469,00** | €408,03 | €435,20 | [HP EliteDesk 800 G4 Desktop Mini Intel Core i5 8500T 512GB SSD 16GB Windows 11 P](https://www.ebay.de/itm/158337988435?_skw=EliteDesk+800+G4+Mini&hash=item24ddadf753:g:fgAAAeSwIDJqtdrl) | it-versand-com | 🔥 at/near buy-low target |
-| EliteDesk 800 G4 Mini | **€480,00** | €417,60 | €435,20 | [HP EliteDesk 800 G4 Mini Intel Core i5-8500 16GB RAM 250GB SSD Win 11 WLAN](https://www.ebay.de/itm/267706335053?_skw=EliteDesk+800+G4+Mini&hash=item3e548a7f4d:g:AjgAAeSw60hqNTN4) | workstation4u | was €463,00 on 2026-09-24 |
-| EliteDesk 800 G4 Mini | **€498,00** | €433,26 | €435,20 | [HP EliteDesk 800 G4 Mini Intel Core i5-8500T 16GB RAM 500GB SSD Win 11 WLAN](https://www.ebay.de/itm/267706330700?_skw=EliteDesk+800+G4+Mini&hash=item3e548a6e4c:g:AjgAAeSw60hqNTN4) | workstation4u | 🔥 at/near buy-low target |
-| EliteDesk 800 G4 Mini | **€498,00** | €433,26 | €435,20 | [HP EliteDesk 800 G4 Mini Intel Core i5-8500 16GB RAM 500GB SSD Win 11 WLAN](https://www.ebay.de/itm/267706336124?_skw=EliteDesk+800+G4+Mini&hash=item3e548a837c:g:AjgAAeSw60hqNTN4) | workstation4u | 🔥 at/near buy-low target |
-| EliteDesk 800 G4 Mini | **€499,00** | €434,13 | €435,20 | [HP EliteDesk 800 G4 Mini Intel Core i5-8600 16GB RAM 250GB SSD Win 11 WLAN](https://www.ebay.de/itm/257580620958?_skw=EliteDesk+800+G4+Mini&hash=item3bf9005c9e:g:AjgAAeSw60hqNTN4) | workstation4u | was €473,00 on 2026-09-24 |
+| EliteDesk 800 G4 Mini | **€439,00** | €381,93 | €437,80 | [HP EliteDesk 800 G4 SFF Office PC Intel Core i7 64GB RAM 2 TB SSD NVIDIA W11](https://www.ebay.de/itm/257544043259?_skw=EliteDesk+800+G4+Mini&hash=item3bf6d23afb:g:n-MAAeSwvGZqIB26) | workstation4u | was €429,00 on 2026-09-20 |
+| EliteDesk 800 G4 Mini | **€439,00** | €381,93 | €437,80 | [HP EliteDesk 800 G4 Mini PC Intel Core i7 32GB RAM 4 TB SSD W11 WLAN + BT](https://www.ebay.de/itm/257544211547?_skw=EliteDesk+800+G4+Mini&hash=item3bf6d4cc5b:g:3uAAAeSw37xqIC75) | workstation4u | was €429,00 on 2026-09-20 |
+| EliteDesk 800 G4 Mini | **€463,00** | €402,81 | €437,80 | [HP EliteDesk 800 G4 Mini Intel Core i5-8500T 16GB RAM 250GB SSD Win 11 WLAN](https://www.ebay.de/itm/257575043512?_skw=EliteDesk+800+G4+Mini&hash=item3bf8ab41b8:g:AjgAAeSw60hqNTN4) | workstation4u | 🔥 at/near buy-low target |
+| EliteDesk 800 G4 Mini | **€469,00** | €408,03 | €437,80 | [HP EliteDesk 800 G4 Desktop Mini Intel Core i5 8500T 512GB SSD 16GB Windows 11 P](https://www.ebay.de/itm/158337988435?_skw=EliteDesk+800+G4+Mini&hash=item24ddadf753:g:fgAAAeSwIDJqtdrl) | it-versand-com | 🔥 at/near buy-low target |
+| EliteDesk 800 G4 Mini | **€480,00** | €417,60 | €437,80 | [HP EliteDesk 800 G4 Mini Intel Core i5-8500 16GB RAM 250GB SSD Win 11 WLAN](https://www.ebay.de/itm/267706335053?_skw=EliteDesk+800+G4+Mini&hash=item3e548a7f4d:g:AjgAAeSw60hqNTN4) | workstation4u | was €463,00 on 2026-09-24 |
+| EliteDesk 800 G4 Mini | **€498,00** | €433,26 | €437,80 | [HP EliteDesk 800 G4 Mini Intel Core i5-8500T 16GB RAM 500GB SSD Win 11 WLAN](https://www.ebay.de/itm/267706330700?_skw=EliteDesk+800+G4+Mini&hash=item3e548a6e4c:g:AjgAAeSw60hqNTN4) | workstation4u | 🔥 at/near buy-low target |
+| EliteDesk 800 G4 Mini | **€498,00** | €433,26 | €437,80 | [HP EliteDesk 800 G4 Mini Intel Core i5-8500 16GB RAM 500GB SSD Win 11 WLAN](https://www.ebay.de/itm/267706336124?_skw=EliteDesk+800+G4+Mini&hash=item3e548a837c:g:AjgAAeSw60hqNTN4) | workstation4u | 🔥 at/near buy-low target |
+| EliteDesk 800 G4 Mini | **€499,00** | €434,13 | €437,80 | [HP EliteDesk 800 G4 Mini Intel Core i5-8600 16GB RAM 250GB SSD Win 11 WLAN](https://www.ebay.de/itm/257580620958?_skw=EliteDesk+800+G4+Mini&hash=item3bf9005c9e:g:AjgAAeSw60hqNTN4) | workstation4u | was €473,00 on 2026-09-24 |
 | DDR5 RDIMM | **€509,19** | €443,00 | €470,70 | [M321R2GA3BB6-CQK Samsung 16GB 1Rx8 DDR5-4800B PC5-38400 ECC Reg Speicher](https://www.ebay.de/itm/206747262700?_skw=DDR5+RDIMM&hash=item302318deec:g:zloAAOSwXU9m0A1V) | cloud_storage_corp | 🔥 at/near buy-low target |
-| Tesla T4 | **€539,99** | €469,79 | €539,76 | [NVIDIA Tesla T4 16GB GDDR6 PCIE GPU Graphics Accelerator Card](https://www.ebay.de/itm/168904080079?_skw=Tesla+T4&hash=item275377bacf:g:oHgAAeSwsuxrEobl) | muzoon_industry_2 | 🔥 at/near buy-low target |
-| Tesla T4 | **€548,15** | €476,89 | €539,76 | [NVIDIA Tesla T4 16GB Turing GPU GDDR6 Accelerator Card CUDA Grafikkarte-](https://www.ebay.de/itm/407338627084?_skw=Tesla+T4&hash=item5ed746300c:g:tF8AAeSw1oNq6tSN) | a30-136 | was €685,00 on 2026-11-04 |
-| Tesla T4 | **€559,99** | €487,19 | €539,76 | [NVIDIA Tesla T4 16GB GDDR6 PCIE GPU Graphics Accelerator Card](https://www.ebay.de/itm/407410242420?_skw=Tesla+T4&hash=item5edb8af374:g:GIAAAeSw-B9rEobo) | muzoon_official_store | 🔥 at/near buy-low target |
-| Tesla T4 | **€581,58** | €505,97 | €539,76 | [NVIDIA Tesla T4 16GB GDDR6 PCI-E 3.0 x16 Beschleunigerkarte](https://www.ebay.de/itm/327478328684?_skw=Tesla+T4&hash=item4c3f3abd6c:g:bs4AAeSwqcpqvtw6) | t-traderz | was €578,41 on 2026-11-26 |
-| Tesla T4 | **€599,00** | €521,13 | €539,76 | [Nvidia Tesla T4 16GB Tensor AI VDI Computing Server GPU 8-TFlops PCIe x16 Fanles](https://www.ebay.de/itm/407394625160?_skw=Tesla+T4&hash=item5eda9ca688:g:obMAAeSwIFxrCnES) | a30-136 | 🔥 at/near buy-low target |
-| Nvidia Quadro RTX | **€628,83** | €547,08 | €606,20 | [NVIDIA Quadro RTX 4000 Grafikkarte getestet gebraucht](https://www.ebay.de/itm/117547779862?_skw=Quadro+RTX&hash=item1b5e64c716:g:LgIAAeSwfAVrCyO9) | dr_nine | was €625,75 on 2026-11-29 |
-| Nvidia Quadro RTX | **€639,99** | €556,79 | €606,20 | [Nvidia Quadro RTX A2000 12GB GDDR6 192Bit Grafikkarte](https://www.ebay.de/itm/801005951822?_skw=Quadro+RTX&hash=itemba7facdb4e:g:8twAAeSwyQ1rE~iE) | hardwaredepot84 | 🔥 at/near buy-low target |
-| Nvidia Quadro RTX | **€650,00** | €565,50 | €606,20 | [NVIDIA QUADRO RTX 4000 8GB GDDR6 Graphic Card](https://www.ebay.de/itm/127218727595?_skw=Quadro+RTX&hash=item1d9ed3baab:g:Z7wAAeSwScZoa6Fp) | newdisk | 🔥 at/near buy-low target |
-| Nvidia Quadro RTX | **€650,00** | €565,50 | €606,20 | [NVIDIA QUADRO RTX 4000 8GB GDDR6 Graphic Card](https://www.ebay.de/itm/286690115998?_skw=Quadro+RTX&hash=item42c010019e:g:IxwAAOSwn2Nl6ozW) | ruixiu | 🔥 at/near buy-low target |
-| Nvidia Quadro RTX | **€654,51** | €569,42 | €606,20 | [NVIDIA QUADRO RTX 5000 16GB GDDR6 PCI-E Grafikkarte](https://www.ebay.de/itm/327443170270?_skw=Quadro+RTX&hash=item4c3d2243de:g:1zIAAOSwME5m21CG) | t-traderz | was €640,92 on 2026-11-07 |
-| Nvidia Quadro RTX | **€655,54** | €570,32 | €606,20 | [Dell NVIDIA QUADRO RTX 5000 16GB GDDR6 PCI-E Grafikkarte](https://www.ebay.de/itm/227644264536?_skw=Quadro+RTX&hash=item3500a7d058:g:1zIAAOSwME5m21CG) | t-traderz | 🔥 at/near buy-low target |
-| Nvidia Quadro RTX | **€661,71** | €575,69 | €606,20 | [NVIDIA Quadro RTX 4000 8GB GDDR6 Workstation Grafikkarte getestet gebraucht](https://www.ebay.de/itm/117547799171?_skw=Quadro+RTX&hash=item1b5e651283:g:-14AAeSwN5hrCyVf) | dr_nine | was €656,97 on 2026-11-29 |
-| RTX 5060 | **€750,00** | €652,50 | €693,12 | [Gainward GeForce RTX 5060 Ti Ghost OC 16GB GDDR7 PCIe x16 HDMI/DP](https://www.ebay.de/itm/820440237715?_skw=RTX+5060+16GB&hash=itembf060c8693:g:xpEAAeSwauFrFAJ4) | ligier36 | 🔥 at/near buy-low target |
-| HP Z8 G4 Workstation | **€1.089,00** | €947,43 | €1.086,60 | [24-Core HP Z840 Workstation 2x Intel Xeon E5-2678v3 RAM SSD AMD RX RTX Quadro](https://www.ebay.de/itm/264728950400?_skw=HP+Z8+G4&hash=item3da3133680:g:ZjgAAOSwUb9i0Xex) | workstation4u | was €1.019,00 on 2026-10-04 |
-| HP Z8 G4 Workstation | **€1.149,00** | €999,63 | €1.086,60 | [HP Z8 G4 Tower Workstation Xeon Silver 4108, 32GB RAM, Quadro P2200, 256GB NVMe](https://www.ebay.de/itm/128070724323?_skw=HP+Z8+G4&hash=item1dd19c2ae3:g:TZUAAeSwootrEPhn) | bargain*hardware | 🔥 at/near buy-low target |
-| HP Z8 G4 Workstation | **€1.156,00** | €1.005,72 | €1.086,60 | [HP Z8 G4 Tower Workstation 2x Xeon Gold 5118 12-Core, 32GB DDR4, Quadro P2200](https://www.ebay.de/itm/147562214584?_skw=HP+Z8+G4&hash=item225b64b4b8:g:Aw0AAeSwzXNrEeYL) | bargain*hardware | 🔥 at/near buy-low target |
+| Tesla T4 | **€539,99** | €469,79 | €535,70 | [NVIDIA Tesla T4 16GB GDDR6 PCIE GPU Graphics Accelerator Card](https://www.ebay.de/itm/168904080079?_skw=Tesla+T4&hash=item275377bacf:g:oHgAAeSwsuxrEobl) | muzoon_industry_2 | 🔥 at/near buy-low target |
+| Tesla T4 | **€548,15** | €476,89 | €535,70 | [NVIDIA Tesla T4 16GB Turing GPU GDDR6 Accelerator Card CUDA Grafikkarte-](https://www.ebay.de/itm/407338627084?_skw=Tesla+T4&hash=item5ed746300c:g:tF8AAeSw1oNq6tSN) | a30-136 | was €685,00 on 2026-11-04 |
+| Tesla T4 | **€559,99** | €487,19 | €535,70 | [NVIDIA Tesla T4 16GB GDDR6 PCIE GPU Graphics Accelerator Card](https://www.ebay.de/itm/407410242420?_skw=Tesla+T4&hash=item5edb8af374:g:GIAAAeSw-B9rEobo) | muzoon_official_store | 🔥 at/near buy-low target |
+| Tesla T4 | **€581,58** | €505,97 | €535,70 | [NVIDIA Tesla T4 16GB GDDR6 PCI-E 3.0 x16 Beschleunigerkarte](https://www.ebay.de/itm/327478328684?_skw=Tesla+T4&hash=item4c3f3abd6c:g:bs4AAeSwqcpqvtw6) | t-traderz | was €578,41 on 2026-11-26 |
+| Tesla T4 | **€599,00** | €521,13 | €535,70 | [Nvidia Tesla T4 16GB Tensor AI VDI Computing Server GPU 8-TFlops PCIe x16 Fanles](https://www.ebay.de/itm/407394625160?_skw=Tesla+T4&hash=item5eda9ca688:g:obMAAeSwIFxrCnES) | a30-136 | 🔥 at/near buy-low target |
+| Nvidia Quadro RTX | **€628,83** | €547,08 | €605,60 | [NVIDIA Quadro RTX 4000 Grafikkarte getestet gebraucht](https://www.ebay.de/itm/117547779862?_skw=Quadro+RTX&hash=item1b5e64c716:g:LgIAAeSwfAVrCyO9) | dr_nine | was €625,75 on 2026-11-29 |
+| Nvidia Quadro RTX | **€639,99** | €556,79 | €605,60 | [Nvidia Quadro RTX A2000 12GB GDDR6 192Bit Grafikkarte](https://www.ebay.de/itm/801005951822?_skw=Quadro+RTX&hash=itemba7facdb4e:g:8twAAeSwyQ1rE~iE) | hardwaredepot84 | 🔥 at/near buy-low target |
+| Nvidia Quadro RTX | **€650,00** | €565,50 | €605,60 | [NVIDIA QUADRO RTX 4000 8GB GDDR6 Graphic Card](https://www.ebay.de/itm/286690115998?_skw=Quadro+RTX&hash=item42c010019e:g:IxwAAOSwn2Nl6ozW) | ruixiu | 🔥 at/near buy-low target |
+| Nvidia Quadro RTX | **€650,00** | €565,50 | €605,60 | [NVIDIA QUADRO RTX 4000 8GB GDDR6 Graphic Card](https://www.ebay.de/itm/127218727595?_skw=Quadro+RTX&hash=item1d9ed3baab:g:Z7wAAeSwScZoa6Fp) | newdisk | 🔥 at/near buy-low target |
+| Nvidia Quadro RTX | **€654,51** | €569,42 | €605,60 | [NVIDIA QUADRO RTX 5000 16GB GDDR6 PCI-E Grafikkarte](https://www.ebay.de/itm/327443170270?_skw=Quadro+RTX&hash=item4c3d2243de:g:1zIAAOSwME5m21CG) | t-traderz | was €640,92 on 2026-11-07 |
+| Nvidia Quadro RTX | **€655,54** | €570,32 | €605,60 | [Dell NVIDIA QUADRO RTX 5000 16GB GDDR6 PCI-E Grafikkarte](https://www.ebay.de/itm/227644264536?_skw=Quadro+RTX&hash=item3500a7d058:g:1zIAAOSwME5m21CG) | t-traderz | 🔥 at/near buy-low target |
+| Nvidia Quadro RTX | **€661,71** | €575,69 | €605,60 | [NVIDIA Quadro RTX 4000 8GB GDDR6 Workstation Grafikkarte getestet gebraucht](https://www.ebay.de/itm/117547799171?_skw=Quadro+RTX&hash=item1b5e651283:g:-14AAeSwN5hrCyVf) | dr_nine | was €656,97 on 2026-11-29 |
+| RTX 5060 | **€700,00** | €609,00 | €693,12 | [Gainward GeForce RTX 5060 Ti Ghost OC 16GB GDDR7 PCIe x16 HDMI/DP](https://www.ebay.de/itm/820440237715?_skw=RTX+5060+16GB&hash=itembf060c8693:g:xpEAAeSwauFrFAJ4) | ligier36 | was €750,00 on 2026-12-05 |
+| RTX 5060 | **€750,00** | €652,50 | €693,12 | [GIGABYTE NVIDIA GeForce RTX 5060 Ti Gaming 16GB Grafikkarte 3 Lüfter](https://www.ebay.de/itm/880184633918?_skw=RTX+5060+16GB&hash=itemccef17aa3e:g:rvUAAeSwamZrFcp6) | marcobackes | 🔥 at/near buy-low target |
+| HP Z8 G4 Workstation | **€1.089,00** | €947,43 | €1.080,80 | [24-Core HP Z840 Workstation 2x Intel Xeon E5-2678v3 RAM SSD AMD RX RTX Quadro](https://www.ebay.de/itm/264728950400?_skw=HP+Z8+G4&hash=item3da3133680:g:ZjgAAOSwUb9i0Xex) | workstation4u | was €1.019,00 on 2026-10-04 |
+| HP Z8 G4 Workstation | **€1.151,00** | €1.001,37 | €1.080,80 | [HP Z8 G4 Tower Workstation Xeon Silver 4108, 32GB RAM, Quadro P2200, 256GB NVMe](https://www.ebay.de/itm/128070724323?_skw=HP+Z8+G4&hash=item1dd19c2ae3:g:TZUAAeSwootrEPhn) | bargain*hardware | was €1.149,00 on 2026-12-04 |
+| HP Z8 G4 Workstation | **€1.159,00** | €1.008,33 | €1.080,80 | [HP Z8 G4 Tower Workstation 2x Xeon Gold 5118 12-Core, 32GB DDR4, Quadro P2200](https://www.ebay.de/itm/147562214584?_skw=HP+Z8+G4&hash=item225b64b4b8:g:Aw0AAeSwzXNrEeYL) | bargain*hardware | was €1.156,00 on 2026-12-04 |
 | Gaming PC mit RTX 3080 | **€1.199,99** | €1.043,99 | €1.191,60 | [* ASUS ROG Strix GT15 G15CF Gaming PC * Win 11 i7-12700 32GB 1TB RTX 3080-10GB *](https://www.ebay.de/itm/327340158132?_skw=Gaming+PC+RTX+3080&hash=item4c36fe6cb4:g:sFUAAeSwjPFqmY65) | burg0152 | 🔥 at/near buy-low target |
-| RTX 4070 Ti Super | **€1.200,00** | €1.044,00 | €1.099,60 | [Palit GeForce RTX 4070 Ti SUPER GamingPro 16GB](https://www.ebay.de/itm/920100676382?_skw=RTX+4070+Ti+Super&hash=itemd63a46231e:g:ATsAAeSwRbtq6c8i) | baheim5577 | was €1.300,00 on 2026-11-03 |
+| RTX 4070 Ti Super | **€1.200,00** | €1.044,00 | €1.099,70 | [Palit GeForce RTX 4070 Ti SUPER GamingPro 16GB](https://www.ebay.de/itm/920100676382?_skw=RTX+4070+Ti+Super&hash=itemd63a46231e:g:ATsAAeSwRbtq6c8i) | baheim5577 | was €1.300,00 on 2026-11-03 |
 | Gaming PC mit RTX 3080 | **€1.200,00** | €1.044,00 | €1.191,60 | [High-End Gaming PC - Ryzen 7 5800X / RTX 3080 / 32GB RAM](https://www.ebay.de/itm/187370185369?_skw=Gaming+PC+RTX+3080&hash=item2ba0222299:g:w0UAAeSwIcFoXs7W) | flchue0 | 🔥 at/near buy-low target |
-| RTX 4080 Super | **€1.249,00** | €1.086,63 | €1.192,00 | [MSI GeForce RTX 4080 Super Expert 16GB GDDR6X PCIe 4.0 HDMI&DP - Limited Edition](https://www.ebay.de/itm/257875132895?_skw=RTX+4080+Super&hash=item3c0a8e41df:g:QPwAAeSwqW5rCZIU) | 3011alex3011 | was €1.499,00 on 2026-11-27 |
-| HP Z8 G4 Workstation | **€1.249,00** | €1.086,63 | €1.086,60 | [HP Z8 G4 Configurable Workstation 2nd Gen Scalable 512GB DDR4 Nvidia RTX GPU Lot](https://www.ebay.de/itm/405977260845?_skw=HP+Z8+G4&hash=item5e8621632d:g:5ZYAAeSw4n5qu~s1) | bargain*hardware | was €1.049,00 on 2026-10-04 |
 | Gaming PC mit RTX 3080 | **€1.250,00** | €1.087,50 | €1.191,60 | [Gaming PC - Ryzen 7 5800X, RTX 3080, 16GB RAM, 2TB M2 SSD](https://www.ebay.de/itm/257292425583?_skw=Gaming+PC+RTX+3080&hash=item3be7d2d96f:g:OUkAAeSwmtxpWjaL) | crank9571 | 🔥 at/near buy-low target |
 | Gaming PC mit RTX 3080 | **€1.250,00** | €1.087,50 | €1.191,60 | [gaming pc rtx 3080](https://www.ebay.de/itm/386985802553?_skw=Gaming+PC+RTX+3080&hash=item5a1a26bb39:g:CeYAAOSw68hmOVzA) | finn-ga-0 | 🔥 at/near buy-low target |
-| RTX 5070 16GB | **€1.269,00** | €1.104,03 | €1.119,20 | [Gainward GeForce RTX 5070 Ti Phoenix-S NVIDIA 16 GB GDDR7](https://www.ebay.de/itm/327459944830?_skw=RTX+5070+16GB&hash=item4c3e22397e:g:c~gAAeSwU-tq-1IU) | horstadler | was €1.300,00 on 2026-11-17 |
+| RTX 5070 16GB | **€1.272,31** | €1.106,91 | €1.119,20 | [GIGABYTE GeForce RTX 5070 Ti WINDFORCE OC SFF 16G Grafikkarte - 16GB GDDR7 2.1a](https://www.ebay.de/itm/257881033700?_skw=RTX+5070+16GB&hash=item3c0ae84be4:g:5CcAAeSwWrJrDzqy) | raab_hs | was €1.333,00 on 2026-12-01 |
 | Gaming PC mit RTX 3080 | **€1.280,00** | €1.113,60 | €1.191,60 | [Gaming PC \| Ryzen 7 5800X \| RTX 3080 10GB LHR \| 32GB RAM \| 1TB SSD](https://www.ebay.de/itm/397164256903?_skw=Gaming+PC+RTX+3080&hash=item5c78d59e87:g:-5gAAeSwqhJo8VWC) | yas_736170 | 🔥 at/near buy-low target |
 | Gaming PC mit RTX 3080 | **€1.299,00** | €1.130,13 | €1.191,60 | [gaming pc rtx 3080](https://www.ebay.de/itm/365339641158?_skw=Gaming+PC+RTX+3080&hash=item550ff08546:g:K2oAAOSwrz5nhAqm) | adrian.l40 | 🔥 at/near buy-low target |
 | Gaming PC mit RTX 3080 | **€1.299,00** | €1.130,13 | €1.191,60 | [Gebrauchter Gaming PC Funktioniert Einwandfrei Mit RTX 3080](https://www.ebay.de/itm/117312633083?_skw=Gaming+PC+RTX+3080&hash=item1b5060b8fb:g:41EAAeSwvqJqXhr~) | endersbach | 🔥 at/near buy-low target |
-| RTX 4080 Super | **€1.300,00** | €1.131,00 | €1.192,00 | [GIGABYTE NVIDIA GeForce RTX 4080 SUPER 16GB GAMING OC 16G Grafikkarte](https://www.ebay.de/itm/336904144448?_skw=RTX+4080+Super&hash=item4e710d4640:g:OQQAAeSwu-1q3ggZ) | ti_848438 | 🔥 at/near buy-low target |
+| RTX 4080 Super | **€1.300,00** | €1.131,00 | €1.193,80 | [GIGABYTE NVIDIA GeForce RTX 4080 SUPER 16GB GAMING OC 16G Grafikkarte](https://www.ebay.de/itm/336904144448?_skw=RTX+4080+Super&hash=item4e710d4640:g:OQQAAeSwu-1q3ggZ) | ti_848438 | 🔥 at/near buy-low target |
 | Gaming PC mit RTX 3080 | **€1.300,00** | €1.131,00 | €1.191,60 | [Gaming PC RTX 3080 / Ryzen 7 5800x / 16GB RAM](https://www.ebay.de/itm/256203923117?_skw=Gaming+PC+RTX+3080&hash=item3ba6f19ead:g:WJIAAOSwFwZk8iB6) | avysense | 🔥 at/near buy-low target |
 | Gaming PC mit RTX 3080 | **€1.300,00** | €1.131,00 | €1.191,60 | [Gaming PC I7 12700k, 32GB RAM, RTX 3080, weiß, gebraucht](https://www.ebay.de/itm/166576197152?_skw=Gaming+PC+RTX+3080&hash=item26c8b70e20:g:90wAAOSwlupluncN) | martrs80 | 🔥 at/near buy-low target |
 | Gaming PC mit RTX 3080 | **€1.300,00** | €1.131,00 | €1.191,60 | [High-End Gaming PC: RTX 3080ti, Ryzen 5, 32GB RAM, 2TB NVME \| Wasserkühlung](https://www.ebay.de/itm/376216175153?_skw=Gaming+PC+RTX+3080&hash=item57983b4231:g:RnsAAeSw90loFIkR) | j547v-18 | 🔥 at/near buy-low target |
 | Gaming PC mit RTX 3080 | **€1.300,00** | €1.131,00 | €1.191,60 | [Gaming-PC Weiß/Schwarz \| RTX 3080 10GB \| i5-14600KF \| 32GB RAM](https://www.ebay.de/itm/198842821196?_skw=Gaming+PC+RTX+3080&hash=item2e4bf4aa4c:g:J-YAAeSw49lq1MgL) | dbdooob_3 | 🔥 at/near buy-low target |
 | Gaming PC mit RTX 3080 | **€1.350,00** | €1.174,50 | €1.191,60 | [GAMING PC RTX 3080 I9 11900K DOMINATOR](https://www.ebay.de/itm/315700980425?_skw=Gaming+PC+RTX+3080&hash=item49813eaac9:g:ai4AAOSw-oFmzKGH) | mafie73 | 🔥 at/near buy-low target |
 | Gaming PC mit RTX 3080 | **€1.369,00** | €1.191,03 | €1.191,60 | [AMD Ryzen 9 12-Core Gaming PC, 32GB RAM, RTX 3080, 1TB SSD, Win11, Blu-ray, WLAN](https://www.ebay.de/itm/267512747209?_skw=Gaming+PC+RTX+3080&hash=item3e490094c9:g:DeMAAeSwEeRorsRz) | workstation4u | was €1.249,00 on 2026-08-23 |
-| RTX 3090 | **€1.400,00** | €1.218,00 | €1.328,00 | [Palit GeForce RTX 3090 GameRock 24GB GDDR6X – inkl. OVP](https://www.ebay.de/itm/880175825018?_skw=RTX+3090&hash=itemccee91407a:g:DYUAAeSwKl9rDaXD) | dane018 | 🔥 at/near buy-low target |
-| RTX 3090 | **€1.427,74** | €1.242,13 | €1.328,00 | [ASUS GeForce RTX 3090 TUF OC GAMING 24GB GDDR6X Graphics Card](https://www.ebay.de/itm/801004937390?_skw=RTX+3090&hash=itemba7f9d60ae:g:y1kAAeSwE6xrDciw) | tso-jt | 🔥 at/near buy-low target |
-| RTX 3090 | **€1.450,00** | €1.261,50 | €1.328,00 | [Gainward GeForce RTX 3090 Phantom GS 24GB GDDR6X PCIe Grafikkarte DP/HDMI](https://www.ebay.de/itm/940139617866?_skw=RTX+3090&hash=itemdae4b01e4a:g:EocAAeSwhXprECxb) | karsten1010 | was €1.490,00 on 2026-12-03 |
-| RTX 3090 | **€1.470,00** | €1.278,90 | €1.328,00 | [Manli GeForce RTX 3090 24GB GDDR6X 384bit videocard](https://www.ebay.de/itm/267856606127?_skw=RTX+3090&hash=item3e5d7f73af:g:2AwAAeSwIOlrCghF) | it-man | was €1.500,00 on 2026-11-28 |
-| RTX 3090 | **€1.499,00** | €1.304,13 | €1.328,00 | [Gainward GeForce RTX 3090 Phoenix 24GB GDDR6X Grafikkarte](https://www.ebay.de/itm/920212941455?_skw=RTX+3090&hash=itemd640f72a8f:g:ZfAAAeSwnsFrEPsN) | floriakorotschenk_0 | 🔥 at/near buy-low target |
-| RTX 3090 | **€1.499,00** | €1.304,13 | €1.328,00 | [ASUS ROG Strix GeForce RTX 3090 OC 24GB GDDR6X Grafikkarte](https://www.ebay.de/itm/820403355041?_skw=RTX+3090&hash=itembf03d9bda1:g:~FwAAeSw6hxrCNVl) | ko_458582 | was €1.650,00 on 2026-11-27 |
-| RTX 3090 | **€1.500,00** | €1.305,00 | €1.328,00 | [Palit GameRock NVIDIA GeForce RTX 3090 24GB GDDR6X PCIe 4.0 ARGB](https://www.ebay.de/itm/327474643034?_skw=RTX+3090&hash=item4c3f02805a:g:MzIAAeSwe-9rBe4y) | sbas87 | was €1.600,00 on 2026-11-25 |
-| RTX 3090 | **€1.500,00** | €1.305,00 | €1.328,00 | [Gainward GeForce RTX 3090 Phoenix 24GB HDMI/DP PCIe x16 3-Lüfter](https://www.ebay.de/itm/820437878854?_skw=RTX+3090&hash=itembf05e88846:g:Oz4AAeSw~7hrE2Dt) | corebyte2026 | 🔥 at/near buy-low target |
-| RTX 3090 | **€1.500,00** | €1.305,00 | €1.328,00 | [ASUS TUF RTX 3090 OC 24GB KI Local AI Gaming Inkl. OVP Leise TOP](https://www.ebay.de/itm/407381940657?_skw=RTX+3090&hash=item5ed9db19b1:g:KtAAAeSw8~9rA2FY) | mugin_15 | was €1.650,00 on 2026-11-23 |
-| RTX 3090 | **€1.512,10** | €1.315,53 | €1.328,00 | [EVGA FTW3 ULTRA RTX 3090 24GB VRAM](https://www.ebay.de/itm/860171467962?_skw=RTX+3090&hash=itemc84636fcba:g:2NgAAeSwVkhrBLmB) | vikpona-0 | was €1.660,40 on 2026-11-24 |
-| RTX 3090 | **€1.520,00** | €1.322,40 | €1.328,00 | [Gigabyte Gaming OC RTX3090 24GB GDDR6X 384bit videocard](https://www.ebay.de/itm/267858176886?_skw=RTX+3090&hash=item3e5d976b76:g:k5UAAeSwx3ZrDHFa) | it-man | was €1.530,00 on 2026-11-30 |
+| RTX 3090 | **€1.390,00** | €1.209,30 | €1.320,00 | [Gainward GeForce RTX 3090 Phantom GS 24GB GDDR6X PCIe Grafikkarte DP/HDMI](https://www.ebay.de/itm/940139617866?_skw=RTX+3090&hash=itemdae4b01e4a:g:EocAAeSwhXprECxb) | karsten1010 | was €1.490,00 on 2026-12-03 |
+| RTX 3090 | **€1.427,74** | €1.242,13 | €1.320,00 | [ASUS GeForce RTX 3090 TUF OC GAMING 24GB GDDR6X Graphics Card](https://www.ebay.de/itm/801004937390?_skw=RTX+3090&hash=itemba7f9d60ae:g:y1kAAeSwE6xrDciw) | tso-jt | 🔥 at/near buy-low target |
+| RTX 3090 | **€1.450,00** | €1.261,50 | €1.320,00 | [Palit GeForce RTX 3090 GameRock OC 24GB GDDR6X – Top Zustand (KI / LLM / Gaming)](https://www.ebay.de/itm/327474643034?_skw=RTX+3090&hash=item4c3f02805a:g:MzIAAeSwe-9rBe4y) | sbas87 | was €1.600,00 on 2026-11-25 |
+| RTX 3090 | **€1.470,00** | €1.278,90 | €1.320,00 | [Manli GeForce RTX 3090 24GB GDDR6X 384bit videocard](https://www.ebay.de/itm/267856606127?_skw=RTX+3090&hash=item3e5d7f73af:g:2AwAAeSwIOlrCghF) | it-man | was €1.500,00 on 2026-11-28 |
+| RTX 3090 | **€1.499,00** | €1.304,13 | €1.320,00 | [Gainward GeForce RTX 3090 Phoenix 24GB GDDR6X Grafikkarte](https://www.ebay.de/itm/920212941455?_skw=RTX+3090&hash=itemd640f72a8f:g:ZfAAAeSwnsFrEPsN) | floriakorotschenk_0 | 🔥 at/near buy-low target |
+| RTX 3090 | **€1.499,00** | €1.304,13 | €1.320,00 | [ASUS ROG Strix GeForce RTX 3090 OC 24GB GDDR6X Grafikkarte](https://www.ebay.de/itm/820403355041?_skw=RTX+3090&hash=itembf03d9bda1:g:~FwAAeSw6hxrCNVl) | ko_458582 | was €1.650,00 on 2026-11-27 |
+| RTX 3090 | **€1.499,00** | €1.304,13 | €1.320,00 | [EVGA GeForce RTX 3090 FTW3 Ultra, 24G-P5-3987-KR, 24GB GDDR6X *ovp*](https://www.ebay.de/itm/287734650900?_skw=RTX+3090&hash=item42fe525814:g:8Q0AAeSwvG9q-dqm) | paramedic-xtreme | was €1.799,00 on 2026-11-17 |
+| RTX 3090 | **€1.499,00** | €1.304,13 | €1.320,00 | [KFA2 GeForce RTX 3090 SG 1-Click OC 24GB GDDR6X – getestet, OVP – KI/LLM](https://www.ebay.de/itm/920157382527?_skw=RTX+3090&hash=itemd63da7677f:g:byIAAeSwlKlq~LIw) | flo216168 | was €1.699,00 on 2026-11-19 |
+| RTX 3090 | **€1.500,00** | €1.305,00 | €1.320,00 | [Gainward Phoenix GeForce RTX 3090 24GB GDDR6X PCIe x16 HDMI/DP](https://www.ebay.de/itm/147717232208?_skw=RTX+3090&hash=item2264a21650:g:zDUAAeSwUb5rFdME) | acd1163 | 🔥 at/near buy-low target |
+| RTX 3090 | **€1.500,00** | €1.305,00 | €1.320,00 | [ASUS TUF RTX 3090 OC 24GB KI Local AI Gaming Inkl. OVP Leise TOP](https://www.ebay.de/itm/407381940657?_skw=RTX+3090&hash=item5ed9db19b1:g:KtAAAeSw8~9rA2FY) | mugin_15 | was €1.650,00 on 2026-11-23 |
+| RTX 3090 | **€1.512,10** | €1.315,53 | €1.320,00 | [EVGA FTW3 ULTRA RTX 3090 24GB VRAM](https://www.ebay.de/itm/860171467962?_skw=RTX+3090&hash=itemc84636fcba:g:2NgAAeSwVkhrBLmB) | vikpona-0 | was €1.660,40 on 2026-11-24 |
 | Mac Studio Ultra | **€3.700,00** | €3.219,00 | €3.544,29 | [Apple Mac Studio M2 Ultra 2023 \| 24C CPU \| 60C GPU \| 64 GB RAM \| 1 TB SSD](https://www.ebay.de/itm/960222357264?_skw=Mac+Studio+Ultra&hash=itemdf91b66710:g:kBgAAeSwPH1rBggj) | mdeek | was €4.367,16 on 2026-11-25 |
+| Mac Studio Ultra | **€3.799,00** | €3.305,13 | €3.544,29 | [Apple Mac Studio M2 Ultra 2023 \| 24C CPU \| 60C GPU \| 64 GB RAM \| 4 TB SSD MwSt.](https://www.ebay.de/itm/117560421732?_skw=Mac+Studio+Ultra&hash=item1b5f25ad64:g:WggAAeSwAUNq~xTI) | mac-store24 | 🔥 at/near buy-low target |
 | Mac Studio Ultra | **€3.806,81** | €3.311,92 | €3.544,29 | [Apple Mac Studio 2022 M1 Ultra-Chip / 20C CPU / 48C GPU / 64GB / 1TB SSD](https://www.ebay.de/itm/296590641248?_skw=Mac+Studio+Ultra&hash=item450e2e0860:g:XCMAAOSwrslmojZV) | stefanchristou | 🔥 at/near buy-low target |
 | Mac Studio Ultra | **€3.850,00** | €3.349,50 | €3.544,29 | [Apple Mac Studio M.2 Ultra, 64 GB RAM, 1 TB SSD, 60 CORE GPU inkl. OVP](https://www.ebay.de/itm/168894140557?_skw=Mac+Studio+Ultra&hash=item2752e0108d:g:-WoAAeSwP3prDFLe) | phil365de | 🔥 at/near buy-low target |
 | Mac Studio Ultra | **€3.950,00** | €3.436,50 | €3.544,29 | [Apple Mac Studio M1 Ultra 20C CPU 64C GPU 64GB RAM 1TB SSD mit Apple Care+ OVP](https://www.ebay.de/itm/237039451061?_skw=Mac+Studio+Ultra&hash=item3730a6fbb5:g:4YwAAeSwo5FqlGMK) | wodcleaner | 🔥 at/near buy-low target |
 
 ## 📊 Used-market index & movers
 
-**Market index: +2,4 %** — mean change of 30 category medians vs. their reference scan (~7 days back). Positive = market heating up (shortage pressure); negative = cooling.
+**Market index: +2,2 %** — mean change of 30 category medians vs. their reference scan (~7 days back). Positive = market heating up (shortage pressure); negative = cooling.
 
 **Risers**
 
 | Category | Latest median | Reference | Change |
 |---|---|---|---|
-| AMD Ryzen AI Max 395 (Strix Halo) | **€2.899,00** | €1.900,00 (2026-11-29) | **+52,6 %** |
-| Mac Studio Ultra | **€4.990,00** | €4.430,36 (2026-11-29) | **+12,6 %** |
-| DDR4 RDIMM 32GB | **€167,45** | €149,99 (2026-11-29) | **+11,6 %** |
-| Gaming PC mit RTX 3090 | **€2.599,00** | €2.374,50 (2026-11-29) | **+9,5 %** |
-| X99 Mainboard | **€199,00** | €192,00 (2026-11-29) | **+3,6 %** |
+| AMD Ryzen AI Max 395 (Strix Halo) | **€2.899,00** | €2.000,00 (2026-11-30) | **+45,0 %** |
+| DDR4 RDIMM 32GB | **€172,45** | €149,99 (2026-11-30) | **+15,0 %** |
+| Gaming PC mit RTX 3090 | **€2.599,00** | €2.374,50 (2026-11-30) | **+9,5 %** |
+| Mac Studio Ultra | **€4.711,44** | €4.310,95 (2026-11-30) | **+9,3 %** |
+| Lenovo ThinkStation P920 | **€2.350,00** | €2.174,50 (2026-11-30) | **+8,1 %** |
 
 **Fallers**
 
 | Category | Latest median | Reference | Change |
 |---|---|---|---|
-| EliteDesk 800 G5 Mini | **€245,00** | €264,50 (2026-11-29) | **-7,4 %** |
-| Xeon E5-2690v4 | **€50,19** | €52,25 (2026-11-29) | **-3,9 %** |
-| Tesla P40 | **€277,99** | €289,00 (2026-11-29) | **-3,8 %** |
-| RTX 5070 16GB | **€1.589,00** | €1.649,00 (2026-11-29) | **-3,6 %** |
-| RTX 3090 | **€1.600,00** | €1.650,00 (2026-11-29) | **-3,0 %** |
+| RTX 5060 | **€800,00** | €962,08 (2026-11-30) | **-16,8 %** |
+| NVMe SSD 2TB | **€210,00** | €220,57 (2026-11-30) | **-4,8 %** |
+| Tesla P40 | **€277,99** | €289,88 (2026-11-30) | **-4,1 %** |
+| Xeon E5-2690v4 | **€50,19** | €52,25 (2026-11-30) | **-3,9 %** |
+| EliteDesk 800 G5 Mini | **€239,95** | €249,00 (2026-11-30) | **-3,6 %** |
 
 
 ## AMD Ryzen AI Max 395 (Strix Halo) (3 items)
@@ -193,7 +194,7 @@ _Window €1.543–3.000 · median **€2.899,00** · cheapest **€1.900,00** �
 
 ## DDR4 RDIMM 32GB (38 items)
 
-_Window €120–225 · median **€167,45** · cheapest **€120,00** · 9 at/near buy-low · 30d €149,99→€167,45 (30d) · median €5,23/GB_
+_Window €120–225 · median **€172,45** · cheapest **€120,00** · 8 at/near buy-low · 30d €149,99→€172,45 (30d) · median €5,39/GB_
 
 | Price | Net (−13 %) | €/GB | Condition | Title | Seller | Note |
 |---|---|---|---|---|---|---|
@@ -203,7 +204,6 @@ _Window €120–225 · median **€167,45** · cheapest **€120,00** · 9 at/n
 | **€120,00** | €104,40 | 3,75/GB | Gebraucht | [Samsung DDR4 32GB (2x16GB) PC4 2400T M393A2K40CB1-CRC4Q Server Arbeitsspeiche...](https://www.ebay.de/itm/168379524648?_skw=DDR4+RDIMM+32GB&hash=item273433a628:g:zn0AAeSwIDhqCE0u) | logihanns | 🔥 at/near buy-low target |
 | **€125,00** | €108,75 | 3,91/GB | Gebraucht | [32 GB (2x16 GB) SK hynix DDR4 2400MHz HMA42GR7AFR4N-UH 2Rx4 RDIMM ECC Server RAM](https://www.ebay.de/itm/336914641506?_skw=DDR4+RDIMM+32GB&hash=item4e71ad7262:g:cHYAAeSw6WBrBbY5) | gear_bulimia | 🔥 at/near buy-low target |
 | **€125,00** | €108,75 | 3,91/GB | Gebraucht | [32GB DDR4-2400 ECC REG RDIMM SK hynix HMA84GR7MFR4N-UH](https://www.ebay.de/itm/227635273837?_skw=DDR4+RDIMM+32GB&hash=item35001ea06d:g:-U8AAeSwS8prCa9e) | darkwing_duck4 | 🔥 at/near buy-low target · was €139,00 on 2026-11-28 |
-| **€125,00** | €108,75 | 3,91/GB | Gebraucht | [HP Server RAM Samsung M393A4K40CB2-CVFBY 32GB 2Rx4 PC4 DDR4 ECC HPE P03052-91](https://www.ebay.de/itm/206744047789?_skw=DDR4+RDIMM+32GB&hash=item3022e7d0ad:g:ZwEAAeSwXFBrEXYz) | peter.pan83 | 🔥 at/near buy-low target |
 | **€129,00** | €112,23 | 4,03/GB | Gebraucht | [SK Hynix 32GB 2x16GB DDR4 2400MHz ECC Registered RDIMM Server RAM 1Rx4 HP](https://www.ebay.de/itm/198558526885?_skw=DDR4+RDIMM+32GB&hash=item2e3b02ada5:g:0isAAeSwmiFqeGJV) | *pseil* | 🔥 at/near buy-low target |
 | **€135,00** | €117,45 | 4,22/GB | Gebraucht | [Micron 32GB 2x 16GB DDR4-2666 RDIMM SDRAM Server ECC RAM MTA18ASF2G72PDZ-2G6E1](https://www.ebay.de/itm/800965454378?_skw=DDR4+RDIMM+32GB&hash=itemba7d42ea2a:g:~DkAAeSw-hpq6TcV) | sternjaeger_57 | 🔥 at/near buy-low target · was €170,00 on 2026-11-25 |
 | **€138,00** | €120,06 | 4,31/GB | Gebraucht | [32GB SK Hynix DDR4 2400MHz ECC REG Server RAM HMA84GR7MFR4N-UH PC4-19200R](https://www.ebay.de/itm/800281654147?_skw=DDR4+RDIMM+32GB&hash=itemba5480f383:g:2NgAAeSwebNqR36M) | mubidonline | ok |
@@ -212,15 +212,17 @@ _Window €120–225 · median **€167,45** · cheapest **€120,00** · 9 at/n
 | **€140,00** | €121,80 | 4,38/GB | Gebraucht | [Crucial 32GB Kit (2x16GB) DDR4-2133 PC4-17000 ECC Registered RDIMM 288-Pin](https://www.ebay.de/itm/257863610829?_skw=DDR4+RDIMM+32GB&hash=item3c09de71cd:g:55cAAeSwhW5rATzA) | someonenm | ok |
 | **€140,00** | €121,80 | 4,38/GB | Gebraucht | [Samsung 32 GB DDR4 2400T ECC RAM](https://www.ebay.de/itm/336926447269?_skw=DDR4+RDIMM+32GB&hash=item4e726196a5:g:RToAAeSwvJhrEGFP) | freerider2707 | ok |
 | **€150,00** | €130,50 | 4,69/GB | Gebraucht | [32GB (2x 16GB) SK Hynix DDR4 2666MHz ECC REG RDIMM Server RAM HMA82GR7CJR8N-VK](https://www.ebay.de/itm/128204987294?_skw=DDR4+RDIMM+32GB&hash=item1dd99cdb9e:g:p9sAAeSwnfpq~wtE) | eg5290 | ok · was €160,00 on 2026-11-20 |
-| **€150,00** | €130,50 | 4,69/GB | Gebraucht | [2× Kingston 16GB DDR4-2400 ECC RDIMM Server RAM](https://www.ebay.de/itm/168658844909?_skw=DDR4+RDIMM+32GB&hash=item2744d9bced:g:RcQAAeSw2npqmHCa) | sold.from.tallinn | ok |
 | **€159,00** | €138,33 | 4,97/GB | Gebraucht | [32GB SK Hynix DDR4-2666 ECC REG RDIMM 2Rx4 PC4-21300 Server RAM HMA84GR7AFR4N-VK](https://www.ebay.de/itm/820436570882?_skw=DDR4+RDIMM+32GB&hash=itembf05d49302:g:TVkAAeSwvY9rEwe7) | 69s0bl | ok |
+| **€159,00** | €138,33 | 4,97/GB | Gebraucht | [32GB (2x 16GB) HPE DDR4-2666V 1Rx4 ECC RDIMM Server RAM 840757-091 ProLiant](https://www.ebay.de/itm/307322559902?_skw=DDR4+RDIMM+32GB&hash=item478dda1d9e:g:pAoAAeSwTqhrFo-m) | kiridelin0 | ok |
 | **€160,00** | €139,20 | 5,00/GB | Gebraucht | [2x SK hynix 16GB PC4-2666V ECC RDIMM 1Rx4 32GB DDR4 HMA82GR7DJR4N-VK](https://www.ebay.de/itm/307115421140?_skw=DDR4+RDIMM+32GB&hash=item4781816dd4:g:RYwAAeSwAfJqeALy) | ram_specialist | ok |
 | **€165,00** | €143,55 | 5,16/GB | Gebraucht | [32GB DDR4-2400 ECC REG RDIMM SK hynix HMA84GR7MFR4N-UH 2Rx4 PC4-2400T Server](https://www.ebay.de/itm/168760709949?_skw=DDR4+RDIMM+32GB&hash=item274aec133d:g:BX4AAeSwADBqwj2v) | tomkisch | ok |
 | **€169,90** | €147,81 | 5,31/GB | Gebraucht | [HP 32GB 728629-B21 774175-001 752370-091 DDR4 ECC RAM 2Rx4 PC4-2133P-R REG RDIMM](https://www.ebay.de/itm/363751412510?_skw=DDR4+RDIMM+32GB&hash=item54b146131e:g:IP8AAOSwdgBgXL~3) | superfonse2000 | ok |
+| **€175,00** | €152,25 | 5,47/GB | Gebraucht | [SK hynix HMA84GR7AFR4N-UH Server-Speicher DDR4 SDRAM 32 GB](https://www.ebay.de/itm/880186454720?_skw=DDR4+RDIMM+32GB&hash=itemccef3372c0:g:UGMAAeSwI4lrFosu) | toffer-adi | ok |
 | **€175,00** | €152,25 | 5,47/GB | Gebraucht | [SAMSUNG M393A4K40BB0-CPB0Q - 32GB DDR4 RAM 2Rx4 PC4-2133P RA0](https://www.ebay.de/itm/168214925346?_skw=DDR4+RDIMM+32GB&hash=item272a641022:g:8QwAAeSwprZprTHS) | dumpling58 | ok · was €159,00 on 2026-10-23 |
 | **€175,00** | €152,25 | 5,47/GB | Gebraucht | [Micron 32 GB DDR4-2666 ECC RDIMM MTA36ASF4G72PZ Server RAM](https://www.ebay.de/itm/257727108507?_skw=DDR4+RDIMM+32GB&hash=item3c01bb959b:g:GCQAAeSwuQVqnT-5) | cloudtastic | ok |
 | **€178,50** | €155,29 | 5,58/GB | Gebraucht | [32 GB Samsung M393A4K40BB2-CTD6Q 32-GB-DDR4-2666 ECC-RDIMM](https://www.ebay.de/itm/377681485470?_skw=DDR4+RDIMM+32GB&hash=item57ef921e9e:g:8GsAAeSwriFrCYJP) | sacosoftwarean-0 | ok |
 | **€179,99** | €156,59 | 5,62/GB | Gebraucht | [32GB (2x16GB) Samsung DDR4 ECC REG Server RAM PC4-2400T RDIMM 1Rx4 M393A2K40CB1](https://www.ebay.de/itm/128214287227?_skw=DDR4+RDIMM+32GB&hash=item1dda2ac37b:g:6ckAAeSwkKtrBaHb) | sk-handy-de | ok |
+| **€180,00** | €156,60 | 5,62/GB | Gebraucht | [32GB SK hynix DDR4 3200MHz RDIMM \| Server RAM / HMAA4GR7AJR8N-XN --Getestet--](https://www.ebay.de/itm/178508109671?_skw=DDR4+RDIMM+32GB&hash=item298fe99767:g:6REAAeSw-hBqrXo9) | luisebettina | ok · was €200,00 on 2026-11-11 |
 | **€180,00** | €156,60 | 5,62/GB | Gebraucht | [2 x Kingston 16GB DDR4-2933 RDIMM reg ECC RAM • KSM29RD8/16HDR • 2er Set 32 GB](https://www.ebay.de/itm/318049443811?_skw=DDR4+RDIMM+32GB&hash=item4a0d395fe3:g:pwIAAeSwq8NptBHy) | onelining | ok |
 | **€184,00** | €160,08 | 5,75/GB | Gebraucht | [Set aus: 2x Kingston DDR4 SDRAM, PC4-2666V, RDIMM, ECC, Registered - Server RAM](https://www.ebay.de/itm/800870100805?_skw=DDR4+RDIMM+32GB&hash=itemba7793ef45:g:VeYAAeSwzRxq6X1N) | windmannit | ok |
 | **€186,15** | €161,95 | 5,82/GB | Gebraucht | [Samsung 32GB DDR4 ECC Registered PC4-2400T 2Rx4 Server RAM M393A4K40BB1-CRC0Q](https://www.ebay.de/itm/389801470396?_skw=DDR4+RDIMM+32GB&hash=item5ac1fa69bc:g:mxwAAeSw6whpxQaV) | media.shop | ok |
@@ -234,7 +236,6 @@ _Window €120–225 · median **€167,45** · cheapest **€120,00** · 9 at/n
 | **€189,90** | €165,21 | 5,93/GB | Gebraucht | [SK Hynix 32 GB DDR4-2666 PC4-21300V-R (DDR4-2666) HMA84GR7AFR4N-VK CL19 12 V](https://www.ebay.de/itm/168889563180?_skw=DDR4+RDIMM+32GB&hash=item27529a382c:g:0yoAAeSwDP1rCRkk) | alpha38 | ok |
 | **€189,90** | €165,21 | 5,93/GB | Gebraucht | [M393A4K40BB1-CRC - Samsung 32 GB DDR4-2400 RDIMM PC4-19200T-R 2Rx4 Server RAM](https://www.ebay.de/itm/820404028699?_skw=DDR4+RDIMM+32GB&hash=itembf03e4051b:g:y54AAeSwsX9rCRU4) | alpha.gmbh | ok |
 | **€190,00** | €165,30 | 5,94/GB | Gebraucht | [HPE SmartMemory 64GB (2x32GB) DDR4 PC4-2400T ECC Registered RDIMM 288](https://www.ebay.de/itm/267863730848?_skw=DDR4+RDIMM+32GB&hash=item3e5dec2aa0:g:4Q0AAeSwsL9rEzOC) | tonks-enya | ok |
-| **€190,64** | €165,86 | 5,96/GB | Gebraucht | [Kingston HP DDR4-RAM 32GB 2Rx4 PC4-2666V HP26D4R9D4MEI-32- / 840758-091](https://www.ebay.de/itm/298181544673?_skw=DDR4+RDIMM+32GB&hash=item456d014ae1:g:2Z8AAeSwSoZpzMk-) | lan-party | ok |
 
 ## DDR4 RDIMM 64GB (48 items)
 
@@ -246,12 +247,13 @@ _Window €349–780 · median **€474,00** · cheapest **€382,00** · 7 at/n
 | **€382,00** | €332,34 | 5,97/GB | Gebraucht | [Micron MTA36ASF8G72PZ-2G9E1 64GB DDR4 RDIMM Server RAM 2933MHz 1x64GB 2Rx4](https://www.ebay.de/itm/840112300895?_skw=DDR4+RDIMM+64GB&hash=itemc39a98635f:g:3c4AAOSwJdRhpc7N) | cloud_storage_corp | 🔥 at/near buy-low target · was €415,43 on 2026-11-10 |
 | **€382,81** | €333,04 | 5,98/GB | Gebraucht | [64GB (4x16GB) DDR4 PC4-17000P-R ECC Reg Speicher Supermicro MEM-DR416L-SL01-ER21](https://www.ebay.de/itm/168453367057?_skw=DDR4+RDIMM+64GB&hash=item27389a6511:i:168453367057) | memorymasters | 🔥 at/near buy-low target · was €272,02 on 2026-08-23 |
 | **€388,00** | €337,56 | 6,06/GB | Gebraucht | [Hynix DDR4 64GB (2x32Gb) PC4-2933Y HMA84GR7JJR4N-WM ECC Reg Server Arbeitsspe...](https://www.ebay.de/itm/168792868625?_skw=DDR4+RDIMM+64GB&hash=item274cd6c711:g:AeYAAeSwkOVqz9Jc) | logihanns | 🔥 at/near buy-low target |
+| **€397,17** | €345,54 | 6,21/GB | Gebraucht | [01KR356 Lenovo 64GB DDR4 Server Arbeitsspeicher 2RX4 RDIMM Registered 4ZC7A08710](https://www.ebay.de/itm/840191373144?_skw=DDR4+RDIMM+64GB&hash=itemc39f4eef58:g:R6wAAOSwY7BnLBcC) | cloud_storage_corp | 🔥 at/near buy-low target |
 | **€399,99** | €347,99 | 6,25/GB | Gebraucht | [HYNIX HMAA8GL7CPR4N-VK 64GB DDR4 RDIMM PC4-2666V REG SERVER RAM HPE 840759-091](https://www.ebay.de/itm/287229633970?_skw=DDR4+RDIMM+64GB&hash=item42e03865b2:g:OHQAAeSwOchpwtEA) | m-comp | 🔥 at/near buy-low target · was €599,99 on 2026-10-17 |
 | **€401,33** | €349,16 | 6,27/GB | Gebraucht | [M393A8G40AB2-CVF Samsung 64GB DDR4 RDIMM ECC Registered RAM 2933Y](https://www.ebay.de/itm/840102312141?_skw=DDR4+RDIMM+64GB&hash=itemc399fff8cd:g:6p8AAOSwoJNjDbuR) | cloud_storage_corp | 🔥 at/near buy-low target · was €438,00 on 2026-11-07 |
-| **€401,47** | €349,28 | 6,27/GB | Gebraucht | [M393A8G40MB2-CVF SAMSUNG 64GB 2RX4 DDR4 RDIMM Registered RAM](https://www.ebay.de/itm/880090805987?_skw=DDR4+RDIMM+64GB&hash=itemcce97ff6e3:g:UhwAAOSwR6lie70A) | cloud_storage_corp | 🔥 at/near buy-low target · was €438,00 on 2026-11-07 |
 | **€405,00** | €352,35 | 6,33/GB | Gebraucht | [64GB (2x32GB) DDR4 2933 ECC REG RDIMM Micron MTA36ASF4G72PZ-2G9E2 Server RAM](https://www.ebay.de/itm/800851976307?_skw=DDR4+RDIMM+64GB&hash=itemba767f6073:g:70EAAeSwsjVq40Bo) | rfen2717 | ok |
 | **€406,43** | €353,59 | 6,35/GB | Gebraucht | [HMAA8GR7AJR4N-WM HYNIX 64GB 1x DDR4 PC4-2933Y 2Rx4 RDIMM ECC Registriert RAM](https://www.ebay.de/itm/880179025107?_skw=DDR4+RDIMM+64GB&hash=itemcceec214d3:g:1mMAAOSwnC5ihU7m) | cloud_storage_corp | ok |
 | **€406,43** | €353,59 | 6,35/GB | Gebraucht | [HMAA8GR7MJR4N-WM Hynix 64GB DDR4 ECC RDIMM Server RAM 1x64GB 2Rx4 2933Y](https://www.ebay.de/itm/880179025412?_skw=DDR4+RDIMM+64GB&hash=itemcceec21604:g:paQAAOSwDF9g0DQy) | cloud_storage_corp | ok |
+| **€406,43** | €353,59 | 6,35/GB | Gebraucht | [M393A8G40MB2-CVF SAMSUNG 64GB 2RX4 DDR4 RDIMM Registered RAM](https://www.ebay.de/itm/880185898732?_skw=DDR4+RDIMM+64GB&hash=itemccef2af6ec:g:UhwAAOSwR6lie70A) | cloud_storage_corp | ok |
 | **€474,00** | €412,38 | 7,41/GB | Gebraucht | [64 GB (4x 16 GB) RDIMM DDR4-2133 Supermicro 1028R-WMRT 1028R-WTNR Server RAM](https://www.ebay.de/itm/168338470117?_skw=DDR4+RDIMM+64GB&hash=item2731c134e5:g:rWsAAeSwuYNp8O85) | alpha38 | ok · was €436,50 on 2026-11-18 |
 | **€474,00** | €412,38 | 7,41/GB | Gebraucht | [64 GB (4x 16 GB) RDIMM DDR4-2133 Supermicro 1028TP-DC1TR 1028TP-DTTR Server RAM](https://www.ebay.de/itm/168338470443?_skw=DDR4+RDIMM+64GB&hash=item2731c1362b:g:zDQAAeSwaENp8O9b) | alpha38 | ok · was €436,50 on 2026-11-18 |
 | **€474,00** | €412,38 | 7,41/GB | Gebraucht | [64 GB (4x 16 GB) RDIMM DDR4-2133 Supermicro 1028UX-CR-LL2 Server RAM](https://www.ebay.de/itm/157867878373?_skw=DDR4+RDIMM+64GB&hash=item24c1a8a7e5:g:OcYAAeSwY5xp8O98) | alpha38 | ok · was €436,50 on 2026-11-18 |
@@ -289,27 +291,23 @@ _Window €349–780 · median **€474,00** · cheapest **€382,00** · 7 at/n
 | **€474,00** | €412,38 | 7,41/GB | Gebraucht | [64 GB (4x 16 GB) RDIMM DDR4-2133 Supermicro 2028TP-HC1FR 2028TP-HC1R Server RAM](https://www.ebay.de/itm/157868000287?_skw=DDR4+RDIMM+64GB&hash=item24c1aa841f:g:8aMAAeSwtZBp8P9p) | alpha38 | ok |
 | **€474,00** | €412,38 | 7,41/GB | Gebraucht | [64 GB (4x 16 GB) RDIMM DDR4-2133 Supermicro 2028R-DE2CR24L Server RAM](https://www.ebay.de/itm/157868001064?_skw=DDR4+RDIMM+64GB&hash=item24c1aa8728:g:Io4AAeSwJk1p8P-K) | alpha38 | ok · was €436,50 on 2026-11-18 |
 | **€474,00** | €412,38 | 7,41/GB | Gebraucht | [64 GB (4x 16 GB) RDIMM DDR4-2133 Supermicro 2028R-E1CR24H Server RAM](https://www.ebay.de/itm/157868001502?_skw=DDR4+RDIMM+64GB&hash=item24c1aa88de:g:MTcAAeSwmT1p8P-s) | alpha38 | ok |
-| **€474,00** | €412,38 | 7,41/GB | Gebraucht | [64 GB (4x 16 GB) RDIMM DDR4-2133 Supermicro 6028R-E1CR12H Server RAM](https://www.ebay.de/itm/168338580509?_skw=DDR4+RDIMM+64GB&hash=item2731c2e41d:g:6jwAAeSw9Npp8P~N) | alpha38 | ok · was €436,50 on 2026-11-18 |
 
 ## DDR5 32GB (32 items)
 
-_Window €272–530 · median **€335,00** · cheapest **€289,00** · 7 at/near buy-low · 30d €360,00→€335,00 (30d) · median €10,47/GB_
+_Window €272–530 · median **€341,69** · cheapest **€289,00** · 6 at/near buy-low · 30d €355,00→€341,69 (30d) · median €10,68/GB_
 
 | Price | Net (−13 %) | €/GB | Condition | Title | Seller | Note |
 |---|---|---|---|---|---|---|
 | **€289,00** | €251,43 | 9,03/GB | Gebraucht | [1 x Corsair Vengeance DDR5 16GB (from dual module) 6000MHz - 1 Module Only](https://www.ebay.de/itm/820418444202?_skw=DDR5+32GB&hash=itembf04bffbaa:g:hFoAAeSwqJFrDcYY) | thinkp4d | 🔥 at/near buy-low target |
 | **€289,90** | €252,21 | 9,06/GB | Gebraucht | [16GB Corsair Vengeance DDR5 6000MHz DIMM CMK5X16G1D60Z38A2 - RAM Arbeitsspeicher](https://www.ebay.de/itm/227641465692?_skw=DDR5+32GB&hash=item35007d1b5c:g:7asAAeSwukRrDuJN) | *technicx* | 🔥 at/near buy-low target |
 | **€291,61** | €253,70 | 9,11/GB | Used | [TEAMGROUP T-CREATE EXPERT 16GB 2x8GB DDR5 6000 CL38 White CTCWD58G6000HC38ABK](https://www.ebay.de/itm/398356273394?_skw=DDR5+32GB&hash=item5cbfe258f2:g:gmUAAeSwmKhqmezp) | devino_solutions | 🔥 at/near buy-low target · was €281,81 on 2026-10-12 |
-| **€299,00** | €260,13 | 9,34/GB | Gebraucht | [Kingston FURY Beast RGB 16GB DDR5-6000 UDIMM HP60U40S8HA-16FRE](https://www.ebay.de/itm/840158119702?_skw=DDR5+32GB&hash=itemc39d538716:g:TDAAAeSwVXNrA~~C) | notebooks-clever-kaufen | 🔥 at/near buy-low target |
-| **€299,00** | €260,13 | 9,34/GB | Gebraucht | [Samsung DDR5 SO-DIMM 2*16GB Speicher PC5-4800 – 32GB  MemTest86  geprüft](https://www.ebay.de/itm/820418037368?_skw=DDR5+32GB&hash=itembf04b9c678:g:oBMAAeSwLNVrDbKB) | hytebytes | 🔥 at/near buy-low target · was €349,00 on 2026-12-04 |
 | **€299,00** | €260,13 | 9,34/GB | Gebraucht | [Corsair Vengeance - EIN RIEGEL - grau 16GB DDR5 RAM (1x16GB), DDR5-6000, CL30](https://www.ebay.de/itm/117512833514?_skw=DDR5+32GB&hash=item1b5c4f89ea:g:W14AAeSw5DFq8gSo) | www*tachowelt*de | 🔥 at/near buy-low target |
+| **€299,00** | €260,13 | 9,34/GB | Gebraucht | [Samsung 32GB DDR5 4800 SO-DIMM RAM M425R4GA3BB0-CQK0D 2Rx8 MemTest geprüft](https://www.ebay.de/itm/117558265061?_skw=DDR5+32GB&hash=item1b5f04c4e5:g:XwQAAeSw3p9rFEIq) | mminem | 🔥 at/near buy-low target |
 | **€300,00** | €261,00 | 9,38/GB | Gebraucht | [Kingston FURY Beast Schwarz 16GB Kit (2x8GB) DDR5-6000 EXPO CL36](https://www.ebay.de/itm/287769593426?_skw=DDR5+32GB&hash=item4300678652:g:ICsAAeSw4PVrDXvZ) | ernie_410 | 🔥 at/near buy-low target |
-| **€319,90** | €278,31 | 10,00/GB | Gebraucht | [32GB Kingston DDR5 4800MHz SO-DIMM KCP548SD8-32 - Laptop RAM](https://www.ebay.de/itm/227641459702?_skw=DDR5+32GB&hash=item35007d03f6:g:~psAAeSwag5rDuEL) | *technicx* | ok |
 | **€320,00** | €278,40 | 10,00/GB | Gebraucht | [Kingston Fury Renegade DDR5 Silver/Black XMP 16GB 6000MT/s CL32 DIMM](https://www.ebay.de/itm/800690634620?_skw=DDR5+32GB&hash=itemba6ce17f7c:g:ku0AAeSw77xqAjIM) | reiyi-72 | ok · was €300,00 on 2026-09-21 |
-| **€320,00** | €278,40 | 10,00/GB | Gebraucht | [Samsung 2x 16GB DDR5 4800 Desktop RAM UDIMM PC5-38400 M323R2GA3BB0-CQK0L](https://www.ebay.de/itm/840194669693?_skw=DDR5+32GB&hash=itemc39f813c7d:g:BucAAeSwHrRrFCaj) | simonber7 | ok |
+| **€320,00** | €278,40 | 10,00/GB | Gebraucht | [SK hynix 32GB DDR5 SO-DIMM PC5-5600B NON ECC Registered 262Pin](https://www.ebay.de/itm/198846821522?_skw=DDR5+32GB&hash=item2e4c31b492:g:WrkAAeSwSrFrEziN) | markus_29532 | ok · was €325,00 on 2026-12-05 |
 | **€320,78** | €279,08 | 10,02/GB | Gebraucht | [Crucial Pro DDR5 RAM 16GB 6000MHz CL48 (CP16G60C48U5) (U)(W)](https://www.ebay.de/itm/318871216505?_skw=DDR5+32GB&hash=item4a3e34a179:g:ij8AAeSwj0lqqFZY) | outletonn | ok |
 | **€325,00** | €282,75 | 10,16/GB | Gebraucht | [SK hynix 32GB DDR5-4800 CL40 RAM PC5-4800B-SB0-1010-XT](https://www.ebay.de/itm/227597166896?_skw=DDR5+32GB&hash=item34fdd92930:g:zhIAAeSwxYJq6vS7) | figgir | ok · was €370,00 on 2026-11-04 |
-| **€325,00** | €282,75 | 10,16/GB | Gebraucht | [SK hynix 32GB DDR5 SO-DIMM PC5-5600B NON ECC Registered 262Pin](https://www.ebay.de/itm/198846821522?_skw=DDR5+32GB&hash=item2e4c31b492:g:WrkAAeSwSrFrEziN) | markus_29532 | ok |
 | **€329,00** | €286,23 | 10,28/GB | Gebraucht | [Kingston FURY Beast RGB weiß UDIMM 16GB Ram DDR5 6000 CL30 XMP & EXPO - AMD](https://www.ebay.de/itm/128199111009?_skw=DDR5+32GB&hash=item1dd9433161:g:pAUAAeSweYhq-3YW) | vwievalentino | ok · was €399,00 on 2026-11-17 |
 | **€329,99** | €287,09 | 10,31/GB | Gebraucht | [SK hynix 32GB DDR5-4800 RAM SO-DIMM HMCG88MEBSA092N 2Rx8 PC5-38400 ANGEBOT #40](https://www.ebay.de/itm/377696508679?_skw=DDR5+32GB&hash=item57f0775b07:g:k1gAAeSwx8dq30c7) | start-again-2023 | ok |
 | **€330,00** | €287,10 | 10,31/GB | Gebraucht | [Crucial 32GB DDR5-4800 UDIMM PC5-38400 1x32GB RAM CT32G48C40U5.M16A1](https://www.ebay.de/itm/327483682359?_skw=DDR5+32GB&hash=item4c3f8c6e37:g:JWsAAeSwPH1rDGbP) | lissi2107 | ok |
@@ -318,21 +316,24 @@ _Window €272–530 · median **€335,00** · cheapest **€289,00** · 7 at/n
 | **€341,00** | €296,67 | 10,66/GB | Gebraucht | [SK hynix 32GB (2x16GB) DDR5-4800 SO-DIMM HMCG78MEBSA095N PC5-4800B Laptop RAM](https://www.ebay.de/itm/900121473706?_skw=DDR5+32GB&hash=itemd1936bb2aa:g:5lYAAeSwr~RrBx6F) | dtech_bsc | ok |
 | **€342,39** | €297,88 | 10,70/GB | Gebraucht | [Corsair Dominator Platinum RGB DDR5-6000 16GB Single Module Desktop RAM getestet](https://www.ebay.de/itm/206432275595?_skw=DDR5+32GB&hash=item3010528c8b:g:azEAAeSwlslqX~U9) | risingsungaming | ok · was €340,90 on 2026-08-26 |
 | **€349,00** | €303,63 | 10,91/GB | Gebraucht | [Kimtigo 32GB 2x16GB DDR5 RAM 4800 MHz SO-DIMM laptop memory kit](https://www.ebay.de/itm/940125014262?_skw=DDR5+32GB&hash=itemdae3d148f6:g:IgoAAeSwnXprCGwK) | 87maxim87 | ok |
-| **€349,95** | €304,46 | 10,94/GB | Gebraucht | [Samsung 32GB DDR5 SO-DIMM PC5-4800B 2Rx8 M425R4GA3BB0-CQK0D](https://www.ebay.de/itm/336907535353?_skw=DDR5+32GB&hash=item4e714103f9:g:0dUAAeSwl3JrAGdj) | iotandservercom | ok |
 | **€350,00** | €304,50 | 10,94/GB | Gebraucht | [Kingston FURY Beast DDR5-6000 16GB (2x8GB) CL36 DIMM EXPO/XMP](https://www.ebay.de/itm/168900065999?_skw=DDR5+32GB&hash=item27533a7acf:g:Aw4AAeSwPVFrD~lb) | schlessenic-0 | ok |
 | **€350,00** | €304,50 | 10,94/GB | Gebraucht | [Transcend TS4GLA64V8E DDR5 UDIMM 32GB 2Rx8 PC5-4800 RAM Arbeitsspeicher](https://www.ebay.de/itm/117555055275?_skw=DDR5+32GB&hash=item1b5ed3caab:g:20YAAeSwE0BrESgf) | somekindofmonster11 | ok |
 | **€359,00** | €312,33 | 11,22/GB | Gebraucht | [32GB DDR5 SODIMM RAM](https://www.ebay.de/itm/920186653753?_skw=DDR5+32GB&hash=itemd63f660c39:g:kQkAAeSw1LlrAClK) | mand-25877 | ok |
+| **€359,00** | €312,33 | 11,22/GB | Gebraucht | [Crucial 32GB (2x16GB) DDR5-5600 CL46 CT2K16G56C46U5 Kit OVP getestet](https://www.ebay.de/itm/128237480937?_skw=DDR5+32GB&hash=item1ddb8cabe9:g:TNYAAeSwmjtrFgk7) | fillm.de2014 | ok |
 | **€360,00** | €313,20 | 11,25/GB | Gebraucht | [SK hynix 32 GB DDR5-5600 SO-DIMM 2Rx8 PC5-5600B-SB0-1010-XT](https://www.ebay.de/itm/227607641935?_skw=DDR5+32GB&hash=item34fe78ff4f:g:4aQAAeSwthZq8xf4) | figgir | ok · was €370,00 on 2026-11-11 |
 | **€360,00** | €313,20 | 11,25/GB | Gebraucht | [Samsung 32GB (2x16GB) DDR5-5600 SODIMM RAM – Top Zustand](https://www.ebay.de/itm/960027190486?_skw=DDR5+32GB&hash=itemdf861464d6:g:owAAAeSwOHZqxWn1) | emil_6890 | ok |
 | **€360,00** | €313,20 | 11,25/GB | Gebraucht | [Transcend 32GB (2x16GB) DDR5-5600 SO-DIMM TS2GSA64V6E PC5-5600B Laptop RAM](https://www.ebay.de/itm/900121439439?_skw=DDR5+32GB&hash=itemd1936b2ccf:g:g30AAeSwK1VrBxV8) | dtech_bsc | ok |
+| **€369,99** | €321,89 | 11,56/GB | Gebraucht | [Kingston FURY Beast DDR5 16 GB 2x8GB DDR5-6000 DIMM AMD EXPO oder Intel XMP 3.0](https://www.ebay.de/itm/960235184706?_skw=DDR5+32GB&hash=itemdf927a2242:g:KUoAAeSwzI5rBHfh) | mstonezztop4 | ok |
 | **€370,00** | €321,90 | 11,56/GB | Gebraucht | [Micron 32GB 1x32gb DDR5 5600 PN MTC16C2085S1SC56BH1 BF SODIMM Laptop Ram Wie NEU](https://www.ebay.de/itm/267863338918?_skw=DDR5+32GB&hash=item3e5de62fa6:g:oEYAAeSwBlBrEsFz) | mxdavid124 | ok |
+| **€371,93** | €323,58 | 11,62/GB | Gebraucht | [Kingston 32GB (2x16GB) DDR5-4800 SO-DIMM RAM Kit Laptop CBD48S40BS8MA-16](https://www.ebay.de/itm/860209980302?_skw=DDR5+32GB&hash=itemc84882a38e:g:8mkAAeSwPmlrFbEG) | fech2536 | ok |
 | **€375,00** | €326,25 | 11,72/GB | Gebraucht | [phs memory 32GB DDR5 SO-DIMM RAM 5600MHz PC5-44800S Non-ECC](https://www.ebay.de/itm/227499362381?_skw=DDR5+32GB&hash=item34f804c84d:g:FsQAAeSwF-ZqkZTh) | iceteagreen2013 | ok |
-| **€379,00** | €329,73 | 11,84/GB | Gebraucht | [Corsair Vengeance 1x32GB DDR5-5600 CL48 SO-DIMM (CMSX32GX5M1A5600C48)](https://www.ebay.de/itm/168880445300?_skw=DDR5+32GB&hash=item27520f1774:g:5LAAAeSwkF9rA19p) | powertower45 | ok |
-| **€379,00** | €329,73 | 11,84/GB | Gebraucht | [Samsung 32GB DDR5-5600 SO-DIMM RAM](https://www.ebay.de/itm/168880511906?_skw=DDR5+32GB&hash=item2752101ba2:g:6h0AAeSwjiBrA2wV) | powertower45 | ok |
+| **€379,00** | €329,73 | 11,84/GB | Gebraucht | [Samsung 32GB SO-PC5-38400 SO-DDR5-4800  4800MT/s  SO-DIMM for Notebook / mini-PC](https://www.ebay.de/itm/840163658914?_skw=DDR5+32GB&hash=itemc39da80ca2:g:MLAAAeSwgF5rBmFp) | hardelektronik | ok |
+| **€379,00** | €329,73 | 11,84/GB | Gebraucht | [SK Hynix 32GB DDR5 5600 MHz SO-DIMM](https://www.ebay.de/itm/940124985065?_skw=DDR5+32GB&hash=itemdae3d0d6e9:g:H8sAAeSw2XRrCGnA) | 87maxim87 | ok |
+| **€380,00** | €330,60 | 11,88/GB | Gebraucht | [G.SKILL DDR5 32GB Kit (2x16GB) 5600 PC5-44800 LESEN](https://www.ebay.de/itm/801000024717?_skw=DDR5+32GB&hash=itemba7f526a8d:g:W1gAAeSwAahrEdYm) | ca.m79 | ok |
 
-## DDR5 RDIMM (14 items)
+## DDR5 RDIMM (15 items)
 
-_Window €471–890 · median **€589,27** · cheapest **€509,19** · 1 at/near buy-low · 30d €587,02→€589,27 (30d) · median €18,41/GB_
+_Window €471–890 · median **€594,22** · cheapest **€509,19** · 1 at/near buy-low · 30d €587,02→€594,22 (30d) · median €18,57/GB_
 
 | Price | Net (−13 %) | €/GB | Condition | Title | Seller | Note |
 |---|---|---|---|---|---|---|
@@ -341,19 +342,20 @@ _Window €471–890 · median **€589,27** · cheapest **€509,19** · 1 at/n
 | **€551,18** | €479,53 | 17,22/GB | Gebraucht | [HMCG78MEBRA115N Hynix 16GB DDR5-4800 ECC RDIMM ECC RAM Modul 1Rx8](https://www.ebay.de/itm/327480983363?_skw=DDR5+RDIMM&hash=item4c3f633f43:g:vdIAAeSw8QJqUQNT) | t-traderz | ok |
 | **€553,70** | €481,72 | 17,30/GB | Gebraucht | [HMCG78MEBRA107N Hynix 16GB DDR5 4800MHz ECC RDIMM Server RAM 1Rx8](https://www.ebay.de/itm/327491404743?_skw=DDR5+RDIMM&hash=item4c400243c7:g:H9MAAeSwNbRqNGlH) | t-traderz | ok |
 | **€584,37** | €508,40 | 18,26/GB | Gebraucht | [MTC10F1084S1RC56BD2 Micron 16GB 1x16GB 1Rx8 DDR5 RDIMM PC5-5600B Speicher](https://www.ebay.de/itm/840165988604?_skw=DDR5+RDIMM&hash=itemc39dcb98fc:g:R7wAAeSwyPxrBcKQ) | cloud_storage_corp | ok |
-| **€588,37** | €511,88 | 18,39/GB | Gebraucht | [HMCG78AGBRA619N HYNIX 16GB (1x16GB) 1Rx8 DDR5 RDIMM Speicher](https://www.ebay.de/itm/880090806766?_skw=DDR5+RDIMM&hash=itemcce97ff9ee:g:K8gAAeSwO-1q4ZNn) | cloud_storage_corp | ok · was €625,20 on 2026-11-07 |
 | **€588,37** | €511,88 | 18,39/GB | Gebraucht | [HMCG78AGBRA623N HYNIX 16GB (1x16GB) 1Rx8 DDR5-5600B RDIMM Registered Speicher](https://www.ebay.de/itm/206712897453?_skw=DDR5+RDIMM&hash=item30210c7fad:g:7NkAAeSw4rRq~o6X) | cloud_storage_corp | ok · was €600,81 on 2026-11-20 |
 | **€590,18** | €513,46 | 18,44/GB | Gebraucht | [Micron MTC10F1084S1RC56BG1 DDR5 16GB 1x16GB 1Rx8 PC5-5600B](https://www.ebay.de/itm/206745439288?_skw=DDR5+RDIMM&hash=item3022fd0c38:g:6YIAAeSwH8lq6s7i) | cloud_storage_corp | ok |
 | **€594,22** | €516,97 | 18,57/GB | Gebraucht | [Hynix HMCG78AGBRA188N 16GB DDR5 ECC REG RDIMM Server Arbeitsspeicher 1Rx8](https://www.ebay.de/itm/227617485387?_skw=DDR5+RDIMM&hash=item34ff0f324b:g:jVIAAeSwDYNq2T2h) | t-traderz | ok |
 | **€594,22** | €516,97 | 18,57/GB | Gebraucht | [Hynix HMCG78AGBRA193N 16GB DDR5-5600 PC5-44800 ECC RDIMM Server-RAM, 1x](https://www.ebay.de/itm/237186555363?_skw=DDR5+RDIMM&hash=item37396b9de3:g:rCMAAeSw5UJqdl~Y) | t-traderz | ok |
+| **€597,14** | €519,51 | 18,66/GB | Gebraucht | [HMCG78AGBRA619N HYNIX 16GB (1x16GB) 1Rx8 DDR5 RDIMM Speicher](https://www.ebay.de/itm/840198299317?_skw=DDR5+RDIMM&hash=itemc39fb89eb5:g:K8gAAeSwO-1q4ZNn) | cloud_storage_corp | ok |
 | **€600,00** | €522,00 | 18,75/GB | Gebraucht | [Samsung DDR5 RDIMM 16GB 6400MHz](https://www.ebay.de/itm/237175152072?_skw=DDR5+RDIMM&hash=item3738bd9dc8:g:JSwAAeSwAZlq8x8~) | wolfgang_n | ok · was €700,00 on 2026-11-11 |
 | **€600,00** | €522,00 | 18,75/GB | Gebraucht | [32gb ddr5 ecc rdimm](https://www.ebay.de/itm/407192779644?_skw=DDR5+RDIMM&hash=item5ece94bb7c:g:ECMAAeSw99ZqmsJ2) | sild17 | ok |
+| **€610,00** | €530,70 | 19,06/GB | Gebraucht | [Kingston Server Premier 16GB DDR5-6400 ECC RDIMM Registered KSM64R52BS8-16MH](https://www.ebay.de/itm/267853547473?_skw=DDR5+RDIMM&hash=item3e5d50c7d1:g:K6oAAeSwGdJrBb2e) | luckymoose_de | ok |
 | **€639,24** | €556,14 | 19,98/GB | Gebraucht | [HPE P43324-0A1 16GB 1x16GB 1RX8 DDR5 RDIMM ECC Registered SMART MEMORY](https://www.ebay.de/itm/840165988611?_skw=DDR5+RDIMM&hash=itemc39dcb9903:g:wFEAAeSwcM9p8B8r) | cloud_storage_corp | ok |
 | **€670,00** | €582,90 | 20,94/GB | Gebraucht | [ECC RDIMM DDR5 Hynix 32GB 1Rx4 PC5-4800B-RC0-1010-XT HMCG84AEBRA115N BB](https://www.ebay.de/itm/237203696001?_skw=DDR5+RDIMM&hash=item373a712981:g:o1AAAeSwkjlrBYHg) | petr-720 | ok |
 
 ## Dell Precision 7920 Tower (1 items)
 
-_Window €1.886–14.000 · median **€5.910,00** · cheapest **€5.910,00** · 0 at/near buy-low · 30d €1.786,86→€5.910,00 (30d)_
+_Window €1.887–14.000 · median **€5.910,00** · cheapest **€5.910,00** · 0 at/near buy-low · 30d €1.780,86→€5.910,00 (30d)_
 
 | Price | Net (−13 %) | €/GB | Condition | Title | Seller | Note |
 |---|---|---|---|---|---|---|
@@ -361,7 +363,7 @@ _Window €1.886–14.000 · median **€5.910,00** · cheapest **€5.910,00** 
 
 ## EliteDesk 800 G4 Mini (25 items)
 
-_Window €435–870 · median **€580,00** · cheapest **€439,00** · 8 at/near buy-low · 30d €580,00→€580,00 (30d)_
+_Window €438–870 · median **€580,00** · cheapest **€439,00** · 8 at/near buy-low · 30d €575,00→€580,00 (30d)_
 
 | Price | Net (−13 %) | €/GB | Condition | Title | Seller | Note |
 |---|---|---|---|---|---|---|
@@ -391,16 +393,18 @@ _Window €435–870 · median **€580,00** · cheapest **€439,00** · 8 at/n
 | **€749,00** | €651,63 | — | Gebraucht | [HP EliteDesk 800 G4 Mini Intel Core i7-8700 32GB RAM 500GB SSD Win 11 WLAN](https://www.ebay.de/itm/267706366732?_skw=EliteDesk+800+G4+Mini&hash=item3e548afb0c:g:AjgAAeSw60hqNTN4) | workstation4u | ok · was €734,00 on 2026-11-04 |
 | **€819,00** | €712,53 | — | Gebraucht | [HP EliteDesk 800 G4 Mini Intel Core i7-8700 32GB RAM 1 TB SSD Win 11 WLAN](https://www.ebay.de/itm/267706367720?_skw=EliteDesk+800+G4+Mini&hash=item3e548afee8:g:AjgAAeSw60hqNTN4) | workstation4u | ok · was €806,00 on 2026-11-15 |
 
-## EliteDesk 800 G5 Mini (11 items)
+## EliteDesk 800 G5 Mini (13 items)
 
-_Window €193–374 · median **€245,00** · cheapest **€209,99** · 1 at/near buy-low · 30d €219,50→€245,00 (30d)_
+_Window €193–374 · median **€239,95** · cheapest **€209,00** · 2 at/near buy-low · 30d €219,00→€239,95 (30d)_
 
 | Price | Net (−13 %) | €/GB | Condition | Title | Seller | Note |
 |---|---|---|---|---|---|---|
+| **€209,00** | €181,83 | — | Gebraucht | [HP EliteDesk 800 G5 Mini PC i5-9500 16GB 512GB NVMe SSD WLAN, Win11-fähig](https://www.ebay.de/itm/147717987401?_skw=EliteDesk+800+G5+Mini&hash=item2264ad9c49:g:TUsAAeSwSaprFnkR) | flotas-5 | 🔥 at/near buy-low target |
 | **€209,99** | €182,69 | — | Gebraucht | [HP EliteDesk 800 G5 Mini PC 256GB NVMe SSD  Intel Core i5-9500T 8GB RAM](https://www.ebay.de/itm/146940173958?_skw=EliteDesk+800+G5+Mini&hash=item2236511e86:g:QwoAAeSwG8dpCfUh) | berlin-shop | 🔥 at/near buy-low target |
 | **€226,95** | €197,45 | — | Gebraucht | [HP EliteDesk 800 G5 Mini - Intel Core i5 9500 CPU - 8 GB RAM - 256 GB SSD](https://www.ebay.de/itm/880177709800?_skw=EliteDesk+800+G5+Mini&hash=itemcceeae02e8:g:-24AAeSwLcVrEsSk) | hz-mediacenter | ok |
 | **€227,13** | €197,60 | — | Used | [HP EliteDesk 800 G5 Mini PC i5-9500T 16GB DDR4 500GB SSD Windows 11 Pro](https://www.ebay.de/itm/920110183415?_skw=EliteDesk+800+G5+Mini&hash=itemd63ad733f7:g:I5sAAeSwF3Bq7Rud) | thefruga-84 | ok · was €222,53 on 2026-11-06 |
 | **€228,00** | €198,36 | — | Gebraucht | [Mini PC HP EliteDesk 800 G5 i5-9500 8GB DDR4 256GB NVMe 3xDisplayPort PSU](https://www.ebay.de/itm/117545274399?_skw=EliteDesk+800+G5+Mini&hash=item1b5e3e8c1f:g:sWAAAeSwFeRrCXvc) | pio_remarketing_pl | ok |
+| **€229,00** | €199,23 | — | Gebraucht | [HP EliteDesk 800 G5 Mini PC i5-9500 16GB 512GB NVMe SSD Windows 11 Pro WLAN](https://www.ebay.de/itm/147717986147?_skw=EliteDesk+800+G5+Mini&hash=item2264ad9763:g:TUsAAeSwSaprFnkR) | flotas-5 | ok |
 | **€239,95** | €208,76 | — | Gebraucht | [HP EliteDesk 800 G5 Mini PC i5-9500T 8GB 512GB NVMe SSD Win11 Pro DP Win11](https://www.ebay.de/itm/227220904739?_skw=EliteDesk+800+G5+Mini&hash=item34e76bdb23:g:UMwAAeSwF5dq-tXR) | dealstunter | ok |
 | **€245,00** | €213,15 | — | Gebraucht | [HP EliteDesk 800 G5 Mini PC i5-9500 8GB RAM 256GB SSD](https://www.ebay.de/itm/177976936496?_skw=EliteDesk+800+G5+Mini&hash=item2970408830:g:El4AAeSwY0ppvWcQ) | dutchauctions | ok |
 | **€269,00** | €234,03 | — | Gebraucht | [HP EliteDesk 800 G5 mini PC Intel i5-9500 3.0Ghz 16GB DDR4 256GB M.2 SSD WiFi BT](https://www.ebay.de/itm/257887508562?_skw=EliteDesk+800+G5+Mini&hash=item3c0b4b1852:g:PO4AAeSwBTprFTVI) | mac.shop.berlin | ok |
@@ -411,7 +415,7 @@ _Window €193–374 · median **€245,00** · cheapest **€209,99** · 1 at/n
 
 ## Gaming PC mit RTX 3080 (50 items)
 
-_Window €1.192–2.249 · median **€1.500,00** · cheapest **€1.199,99** · 13 at/near buy-low · 30d €1.494,50→€1.500,00 (30d)_
+_Window €1.192–2.250 · median **€1.500,00** · cheapest **€1.199,99** · 13 at/near buy-low · 30d €1.479,50→€1.500,00 (30d)_
 
 | Price | Net (−13 %) | €/GB | Condition | Title | Seller | Note |
 |---|---|---|---|---|---|---|
@@ -476,41 +480,41 @@ _Window €2.024–3.898 · median **€2.599,00** · cheapest **€2.599,00** �
 
 ## HP Z8 G4 Workstation (10 items)
 
-_Window €1.087–13.500 · median **€1.302,50** · cheapest **€1.089,00** · 4 at/near buy-low · 30d €1.467,00→€1.302,50 (30d)_
+_Window €1.081–13.500 · median **€1.305,00** · cheapest **€1.089,00** · 3 at/near buy-low · 30d €1.467,00→€1.305,00 (30d)_
 
 | Price | Net (−13 %) | €/GB | Condition | Title | Seller | Note |
 |---|---|---|---|---|---|---|
 | **€1.089,00** | €947,43 | — | Gebraucht | [24-Core HP Z840 Workstation 2x Intel Xeon E5-2678v3 RAM SSD AMD RX RTX Quadro](https://www.ebay.de/itm/264728950400?_skw=HP+Z8+G4&hash=item3da3133680:g:ZjgAAOSwUb9i0Xex) | workstation4u | 🔥 at/near buy-low target · was €1.019,00 on 2026-10-04 |
-| **€1.149,00** | €999,63 | — | Gebraucht | [HP Z8 G4 Tower Workstation Xeon Silver 4108, 32GB RAM, Quadro P2200, 256GB NVMe](https://www.ebay.de/itm/128070724323?_skw=HP+Z8+G4&hash=item1dd19c2ae3:g:TZUAAeSwootrEPhn) | bargain*hardware | 🔥 at/near buy-low target |
-| **€1.156,00** | €1.005,72 | — | Gebraucht | [HP Z8 G4 Tower Workstation 2x Xeon Gold 5118 12-Core, 32GB DDR4, Quadro P2200](https://www.ebay.de/itm/147562214584?_skw=HP+Z8+G4&hash=item225b64b4b8:g:Aw0AAeSwzXNrEeYL) | bargain*hardware | 🔥 at/near buy-low target |
-| **€1.249,00** | €1.086,63 | — | Gebraucht | [HP Z8 G4 Configurable Workstation 2nd Gen Scalable 512GB DDR4 Nvidia RTX GPU Lot](https://www.ebay.de/itm/405977260845?_skw=HP+Z8+G4&hash=item5e8621632d:g:5ZYAAeSw4n5qu~s1) | bargain*hardware | 🔥 at/near buy-low target · was €1.049,00 on 2026-10-04 |
-| **€1.290,00** | €1.122,30 | — | Gebraucht | [HP Z8 G4 Tower Workstation 2x Xeon Gold 6138 2.0GHz 20-Core, 64GB, P2200 Quadro](https://www.ebay.de/itm/407204744071?_skw=HP+Z8+G4&hash=item5ecf4b4b87:g:sisAAeSwEmVrC8aW) | bargain*hardware | ok |
-| **€1.315,00** | €1.144,05 | — | Gebraucht | [HP Z8 G4 Editing Tower Xeon Gold 6150 18-Core 64GB RAM Quadro P2200 256GB NVMe](https://www.ebay.de/itm/147562214740?_skw=HP+Z8+G4&hash=item225b64b554:g:0oQAAeSwp5NrEQwW) | bargain*hardware | ok |
-| **€1.351,00** | €1.175,37 | — | Gebraucht | [HP Z8 G4 Tower Workstation 2x Xeon Gold 6240 2.6GHz 18-Core, 64GB, P2200 Quadro](https://www.ebay.de/itm/407204783230?_skw=HP+Z8+G4&hash=item5ecf4be47e:g:JP0AAeSwlRRrEWfA) | bargain*hardware | ok |
+| **€1.151,00** | €1.001,37 | — | Gebraucht | [HP Z8 G4 Tower Workstation Xeon Silver 4108, 32GB RAM, Quadro P2200, 256GB NVMe](https://www.ebay.de/itm/128070724323?_skw=HP+Z8+G4&hash=item1dd19c2ae3:g:TZUAAeSwootrEPhn) | bargain*hardware | 🔥 at/near buy-low target · was €1.149,00 on 2026-12-04 |
+| **€1.159,00** | €1.008,33 | — | Gebraucht | [HP Z8 G4 Tower Workstation 2x Xeon Gold 5118 12-Core, 32GB DDR4, Quadro P2200](https://www.ebay.de/itm/147562214584?_skw=HP+Z8+G4&hash=item225b64b4b8:g:Aw0AAeSwzXNrEeYL) | bargain*hardware | 🔥 at/near buy-low target · was €1.156,00 on 2026-12-04 |
+| **€1.249,00** | €1.086,63 | — | Gebraucht | [HP Z8 G4 Configurable Workstation 2nd Gen Scalable 512GB DDR4 Nvidia RTX GPU Lot](https://www.ebay.de/itm/405977260845?_skw=HP+Z8+G4&hash=item5e8621632d:g:5ZYAAeSw4n5qu~s1) | bargain*hardware | ok · was €1.049,00 on 2026-10-04 |
+| **€1.293,00** | €1.124,91 | — | Gebraucht | [HP Z8 G4 Tower Workstation 2x Xeon Gold 6138 2.0GHz 20-Core, 64GB, P2200 Quadro](https://www.ebay.de/itm/407204744071?_skw=HP+Z8+G4&hash=item5ecf4b4b87:g:sisAAeSwEmVrC8aW) | bargain*hardware | ok · was €1.290,00 on 2026-11-29 |
+| **€1.317,00** | €1.145,79 | — | Gebraucht | [HP Z8 G4 Editing Tower Xeon Gold 6150 18-Core 64GB RAM Quadro P2200 256GB NVMe](https://www.ebay.de/itm/147562214740?_skw=HP+Z8+G4&hash=item225b64b554:g:0oQAAeSwp5NrEQwW) | bargain*hardware | ok · was €1.315,00 on 2026-12-04 |
+| **€1.354,00** | €1.177,98 | — | Gebraucht | [HP Z8 G4 Tower Workstation 2x Xeon Gold 6240 2.6GHz 18-Core, 64GB, P2200 Quadro](https://www.ebay.de/itm/407204783230?_skw=HP+Z8+G4&hash=item5ecf4be47e:g:JP0AAeSwlRRrEWfA) | bargain*hardware | ok · was €1.351,00 on 2026-12-04 |
 | **€1.509,00** | €1.312,83 | — | Gebraucht | [24-Core HP Z840 Workstation 2x Intel Xeon E5-2678v3 DDR4 SSD Quadro GeForce RTX](https://www.ebay.de/itm/264552510952?_skw=HP+Z8+G4&hash=item3d988ef5e8:g:UvYAAOSwShVi0X19) | workstation4u | ok · was €1.049,00 on 2026-10-04 |
-| **€2.571,00** | €2.236,77 | — | Gebraucht | [HP Z8 G4 High Performance Xeon Gold 6230 256GB RAM](https://www.ebay.de/itm/147361477025?_skw=HP+Z8+G4&hash=item224f6db1a1:g:y8IAAeSwUb5rEUNN) | bargain*hardware | ok |
+| **€2.493,00** | €2.168,91 | — | Gebraucht | [HP Z8 G4 High Performance Xeon Gold 6230 256GB RAM](https://www.ebay.de/itm/147361477025?_skw=HP+Z8+G4&hash=item224f6db1a1:g:y8IAAeSwUb5rEUNN) | bargain*hardware | ok · was €2.571,00 on 2026-12-04 |
 | **€3.850,00** | €3.349,50 | — | Gebraucht | [HP Z8 G4 Workstation \| 2x Intel Xeon Platinum 8260 \| RTX 5000 \| 512GB RAM](https://www.ebay.de/itm/376563839247?_skw=HP+Z8+G4&hash=item57acf4310f:g:KcsAAeSwJGVozq6n) | burc-3871 | ok |
 
-## Lenovo ThinkStation P920 (6 items)
+## Lenovo ThinkStation P920 (5 items)
 
-_Window €1.599–11.000 · median **€2.174,50** · cheapest **€1.999,00** · 0 at/near buy-low · 30d €1.926,00→€2.174,50 (30d)_
+_Window €1.599–11.000 · median **€2.350,00** · cheapest **€1.999,00** · 0 at/near buy-low · 30d €2.174,50→€2.350,00 (30d)_
 
 | Price | Net (−13 %) | €/GB | Condition | Title | Seller | Note |
 |---|---|---|---|---|---|---|
 | **€1.999,00** | €1.739,13 | — | Gebraucht | [LENOVO P920 THINKSTATION 2x XEON Gold 6128 256GB NVIDIA P4000 CAD-WORKSTATION](https://www.ebay.de/itm/840009496505?_skw=ThinkStation+P920&hash=itemc39477b7b9:g:WTEAAeSwjKdqyzyk) | ya-businesss | ok · was €2.500,00 on 2026-10-11 |
-| **€1.999,00** | €1.739,13 | — | Gebraucht | [Lenovo p920 Thinkstation 2x 6154/  128 GB RAM / 3,8 TB SSD Nvidia p4000](https://www.ebay.de/itm/117443119950?_skw=ThinkStation+P920&hash=item1b5827cb4e:g:-N8AAeSwcdJqv5zF) | mediastardornbirn | ok |
 | **€1.999,00** | €1.739,13 | — | Gebraucht | [Lenovo p920 Thinkstation 2x CPU Xeon 6154/  128 GB RAM / 3,8 TB SSD Radeon W5700](https://www.ebay.de/itm/117443122431?_skw=ThinkStation+P920&hash=item1b5827d4ff:g:-N8AAeSwcdJqv5zF) | mediastardornbirn | ok |
 | **€2.350,00** | €2.044,50 | — | Gebraucht | [LENOVO P920 THINKSTATION NVIDIA 1x XEON SILVER 4215 32GB-ECC WIN CAD-WORKSTATION](https://www.ebay.de/itm/226973055203?_skw=ThinkStation+P920&hash=item34d8a5f8e3:g:KUEAAOSwI0ZjhhQt) | captainnotebook | ok |
 | **€2.599,00** | €2.261,13 | — | Gebraucht | [LENOVO P920 THINKSTATION RTX A4000 1x XEON SILVER 4215 128GB-ECC 2TB WORKSTATION](https://www.ebay.de/itm/226973058551?_skw=ThinkStation+P920&hash=item34d8a605f7:g:qDUAAOSwQVNjlfLH) | captainnotebook | ok |
 | **€2.970,00** | €2.583,90 | — | Gebraucht | [LENOVO P920 THINKSTATION 1x XEON GOLD 6246 A6000 192GB-ECC DATA CAD-WORKSTATION](https://www.ebay.de/itm/226864485750?_skw=ThinkStation+P920&hash=item34d22d5576:g:RoYAAeSwhvRoc-z8) | captainnotebook | ok |
 
-## Mac Studio Ultra (13 items)
+## Mac Studio Ultra (14 items)
 
-_Window €3.544–6.947 · median **€4.990,00** · cheapest **€3.700,00** · 4 at/near buy-low · 30d €4.386,21→€4.990,00 (30d)_
+_Window €3.544–6.974 · median **€4.711,44** · cheapest **€3.700,00** · 5 at/near buy-low · 30d €4.168,10→€4.711,44 (30d)_
 
 | Price | Net (−13 %) | €/GB | Condition | Title | Seller | Note |
 |---|---|---|---|---|---|---|
 | **€3.700,00** | €3.219,00 | — | Gebraucht | [Apple Mac Studio M2 Ultra 2023 \| 24C CPU \| 60C GPU \| 64 GB RAM \| 1 TB SSD](https://www.ebay.de/itm/960222357264?_skw=Mac+Studio+Ultra&hash=itemdf91b66710:g:kBgAAeSwPH1rBggj) | mdeek | 🔥 at/near buy-low target · was €4.367,16 on 2026-11-25 |
+| **€3.799,00** | €3.305,13 | — | Gebraucht | [Apple Mac Studio M2 Ultra 2023 \| 24C CPU \| 60C GPU \| 64 GB RAM \| 4 TB SSD MwSt.](https://www.ebay.de/itm/117560421732?_skw=Mac+Studio+Ultra&hash=item1b5f25ad64:g:WggAAeSwAUNq~xTI) | mac-store24 | 🔥 at/near buy-low target |
 | **€3.806,81** | €3.311,92 | — | Gebraucht | [Apple Mac Studio 2022 M1 Ultra-Chip / 20C CPU / 48C GPU / 64GB / 1TB SSD](https://www.ebay.de/itm/296590641248?_skw=Mac+Studio+Ultra&hash=item450e2e0860:g:XCMAAOSwrslmojZV) | stefanchristou | 🔥 at/near buy-low target |
 | **€3.850,00** | €3.349,50 | — | Gebraucht | [Apple Mac Studio M.2 Ultra, 64 GB RAM, 1 TB SSD, 60 CORE GPU inkl. OVP](https://www.ebay.de/itm/168894140557?_skw=Mac+Studio+Ultra&hash=item2752e0108d:g:-WoAAeSwP3prDFLe) | phil365de | 🔥 at/near buy-low target |
 | **€3.950,00** | €3.436,50 | — | Gebraucht | [Apple Mac Studio M1 Ultra 20C CPU 64C GPU 64GB RAM 1TB SSD mit Apple Care+ OVP](https://www.ebay.de/itm/237039451061?_skw=Mac+Studio+Ultra&hash=item3730a6fbb5:g:4YwAAeSwo5FqlGMK) | wodcleaner | 🔥 at/near buy-low target |
@@ -526,11 +530,10 @@ _Window €3.544–6.947 · median **€4.990,00** · cheapest **€3.700,00** �
 
 ## NVMe SSD 2TB (49 items)
 
-_Window €167–317 · median **€219,00** · cheapest **€168,00** · 10 at/near buy-low · 30d €209,50→€219,00 (30d)_
+_Window €167–326 · median **€210,00** · cheapest **€169,95** · 11 at/near buy-low · 30d €200,00→€210,00 (30d)_
 
 | Price | Net (−13 %) | €/GB | Condition | Title | Seller | Note |
 |---|---|---|---|---|---|---|
-| **€168,00** | €146,16 | — | Gebraucht | [Terra Business System Tower Ryzen 3 3200G GTX 1050 Ti 8GB 512NVME 2TB HDD W11](https://www.ebay.de/itm/900145757763?_skw=NVMe+2TB&hash=itemd194de3e43:g:4oUAAeSw~9lrEuMN) | mbhonda007 | 🔥 at/near buy-low target |
 | **€169,95** | €147,86 | — | Gebraucht | [Office-PC \| 2,8 GHz \| bis 32GB RAM \| bis 2 TB SSD \| Win 11 Pro \| Office 2024 Pro](https://www.ebay.de/itm/198071390916?_skw=NVMe+2TB&hash=item2e1df992c4:g:NQcAAeSwTyJq1vtm) | secondlife_it-solution | 🔥 at/near buy-low target · was €144,95 on 2026-10-20 |
 | **€180,00** | €156,60 | — | Gebraucht | [Fanxiang M.2 2280 2TB NVMe SSD Heatsink PCIe 4.0 PS5 Interne Festplatte 7300MB/S](https://www.ebay.de/itm/406688312079?_skw=NVMe+2TB&hash=item5eb0832b0f:g:nbAAAeSwiqxpi08P) | adredze62 | 🔥 at/near buy-low target |
 | **€180,07** | €156,66 | — | Gebraucht | [Crucial P3 Plus 2TB NVMe PCIe 4.0 M.2 2280 interne SSD CT2000P3PSSD8](https://www.ebay.de/itm/880183142513?_skw=NVMe+2TB&hash=itemccef00e871:g:Z9AAAeSwpJRrFTH6) | daviyuzhalki0 | 🔥 at/near buy-low target |
@@ -538,17 +541,21 @@ _Window €167–317 · median **€219,00** · cheapest **€168,00** · 10 at/
 | **€189,00** | €164,43 | — | Gebraucht | [Apple MacBook Pro 13" (A1502) Early 2015 bis zu 2TB NVMe SSD Upgrade](https://www.ebay.de/itm/264094788032?_skw=NVMe+2TB&hash=item3d7d46a9c0:g:1oQAAOSwzDFcGj0k) | tronicspot | 🔥 at/near buy-low target · was €119,00 on 2026-08-23 |
 | **€189,00** | €164,43 | — | Gebraucht | [Transcend TS2TMTE220S 2 TB M.2 PCI Express 3.0 NVMe 3D NAND 1 GB Cache 3500 MB/s](https://www.ebay.de/itm/880177367833?_skw=NVMe+2TB&hash=itemcceea8cb19:g:D7UAAeSwhJlq2zpP) | senca99 | 🔥 at/near buy-low target |
 | **€189,00** | €164,43 | — | Gebraucht | [Crucial P1 2TB NVMe SSD  (CT2000P1SSD8)](https://www.ebay.de/itm/407414542606?_skw=NVMe+2TB&hash=item5edbcc910e:g:Ck4AAeSwpxBrFSM0) | koehntopp_2 | 🔥 at/near buy-low target |
+| **€189,00** | €164,43 | — | Gebraucht | [Intel SSD 660p 2 TB M.2 2280 NVMe SSDPEKNW020T8 SSM   #326123](https://www.ebay.de/itm/117491996375?_skw=NVMe+2TB&hash=item1b5b1196d7:g:KWAAAeSw6zBq4kD0) | computer-store-berlin | 🔥 at/near buy-low target · was €219,00 on 2026-11-11 |
 | **€189,90** | €165,21 | — | Gebraucht | [Fanxiang S660 2TB M.2 2280 NVMe PCIe 4.0 SSD mit Kühlkörper PS5](https://www.ebay.de/itm/307320313509?_skw=NVMe+2TB&hash=item478db7d6a5:g:HaAAAeSwnfBrFH~G) | wi-6654 | 🔥 at/near buy-low target |
 | **€190,00** | €165,30 | — | Gebraucht | [2TB Externe SSD USB-C NVME Festplatte 10 Gbit/s Gbps](https://www.ebay.de/itm/137699176371?_skw=NVMe+2TB&hash=item200f82afb3:g:vsMAAeSw5NJqmwkZ) | nanox1000 | 🔥 at/near buy-low target |
+| **€190,00** | €165,30 | — | Gebraucht | [Samsung 980 PRO NVMe M.2 SSD 2TB PCIe 4.0 inkl. OVP – Top Zustand](https://www.ebay.de/itm/147718452558?_skw=NVMe+2TB&hash=item2264b4b54e:g:82UAAeSw-~FrFtvn) | superzo94 | 🔥 at/near buy-low target |
 | **€193,00** | €167,91 | — | Gebraucht | [Dell PowerEdge M640 Configurable Blade Server Intel Xeon Scalable 20C 768GB Lot](https://www.ebay.de/itm/127418322072?_skw=NVMe+2TB&hash=item1daab94c98:g:8bgAAeSwLf5rBaKp) | bargain*hardware | ok |
 | **€199,00** | €173,13 | — | Gebraucht | [Kingston NV1 2 TB M.2 2280 NVMe SNVS/2000G SSD](https://www.ebay.de/itm/257822095936?_skw=NVMe+2TB&hash=item3c0764fa40:g:MxYAAeSwENFq4iFb) | ferik_99 | ok · was €210,00 on 2026-10-29 |
 | **€199,00** | €173,13 | — | Gebraucht | [Kingston NV2 2TB, M.2 SSD (SNV2S/2000G)](https://www.ebay.de/itm/257886816806?_skw=NVMe+2TB&hash=item3c0b408a26:g:w0gAAeSwJLZrFFkV) | hamsterfidel | ok |
 | **€199,00** | €173,13 | — | Gebraucht | [Crucial P1 2TB NVMe SSD m.2 Schnittstelle (CT2000P1SSD8)](https://www.ebay.de/itm/127790923472?_skw=NVMe+2TB&hash=item1dc0eebed0:g:RIwAAeSwSSBp0L6D) | pathar_42 | ok |
-| **€199,00** | €173,13 | — | Gebraucht | [Intel SSD 660p 2 TB M.2 2280 NVMe SSDPEKNW020T8 SSM   #326123](https://www.ebay.de/itm/117491996375?_skw=NVMe+2TB&hash=item1b5b1196d7:g:KWAAAeSw6zBq4kD0) | computer-store-berlin | ok · was €219,00 on 2026-11-11 |
 | **€199,75** | €173,78 | — | Gebraucht | [Lexar NM610 Pro 2 TB M.2 PCIe NVMe SSD (LNM610P002T-RNNNG)](https://www.ebay.de/itm/336691365113?_skw=NVMe+2TB&hash=item4e645e84f9:g:7JAAAeSw6FJqWMH7) | fh_petendo | ok · was €224,75 on 2026-10-08 |
+| **€199,90** | €173,91 | — | Gebraucht | [2TB Micron 3400 2048GB PCIe Gen4 x4 M.2 2280 NVMe SSD](https://www.ebay.de/itm/227650077744?_skw=NVMe+2TB&hash=item3501008430:g:BsIAAeSwtAZrFelI) | *technicx* | ok |
 | **€199,99** | €173,99 | — | Gebraucht | [Dell Latitude 5420 i5-1145G7 16GB RAM NVMe SSD wählbar Laptop FHD Win11 Pro DE](https://www.ebay.de/itm/158194893347?_skw=NVMe+2TB&hash=item24d5268223:g:3pgAAeSwKwVrEeoS) | alpha38 | ok |
 | **€200,00** | €174,00 | — | Gebraucht | [nvme m.2 2tb](https://www.ebay.de/itm/366409949420?_skw=NVMe+2TB&hash=item554fbc20ec:g:G1oAAeSwmc1qBqpK) | mc58-9656 | ok |
+| **€205,00** | €178,35 | — | Gebraucht | [Western Digital WD Green SN350 2 TB M.2 2280 NVMe WDS200T3G0C SSM   #338275](https://www.ebay.de/itm/128219680860?_skw=NVMe+2TB&hash=item1dda7d105c:g:7zkAAeSwJeJrCUud) | computer-store-berlin | ok · was €219,00 on 2026-11-27 |
 | **€210,00** | €182,70 | — | Gebraucht | [Used SAMSUNG PM981A 2TB NVME M.2 SSD SOLID STATE DRIVE MZ-VLB2T0B MZVLB2T0HALB](https://www.ebay.de/itm/237198687154?_skw=NVMe+2TB&hash=item373a24bbb2:g:FXIAAeSwdjlrArKk) | bluefire2020 | ok |
+| **€210,00** | €182,70 | — | Gebraucht | [Kingston NV3 2TB Interne SSD M.2 2280 NVMe PCIe 4.0 SNV3S/2000G 6.000/5.000MB/s](https://www.ebay.de/itm/900146227857?_skw=NVMe+2TB&hash=itemd194e56a91:g:YfMAAeSwpctrEyVT) | elfe3002 | ok · was €220,00 on 2026-12-05 |
 | **€210,00** | €182,70 | — | Gebraucht | [Team Group SSD MP33 Pro 2 TB PCIe Gen 4 NVMe M.2 Internal Solid State](https://www.ebay.de/itm/237165456325?_skw=NVMe+2TB&hash=item373829abc5:g:v74AAeSwTyZq7J90) | mqm6t29 | ok |
 | **€210,00** | €182,70 | — | Gebraucht | [Team Group SSD MP33 Pro 2 TB PCIe Gen 4 NVMe M.2 Internal Solid State](https://www.ebay.de/itm/237165458423?_skw=NVMe+2TB&hash=item373829b3f7:g:u9YAAeSwxFxq7KB9) | mqm6t29 | ok |
 | **€210,00** | €182,70 | — | Gebraucht | [Samsung 970 EVO SSD 2TB V-NAND M.2 2280 NVMe Interne Festplatte](https://www.ebay.de/itm/237165484251?_skw=NVMe+2TB&hash=item37382a18db:g:wt0AAeSwo1tq7KTR) | mqm6t29 | ok |
@@ -556,11 +563,12 @@ _Window €167–317 · median **€219,00** · cheapest **€168,00** · 10 at/
 | **€219,00** | €190,53 | — | Gebraucht | [Western Digital WD SN730 SN730E 2TB PCIe M.2 2280 NVMe Interne SSD](https://www.ebay.de/itm/900051010668?_skw=NVMe+2TB&hash=itemd18f38846c:g:yQgAAeSwsp9q5GYW) | obstlermusi | ok |
 | **€219,00** | €190,53 | — | Gebraucht | [2TB - Intel 670p Series SSDPEKNU020TZ 2280 M.2 PCIe NVMe SSD, wie Neu](https://www.ebay.de/itm/407387679294?_skw=NVMe+2TB&hash=item5eda32aa3e:g:oTUAAeSw6axrBqy9) | c-_-k | ok · was €239,00 on 2026-11-25 |
 | **€219,00** | €190,53 | — | Gebraucht | [Corsair MP400 2TB Interne Festplatte NVMe PCIe M.2 SSD](https://www.ebay.de/itm/117210721549?_skw=NVMe+2TB&hash=item1b4a4dad0d:g:0BwAAeSwwgRqEWxK) | www*tachowelt*de | ok |
-| **€219,90** | €191,31 | — | Gebraucht | [Samsung 980 PRO NVMe M.2 SSD interne SSD - 2TB](https://www.ebay.de/itm/820416636601?_skw=NVMe+2TB&hash=itembf04a466b9:g:Ts8AAeSwZ-RrDUZd) | ke-330458 | ok · was €249,90 on 2026-11-30 |
-| **€220,00** | €191,40 | — | Gebraucht | [Kingston NV3 2TB Interne SSD M.2 2280 NVMe PCIe 4.0 SNV3S/2000G 6.000/5.000MB/s](https://www.ebay.de/itm/900146227857?_skw=NVMe+2TB&hash=itemd194e56a91:g:YfMAAeSwpctrEyVT) | elfe3002 | ok |
+| **€219,90** | €191,31 | — | Gebraucht | [Kingston NV2 mit 2TB PCIe 4.0 NVMe Typ SNV2S/2000G](https://www.ebay.de/itm/157663779859?_skw=NVMe+2TB&hash=item24b57e5c13:g:5zUAAeSwwFFphfWG) | www*tachowelt*de | ok |
+| **€219,99** | €191,39 | — | Gebraucht | [Samsung 970 EVO Plus 2TB Interne SSD M.2 NVMe](https://www.ebay.de/itm/407417563494?_skw=NVMe+2TB&hash=item5edbfaa966:g:TRsAAeSwkEhrFtlg) | npw7v_47 | ok |
 | **€220,00** | €191,40 | — | Gebraucht | [Intel SSD 660p Series 2TB 2048GB M.2 NVME PCIe 3.0 x4 Festplatte](https://www.ebay.de/itm/198196544698?_skw=NVMe+2TB&hash=item2e256f44ba:g:mPgAAeSwdWNpuJqj) | nordlicht15 | ok |
 | **€222,00** | €193,14 | — | Gebraucht | [WD Blue SN570 2TB M.2 NVMe SSD PCIe 3 Gen3 2280 (WDS200T3B0C) versandkostenfrei!](https://www.ebay.de/itm/137902070397?_skw=NVMe+2TB&hash=item201b9a9a7d:g:e6MAAeSw8Blq60Yh) | elbi1971 | ok · was €229,00 on 2026-11-09 |
-| **€225,00** | €195,75 | — | Gebraucht | [WD Blue SN5000 2TB PCIe 4.0 M.2 2280 NVMe SSD 100% / Top Zustand](https://www.ebay.de/itm/407346302704?_skw=NVMe+2TB&hash=item5ed7bb4ef0:g:lRYAAeSwRcdq7t~W) | dezihh | ok · was €245,00 on 2026-11-09 |
+| **€222,22** | €193,33 | — | Gebraucht | [Samsung 970 EVO Plus 2TB, gebraucht](https://www.ebay.de/itm/168911483010?_skw=NVMe+2TB&hash=item2753e8b082:g:bu4AAeSwLDhrFtXm) | artimed | ok |
+| **€225,00** | €195,75 | — | Gebraucht | [2TB Kingston FURY Renegade NVMe M.2 80mm PCIe 4.0 SSD Speicher](https://www.ebay.de/itm/820445201503?_skw=NVMe+2TB&hash=itembf0658445f:g:zlMAAeSwielrFacX) | sonnengestalt | ok |
 | **€229,00** | €199,23 | — | Gebraucht | [Kingston NV1 2TB PCIe NVMe M.2 Interne SSD (SNVS/2000G)](https://www.ebay.de/itm/117298071609?_skw=NVMe+2TB&hash=item1b4f828839:g:4pUAAeSwK7RqU7su) | www*tachowelt*de | ok |
 | **€229,00** | €199,23 | — | Gebraucht | [2TB Kingston NV2 NVMe M.2 2280 PCIe 4.0 x4  3D NAND  (SNV2S/2000G)](https://www.ebay.de/itm/117421783981?_skw=NVMe+2TB&hash=item1b56e23bad:g:xvcAAeSwlOpqr6eD) | www*tachowelt*de | ok |
 | **€229,90** | €200,01 | — | Gebraucht | [SanDisk Extreme Portable SSD V2 2TB ext. SSD Festplatte USB-C SDSSDE61-2T00-G25M](https://www.ebay.de/itm/880173739240?_skw=NVMe+2TB&hash=itemccee716ce8:g:mSwAAOSwjr5mp5fO) | 123qualitybuy | ok |
@@ -568,28 +576,24 @@ _Window €167–317 · median **€219,00** · cheapest **€168,00** · 10 at/
 | **€230,00** | €200,10 | — | Gebraucht | [Kingston NV2 2TB NVMe M.2 SSD SNV2S/2000G PCIe 4.0](https://www.ebay.de/itm/128205517548?_skw=NVMe+2TB&hash=item1dd9a4f2ec:g:TIgAAeSw4opq~2gA) | ibyamaz | ok |
 | **€230,00** | €200,10 | — | Gebraucht | [Crucial P3 C2000P3SSD8 2TB M.2 PCIe NVMe Internal SSD Nur 2 Stunden Laufzeit](https://www.ebay.de/itm/237150887577?_skw=NVMe+2TB&hash=item37374b5e99:g:MHEAAeSwTyZq41cG) | mqm6t29 | ok |
 | **€232,89** | €202,61 | — | Gebraucht | [Intenso PREMIUM 2 TB M.2 2280 NVMe 3835470 SSM   #338190](https://www.ebay.de/itm/117519496361?_skw=NVMe+2TB&hash=item1b5cb534a9:g:QMQAAeSw3t9q90ve) | computer-store-berlin | ok · was €213,00 on 2026-11-14 |
-| **€238,00** | €207,06 | — | Gebraucht | [Crucial P3 Plus 2TB NVMe Interne SSD (CT2000P3PSSD8)](https://www.ebay.de/itm/940149262744?_skw=NVMe+2TB&hash=itemdae5434998:g:QPkAAeSwDxprFA2p) | chrithi123 | ok |
+| **€238,00** | €207,06 | — | Gebraucht | [Crucial P3 Plus 2TB NVMe Interne SSD (CT2000P3PSSD8)](https://www.ebay.de/itm/940151593411?_skw=NVMe+2TB&hash=itemdae566d9c3:g:QPkAAeSwDxprFA2p) | chrithi123 | ok |
 | **€239,00** | €207,93 | — | Gebraucht | [Western Digital Black SN850 2TB M.2 NVMe Interne SSD mit Kühlkörper...](https://www.ebay.de/itm/820435264612?_skw=NVMe+2TB&hash=itembf05c0a464:g:qBQAAeSwXMxrEqqL) | ke-330458 | ok |
 | **€239,00** | €207,93 | — | Gebraucht | [Intel SSD 660p Series 2TB 2048GB M.2 NVME PCIe M.2 SSD funktionstüchtig](https://www.ebay.de/itm/307001353865?_skw=NVMe+2TB&hash=item477ab4e689:g:0CIAAeSwkfRqLl~W) | man_285097 | ok · was €185,00 on 2026-08-23 |
-| **€239,90** | €208,71 | — | Gebraucht | [Corsair MP600 PRO LPX 2TB NVMe PCIe 4.0 M.2 2280 SSD Kühlkörper Schwarz PS5/PC](https://www.ebay.de/itm/307320312203?_skw=NVMe+2TB&hash=item478db7d18b:g:UcAAAeSwqQFrFH8A) | wi-6654 | ok |
 | **€239,90** | €208,71 | — | Gebraucht | [Samsung 980 PRO 2TB mit Heatsink - M.2 NVMe PCIe 4.0 SSD - PS5 - inkl. OVP](https://www.ebay.de/itm/820441795155?_skw=NVMe+2TB&hash=itembf06244a53:g:ye4AAeSwJ~FrFIfZ) | ke-330458 | ok |
 | **€240,00** | €208,80 | — | Gebraucht | [Intel 670p Series SSDPEKNU020TZ 2.0TB 2280 M.2 PCIe NVMe Solid State Drive](https://www.ebay.de/itm/406839988783?_skw=NVMe+2TB&hash=item5eb98d922f:g:KCkAAeSwI-5p1mjb) | panda_6680 | ok |
+| **€240,00** | €208,80 | — | Gebraucht | [Toshiba Kioxia 2TB KXG50PNV2T04 NVMe SSD TOSHIBA 2048GB M.2 2280 PCI Express 3.0](https://www.ebay.de/itm/840197219837?_skw=NVMe+2TB&hash=itemc39fa825fd:g:tpIAAeSwQkJrFXQO) | joui20 | ok |
 | **€249,00** | €216,63 | — | Gebraucht | [WD Blue SN5000 2TB NVMe M.2 SSD WDS200T4B0E 100% Health Garantie bis 11/2029](https://www.ebay.de/itm/377589993319?_skw=NVMe+2TB&hash=item57ea1e0f67:g:yRcAAeSwTkNq2iUq) | haleluya | ok |
-| **€249,00** | €216,63 | — | Gebraucht | [Samsung 980 PRO 2TB mit Heatsink - M.2 NVMe PCIe 4.0 SSD - PS5 - inkl. OVP](https://www.ebay.de/itm/287781154970?_skw=NVMe+2TB&hash=item430117f09a:g:Ls4AAeSwA8drE-Ah) | matthias_genner_ek | ok |
-| **€249,00** | €216,63 | — | Gebraucht | [Crucial P3 Plus 2TB NVMe Interne SSD (CT2000P3PSSD8)](https://www.ebay.de/itm/407414525117?_skw=NVMe+2TB&hash=item5edbcc4cbd:g:BPwAAeSweh1rFR~F) | koehntopp_2 | ok |
-| **€249,00** | €216,63 | — | Gebraucht | [Crucial P310 2TB M.2 2230 NVMe SSD PCIe 4.0 7100MB/s Steam Deck ROG Ally Surface](https://www.ebay.de/itm/820444267583?_skw=NVMe+2TB&hash=itembf064a043f:g:7-0AAeSwvE9rFU7V) | dwo-24 | ok |
-| **€250,00** | €217,50 | — | Gebraucht | [Intel SSD 660p SERIES SSDPEKNW020T8 2.0TB 2280 M.2 PCIe NVMe Solid State Drive](https://www.ebay.de/itm/406840007342?_skw=NVMe+2TB&hash=item5eb98ddaae:g:TxkAAeSwCmBp1mvS) | panda_6680 | ok |
 
-## Nvidia Quadro RTX (22 items)
+## Nvidia Quadro RTX (21 items)
 
-_Window €606–1.156 · median **€757,00** · cheapest **€628,83** · 7 at/near buy-low · 30d €765,00→€757,00 (30d)_
+_Window €606–1.148 · median **€749,00** · cheapest **€628,83** · 7 at/near buy-low · 30d €772,50→€749,00 (30d)_
 
 | Price | Net (−13 %) | €/GB | Condition | Title | Seller | Note |
 |---|---|---|---|---|---|---|
 | **€628,83** | €547,08 | — | Gebraucht | [NVIDIA Quadro RTX 4000 Grafikkarte getestet gebraucht](https://www.ebay.de/itm/117547779862?_skw=Quadro+RTX&hash=item1b5e64c716:g:LgIAAeSwfAVrCyO9) | dr_nine | 🔥 at/near buy-low target · was €625,75 on 2026-11-29 |
 | **€639,99** | €556,79 | — | Gebraucht | [Nvidia Quadro RTX A2000 12GB GDDR6 192Bit Grafikkarte](https://www.ebay.de/itm/801005951822?_skw=Quadro+RTX&hash=itemba7facdb4e:g:8twAAeSwyQ1rE~iE) | hardwaredepot84 | 🔥 at/near buy-low target |
-| **€650,00** | €565,50 | — | Gebraucht | [NVIDIA QUADRO RTX 4000 8GB GDDR6 Graphic Card](https://www.ebay.de/itm/127218727595?_skw=Quadro+RTX&hash=item1d9ed3baab:g:Z7wAAeSwScZoa6Fp) | newdisk | 🔥 at/near buy-low target |
 | **€650,00** | €565,50 | — | Gebraucht | [NVIDIA QUADRO RTX 4000 8GB GDDR6 Graphic Card](https://www.ebay.de/itm/286690115998?_skw=Quadro+RTX&hash=item42c010019e:g:IxwAAOSwn2Nl6ozW) | ruixiu | 🔥 at/near buy-low target |
+| **€650,00** | €565,50 | — | Gebraucht | [NVIDIA QUADRO RTX 4000 8GB GDDR6 Graphic Card](https://www.ebay.de/itm/127218727595?_skw=Quadro+RTX&hash=item1d9ed3baab:g:Z7wAAeSwScZoa6Fp) | newdisk | 🔥 at/near buy-low target |
 | **€654,51** | €569,42 | — | Gebraucht | [NVIDIA QUADRO RTX 5000 16GB GDDR6 PCI-E Grafikkarte](https://www.ebay.de/itm/327443170270?_skw=Quadro+RTX&hash=item4c3d2243de:g:1zIAAOSwME5m21CG) | t-traderz | 🔥 at/near buy-low target · was €640,92 on 2026-11-07 |
 | **€655,54** | €570,32 | — | Gebraucht | [Dell NVIDIA QUADRO RTX 5000 16GB GDDR6 PCI-E Grafikkarte](https://www.ebay.de/itm/227644264536?_skw=Quadro+RTX&hash=item3500a7d058:g:1zIAAOSwME5m21CG) | t-traderz | 🔥 at/near buy-low target |
 | **€661,71** | €575,69 | — | Gebraucht | [NVIDIA Quadro RTX 4000 8GB GDDR6 Workstation Grafikkarte getestet gebraucht](https://www.ebay.de/itm/117547799171?_skw=Quadro+RTX&hash=item1b5e651283:g:-14AAeSwN5hrCyVf) | dr_nine | 🔥 at/near buy-low target · was €656,97 on 2026-11-29 |
@@ -604,17 +608,17 @@ _Window €606–1.156 · median **€757,00** · cheapest **€628,83** · 7 at
 | **€998,00** | €868,26 | — | Gebraucht | [** Dell NVIDIA QUADRO RTX 5000 16GB GDDR6 PCI-E Video Graphics Card **](https://www.ebay.de/itm/900140221894?_skw=Quadro+RTX&hash=itemd19489c5c6:g:Qt4AAeSwr7ZrEE1h) | vaa666 | ok · was €925,00 on 2026-12-03 |
 | **€1.007,00** | €876,09 | — | Gebraucht | [** NVIDIA QUADRO RTX 5000 16GB GDDR6 PCI-E Video Graphics Card **](https://www.ebay.de/itm/336926335719?_skw=Quadro+RTX&hash=item4e725fe2e7:g:IQcAAeSwzexrEE1o) | vaa666 | ok · was €1.005,00 on 2026-12-03 |
 | **€1.100,00** | €957,00 | — | Gebraucht | [HP Grafikkarte Quadro RTX 5000 16GB 4x DP 1x USB-C PCI-e - L44055-001](https://www.ebay.de/itm/126244758395?_skw=Quadro+RTX&hash=item1d64c6237b:g:XRYAAOSwgSZlgttJ) | z-rick | ok |
-| **€1.108,69** | €964,56 | — | Gebraucht | [Dell NVIDIA Quadro RTX 6000 24GB Graphics Card \| 263NN](https://www.ebay.de/itm/377401225870?_skw=Quadro+RTX&hash=item57deddb28e:g:x7MAAeSwjZxqdc0h) | etb-technologies | ok · was €1.076,77 on 2026-09-20 |
+| **€1.109,94** | €965,65 | — | Gebraucht | [Dell NVIDIA Quadro RTX 6000 24GB Graphics Card \| 263NN](https://www.ebay.de/itm/377401225870?_skw=Quadro+RTX&hash=item57deddb28e:g:x7MAAeSwjZxqdc0h) | etb-technologies | ok · was €1.076,77 on 2026-09-20 |
 | **€1.110,03** | €965,73 | — | Gebraucht | [PNY NVIDIA Quadro RTX 6000 24GB GDDR6 Grafikkarte Video-Karte](https://www.ebay.de/itm/206747903137?_skw=Quadro+RTX&hash=item302322a4a1:g:JtQAAeSwpo1rBUD~) | cloud_storage_corp | ok |
 | **€1.136,19** | €988,49 | — | Gebraucht | [NVIDIA Quadro RTX 6000 24GB Passive Graphics Card GDDR6 699-2G150-0230-505 GPU](https://www.ebay.de/itm/358645265813?_skw=Quadro+RTX&hash=item5380ec7595:g:HPUAAeSwskFqlTV5) | it_yun | ok · was €859,00 on 2026-09-08 |
-| **€1.149,00** | €999,63 | — | Gebraucht | [NVIDIA Quadro RTX 6000 24GB Passive Graphics Card GDDR6 699-2G150-0230-505 GPU](https://www.ebay.de/itm/287755047414?_skw=Quadro+RTX&hash=item42ff8991f6:g:kckAAeSw-o5rBVkZ) | galaxylink | ok · was €1.049,00 on 2026-11-24 |
 
 ## OptiPlex 3070 Micro (50 items)
 
-_Window €168–328 · median **€219,00** · cheapest **€175,00** · 8 at/near buy-low · 30d €210,00→€219,00 (30d)_
+_Window €169–328 · median **€218,50** · cheapest **€169,00** · 9 at/near buy-low · 30d €210,00→€218,50 (30d)_
 
 | Price | Net (−13 %) | €/GB | Condition | Title | Seller | Note |
 |---|---|---|---|---|---|---|
+| **€169,00** | €147,03 | — | Gebraucht | [Dell OptiPlex 3070 Micro Mini PC i5-9500T 8GB RAM 256GB NVMe WLAN Windows 11 Pro](https://www.ebay.de/itm/307284181748?_skw=OptiPlex+3070+Micro&hash=item478b9082f4:g:w-cAAeSwytNq-gsK) | zweitlaufshop | 🔥 at/near buy-low target |
 | **€175,00** | €152,25 | — | Gebraucht | [Dell OptiPlex 3070 Micro PC i3-9100T 8GB RAM 256GB NVMe SSD WLAN Win 11 Pro](https://www.ebay.de/itm/127729502585?_skw=OptiPlex+3070+Micro&hash=item1dbd458979:g:B6MAAeSwgBlprwD6) | onero_tekno | 🔥 at/near buy-low target |
 | **€176,00** | €153,12 | — | Gebraucht | [*3Jahre GEWL* Dell OptiPlex Micro 3070m i3 8Gen 8GB 240GB SSD wi10 WiFi](https://www.ebay.de/itm/128091245722?_skw=OptiPlex+3070+Micro&hash=item1dd2d54c9a:g:pdoAAeSwABRqsTVE) | dealo24_de | 🔥 at/near buy-low target |
 | **€179,00** | €155,73 | — | Gebraucht | [Dell OptiPlex 3070 Micro Intel i3 9. Gen \| 16GB RAM](https://www.ebay.de/itm/880030959737?_skw=OptiPlex+3070+Micro&hash=itemcce5eec879:g:4bcAAeSwYHxq1d7L) | digi-verkaeufer | 🔥 at/near buy-low target · was €229,00 on 2026-10-19 |
@@ -661,53 +665,51 @@ _Window €168–328 · median **€219,00** · cheapest **€175,00** · 8 at/n
 | **€238,00** | €207,06 | — | Gebraucht | [*3Jahre GEWL* Dell OptiPlex Micro 3070m i3 8Gen 16GB 160GB HDD W11P WiFi](https://www.ebay.de/itm/128097846150?_skw=OptiPlex+3070+Micro&hash=item1dd33a0386:g:6fwAAeSwA3Fqtigg) | dealo24_de | ok |
 | **€240,00** | €208,80 | — | Gebraucht | [Dell OptiPlex 3070 Micro i5-9500T 8GB 256GB NVMe SSD Netzteil Garantie: 2 Jahre](https://www.ebay.de/itm/800974812913?_skw=OptiPlex+3070+Micro&hash=itemba7dd1b6f1:g:D0YAAeSwM95rCepK) | itremarketingpl | ok |
 | **€243,00** | €211,41 | — | Gebraucht | [*3Jahre GEWL* Dell OptiPlex Micro 3070m i5 9Gen 8GB 240GB SSD W11H WiFi](https://www.ebay.de/itm/117423879504?_skw=OptiPlex+3070+Micro&hash=item1b57023550:g:CBEAAeSwYdBqsTm2) | dealo24_de | ok |
-| **€243,00** | €211,41 | — | Gebraucht | [*3Jahre GEWL* Dell OptiPlex Micro 3070m i3 9Gen 16GB 160GB HDD W11H WiFi](https://www.ebay.de/itm/117430519961?_skw=OptiPlex+3070+Micro&hash=item1b57678899:g:yMIAAeSwnm9qtijc) | dealo24_de | ok |
 | **€245,00** | €213,15 | — | Gebraucht | [*3Jahre GEWL* Dell OptiPlex Micro 3070m i3 8Gen 16GB 1TB HDD wi10 WiFi](https://www.ebay.de/itm/117423850547?_skw=OptiPlex+3070+Micro&hash=item1b5701c433:g:uasAAeSwO7ZqsTS~) | dealo24_de | ok |
 | **€245,00** | €213,15 | — | Gebraucht | [*3Jahre GEWL* Dell OptiPlex Micro 3070m i3 8Gen 8GB 480GB SSD wi10 WiFi](https://www.ebay.de/itm/128091245805?_skw=OptiPlex+3070+Micro&hash=item1dd2d54ced:g:1-QAAeSwE01qsTVO) | dealo24_de | ok |
 | **€245,00** | €213,15 | — | Gebraucht | [*3Jahre GEWL* Dell OptiPlex Micro 3070m i5 8Gen 16GB 160GB HDD wi10 WiFi](https://www.ebay.de/itm/117553937766?_skw=OptiPlex+3070+Micro&hash=item1b5ec2bd66:g:4f4AAeSw6i5rEBVY) | dealo24_de | ok |
 
 ## RTX 3090 (50 items)
 
-_Window €1.328–2.550 · median **€1.600,00** · cheapest **€1.400,00** · 11 at/near buy-low · 30d €1.699,99→€1.600,00 (30d) · median €66,67/GB_
+_Window €1.320–2.550 · median **€1.600,00** · cheapest **€1.390,00** · 11 at/near buy-low · 30d €1.699,49→€1.600,00 (30d) · median €66,67/GB_
 
 | Price | Net (−13 %) | €/GB | Condition | Title | Seller | Note |
 |---|---|---|---|---|---|---|
-| **€1.400,00** | €1.218,00 | 58,33/GB | Gebraucht | [Palit GeForce RTX 3090 GameRock 24GB GDDR6X – inkl. OVP](https://www.ebay.de/itm/880175825018?_skw=RTX+3090&hash=itemccee91407a:g:DYUAAeSwKl9rDaXD) | dane018 | 🔥 at/near buy-low target |
+| **€1.390,00** | €1.209,30 | 57,92/GB | Gebraucht | [Gainward GeForce RTX 3090 Phantom GS 24GB GDDR6X PCIe Grafikkarte DP/HDMI](https://www.ebay.de/itm/940139617866?_skw=RTX+3090&hash=itemdae4b01e4a:g:EocAAeSwhXprECxb) | karsten1010 | 🔥 at/near buy-low target · was €1.490,00 on 2026-12-03 |
 | **€1.427,74** | €1.242,13 | 59,49/GB | Used | [ASUS GeForce RTX 3090 TUF OC GAMING 24GB GDDR6X Graphics Card](https://www.ebay.de/itm/801004937390?_skw=RTX+3090&hash=itemba7f9d60ae:g:y1kAAeSwE6xrDciw) | tso-jt | 🔥 at/near buy-low target |
-| **€1.450,00** | €1.261,50 | 60,42/GB | Gebraucht | [Gainward GeForce RTX 3090 Phantom GS 24GB GDDR6X PCIe Grafikkarte DP/HDMI](https://www.ebay.de/itm/940139617866?_skw=RTX+3090&hash=itemdae4b01e4a:g:EocAAeSwhXprECxb) | karsten1010 | 🔥 at/near buy-low target · was €1.490,00 on 2026-12-03 |
+| **€1.450,00** | €1.261,50 | 60,42/GB | Gebraucht | [Palit GeForce RTX 3090 GameRock OC 24GB GDDR6X – Top Zustand (KI / LLM / Gaming)](https://www.ebay.de/itm/327474643034?_skw=RTX+3090&hash=item4c3f02805a:g:MzIAAeSwe-9rBe4y) | sbas87 | 🔥 at/near buy-low target · was €1.600,00 on 2026-11-25 |
 | **€1.470,00** | €1.278,90 | 61,25/GB | Gebraucht | [Manli GeForce RTX 3090 24GB GDDR6X 384bit videocard](https://www.ebay.de/itm/267856606127?_skw=RTX+3090&hash=item3e5d7f73af:g:2AwAAeSwIOlrCghF) | it-man | 🔥 at/near buy-low target · was €1.500,00 on 2026-11-28 |
 | **€1.499,00** | €1.304,13 | 62,46/GB | Gebraucht | [Gainward GeForce RTX 3090 Phoenix 24GB GDDR6X Grafikkarte](https://www.ebay.de/itm/920212941455?_skw=RTX+3090&hash=itemd640f72a8f:g:ZfAAAeSwnsFrEPsN) | floriakorotschenk_0 | 🔥 at/near buy-low target |
 | **€1.499,00** | €1.304,13 | 62,46/GB | Gebraucht | [ASUS ROG Strix GeForce RTX 3090 OC 24GB GDDR6X Grafikkarte](https://www.ebay.de/itm/820403355041?_skw=RTX+3090&hash=itembf03d9bda1:g:~FwAAeSw6hxrCNVl) | ko_458582 | 🔥 at/near buy-low target · was €1.650,00 on 2026-11-27 |
-| **€1.500,00** | €1.305,00 | 62,50/GB | Gebraucht | [Palit GameRock NVIDIA GeForce RTX 3090 24GB GDDR6X PCIe 4.0 ARGB](https://www.ebay.de/itm/327474643034?_skw=RTX+3090&hash=item4c3f02805a:g:MzIAAeSwe-9rBe4y) | sbas87 | 🔥 at/near buy-low target · was €1.600,00 on 2026-11-25 |
-| **€1.500,00** | €1.305,00 | 62,50/GB | Gebraucht | [Gainward GeForce RTX 3090 Phoenix 24GB HDMI/DP PCIe x16 3-Lüfter](https://www.ebay.de/itm/820437878854?_skw=RTX+3090&hash=itembf05e88846:g:Oz4AAeSw~7hrE2Dt) | corebyte2026 | 🔥 at/near buy-low target |
+| **€1.499,00** | €1.304,13 | 62,46/GB | Gebraucht | [EVGA GeForce RTX 3090 FTW3 Ultra, 24G-P5-3987-KR, 24GB GDDR6X *ovp*](https://www.ebay.de/itm/287734650900?_skw=RTX+3090&hash=item42fe525814:g:8Q0AAeSwvG9q-dqm) | paramedic-xtreme | 🔥 at/near buy-low target · was €1.799,00 on 2026-11-17 |
+| **€1.499,00** | €1.304,13 | 62,46/GB | Gebraucht | [KFA2 GeForce RTX 3090 SG 1-Click OC 24GB GDDR6X – getestet, OVP – KI/LLM](https://www.ebay.de/itm/920157382527?_skw=RTX+3090&hash=itemd63da7677f:g:byIAAeSwlKlq~LIw) | flo216168 | 🔥 at/near buy-low target · was €1.699,00 on 2026-11-19 |
+| **€1.500,00** | €1.305,00 | 62,50/GB | Gebraucht | [Gainward Phoenix GeForce RTX 3090 24GB GDDR6X PCIe x16 HDMI/DP](https://www.ebay.de/itm/147717232208?_skw=RTX+3090&hash=item2264a21650:g:zDUAAeSwUb5rFdME) | acd1163 | 🔥 at/near buy-low target |
 | **€1.500,00** | €1.305,00 | 62,50/GB | Gebraucht | [ASUS TUF RTX 3090 OC 24GB KI Local AI Gaming Inkl. OVP Leise TOP](https://www.ebay.de/itm/407381940657?_skw=RTX+3090&hash=item5ed9db19b1:g:KtAAAeSw8~9rA2FY) | mugin_15 | 🔥 at/near buy-low target · was €1.650,00 on 2026-11-23 |
 | **€1.512,10** | €1.315,53 | 63,00/GB | Used | [EVGA FTW3 ULTRA RTX 3090 24GB VRAM](https://www.ebay.de/itm/860171467962?_skw=RTX+3090&hash=itemc84636fcba:g:2NgAAeSwVkhrBLmB) | vikpona-0 | 🔥 at/near buy-low target · was €1.660,40 on 2026-11-24 |
-| **€1.520,00** | €1.322,40 | 63,33/GB | Gebraucht | [Gigabyte Gaming OC RTX3090 24GB GDDR6X 384bit videocard](https://www.ebay.de/itm/267858176886?_skw=RTX+3090&hash=item3e5d976b76:g:k5UAAeSwx3ZrDHFa) | it-man | 🔥 at/near buy-low target · was €1.530,00 on 2026-11-30 |
+| **€1.520,00** | €1.322,40 | 63,33/GB | Gebraucht | [Gigabyte Gaming OC RTX3090 24GB GDDR6X 384bit videocard](https://www.ebay.de/itm/267858176886?_skw=RTX+3090&hash=item3e5d976b76:g:k5UAAeSwx3ZrDHFa) | it-man | ok · was €1.530,00 on 2026-11-30 |
 | **€1.549,00** | €1.347,63 | 64,54/GB | Gebraucht | [Gigabyte GeForce RTX 3090 VISION OC 24G 24GB GDDR6X PCIe RGB GV-N3090](https://www.ebay.de/itm/227624912673?_skw=RTX+3090&hash=item34ff808721:g:YPEAAeSw8RtrAdcy) | rockyman93 | ok · was €1.609,00 on 2026-11-22 |
 | **€1.549,00** | €1.347,63 | 64,54/GB | Gebraucht | [ASUS ROG Strix GeForce RTX 3090 OC 24GB GDDR6X Grafikkarte](https://www.ebay.de/itm/128222275162?_skw=RTX+3090&hash=item1ddaa4a65a:g:uNkAAeSwEaJrCwSm) | tyalbertario6 | ok · was €1.600,00 on 2026-11-29 |
 | **€1.549,00** | €1.347,63 | 64,54/GB | Gebraucht | [ASUS ROG Strix GeForce RTX 3090 OC 24GB GDDR6X Grafikkarte](https://www.ebay.de/itm/820440265841?_skw=RTX+3090&hash=itembf060cf471:g:q-YAAeSwyPxrCNnB) | ko_458582 | ok |
-| **€1.550,00** | €1.348,50 | 64,58/GB | Gebraucht | [AORUS GeForce RTX 3090 24GB GDDR6X HDMI/DP PCIe x16 3-Lüfter RGB](https://www.ebay.de/itm/820437833241?_skw=RTX+3090&hash=itembf05e7d619:g:ttIAAeSwUsdrE17L) | corebyte2026 | ok |
-| **€1.559,00** | €1.356,33 | 64,96/GB | Gebraucht | [KFA2 GeForce RTX 3090 SG 1-Click OC 24GB GDDR6X – getestet, OVP – KI/LLM](https://www.ebay.de/itm/920157382527?_skw=RTX+3090&hash=itemd63da7677f:g:byIAAeSwlKlq~LIw) | flo216168 | ok · was €1.699,00 on 2026-11-19 |
+| **€1.550,00** | €1.348,50 | 64,58/GB | Gebraucht | [EVGA GeForce RTX 3090 FTW3 ULTRA GAMING 24GB GDDR6X PCIe RGB](https://www.ebay.de/itm/880175405482?_skw=RTX+3090&hash=itemccee8ad9aa:g:ztcAAeSwcNVrEbTJ) | kada7511 | ok · was €1.700,00 on 2026-12-04 |
+| **€1.550,00** | €1.348,50 | 64,58/GB | Gebraucht | [AORUS NVIDIA GeForce RTX 3090 Grafikkarte Triple-Fan Lüfter mit Kühlkörper](https://www.ebay.de/itm/147717233137?_skw=RTX+3090&hash=item2264a219f1:g:UBYAAeSwvLlrFdNH) | acd1163 | ok |
 | **€1.590,00** | €1.383,30 | 66,25/GB | Gebraucht | [Zotac RTX3090 Trinity 24GB GDDR6X Gaming, Workstation & KI Grafikkarte Nvidia](https://www.ebay.de/itm/407403334843?_skw=RTX+3090&hash=item5edb218cbb:g:bK8AAeSwGM1rD2YP) | hardwaredrop | ok |
 | **€1.590,00** | €1.383,30 | 66,25/GB | Gebraucht | [Gainward GeForce RTX 3090 Phoenix "GS" 24GB GDDR6X Grafikkarte](https://www.ebay.de/itm/117557890100?_skw=RTX+3090&hash=item1b5eff0c34:g:RpIAAeSwWvhrE-WA) | athuk | ok |
-| **€1.590,00** | €1.383,30 | 66,25/GB | Gebraucht | [ASUS TUF Gaming GeForce RTX 3090 24GB GDDR6X PCIe 4.0 HDMI DP CUDA](https://www.ebay.de/itm/840193655425?_skw=RTX+3090&hash=itemc39f71c281:g:ZM8AAeSwrMhrE7Aq) | neustart-linuxde | ok |
 | **€1.599,00** | €1.391,13 | 66,62/GB | Gebraucht | [Inno3D Geforce RTX 3090 X3 - 24 GB GDDR6X - Noctua Ghetto Mod - Top gekühlt](https://www.ebay.de/itm/940104526685?_skw=RTX+3090&hash=itemdae298ab5d:g:474AAeSwGzhq~pAi) | ohmovic | ok · was €1.650,00 on 2026-11-19 |
 | **€1.599,00** | €1.391,13 | 66,62/GB | Gebraucht | [Gainward GeForce RTX 3090 Phantom Gaming 24GB GDDR6X](https://www.ebay.de/itm/206745966143?_skw=RTX+3090&hash=item302305163f:g:qV0AAeSwR2RrEqZz) | chribe-9385 | ok |
 | **€1.599,99** | €1.391,99 | 66,67/GB | Gebraucht | [ZOTAC RTX 3090 Trinity OC 24GB NVIDIA Grafikkarte❗LOCAL AI /LOKALE  KI/ GAMING❗](https://www.ebay.de/itm/377682175320?_skw=RTX+3090&hash=item57ef9ca558:g:x~kAAeSwhhJrCc3s) | yane_1182 | ok · was €1.699,99 on 2026-11-28 |
 | **€1.600,00** | €1.392,00 | 66,67/GB | Gebraucht | [24GB MSI GeForce RTX 3090 GAMING X TRIO mit OVP](https://www.ebay.de/itm/840187842837?_skw=RTX+3090&hash=itemc39f191115:g:xXcAAeSwielrESWf) | steer-43 | ok |
-| **€1.600,00** | €1.392,00 | 66,67/GB | Gebraucht | [EVGA GeForce RTX 3090 FTW3 ULTRA GAMING 24GB GDDR6X PCIe RGB](https://www.ebay.de/itm/880175405482?_skw=RTX+3090&hash=itemccee8ad9aa:g:ztcAAeSwcNVrEbTJ) | kada7511 | ok · was €1.700,00 on 2026-12-04 |
 | **€1.600,00** | €1.392,00 | 66,67/GB | Gebraucht | [MSI GeForce RTX 3090 Ventus 3x 24G OC](https://www.ebay.de/itm/227623578718?_skw=RTX+3090&hash=item34ff6c2c5e:g:oUcAAeSwnxxrAKMs) | pas_8054 | ok |
 | **€1.600,00** | €1.392,00 | 66,67/GB | Gebraucht | [NVIDIA GeForce RTX 3090 iCHILL X3 24GB GDDR6X – INNO3D](https://www.ebay.de/itm/840120869837?_skw=RTX+3090&hash=itemc39b1b23cd:g:1OAAAeSwZihq9ZMi) | mrydni2009 | ok |
+| **€1.600,00** | €1.392,00 | 66,67/GB | Gebraucht | [🔥 ZOTAC GAMING GeForce RTX 3090 Trinity OC HOLO – 24 GB GDDR6X 🔥](https://www.ebay.de/itm/801013050396?_skw=RTX+3090&hash=itemba80192c1c:g:0wEAAeSwwFRrFhic) | kaiober | ok |
 | **€1.610,00** | €1.400,70 | 67,08/GB | Gebraucht | [MSI GeForce RTX 3090 SuprimX 24GB GDDR6X 384bit videocard](https://www.ebay.de/itm/267861672470?_skw=RTX+3090&hash=item3e5dccc216:g:yE0AAeSw8dVrEJl3) | it-man | ok · was €1.630,00 on 2026-12-03 |
+| **€1.629,00** | €1.417,23 | 67,88/GB | Gebraucht | [NVIDIA GeForce RTX 3090 Founders Edition 24GB](https://www.ebay.de/itm/206728914517?_skw=RTX+3090&hash=item302200e655:g:ZykAAeSwxURrCGO4) | batzy13 | ok · was €1.799,00 on 2026-12-03 |
 | **€1.650,00** | €1.435,50 | 68,75/GB | Gebraucht | [GeForce RTX 3090 24GB Public Turbo Graphics Card Server Disassembly](https://www.ebay.de/itm/820133697293?_skw=RTX+3090&hash=itembef3c7170d:g:hpoAAeSwmuxqqnX8) | terratechnologies | ok · was €1.345,17 on 2026-09-17 |
 | **€1.650,00** | €1.435,50 | 68,75/GB | Gebraucht | [NVIDIA Geforce RTX 3090 Founders Edition](https://www.ebay.de/itm/880172394536?_skw=RTX+3090&hash=itemccee5ce828:g:JdoAAeSwRGtrEHFS) | 8-ball1984 | ok |
 | **€1.699,00** | €1.478,13 | 70,79/GB | Gebraucht | [GeForce RTX 3090 GAMING X TRIO 24G](https://www.ebay.de/itm/900007643078?_skw=RTX+3090&hash=itemd18ca2c7c6:g:wgIAAeSwfppqzJq-) | ephystor | ok |
-| **€1.699,00** | €1.478,13 | 70,79/GB | Gebraucht | [NVIDIA GeForce RTX 3090 Founders Edition 24GB](https://www.ebay.de/itm/206728914517?_skw=RTX+3090&hash=item302200e655:g:ZykAAeSwxURrCGO4) | batzy13 | ok · was €1.799,00 on 2026-12-03 |
 | **€1.699,00** | €1.478,13 | 70,79/GB | Gebraucht | [MSI GeForce RTX 3090 VENTUS 3X OC – 24 GB GDDR6X – ideal für lokale KI & Gaming](https://www.ebay.de/itm/900044221824?_skw=RTX+3090&hash=itemd18ed0ed80:g:3Y0AAeSwLHlq4HIb) | dondogma | ok · was €1.756,26 on 2026-10-27 |
 | **€1.699,00** | €1.478,13 | 70,79/GB | Gebraucht | [MSI GeForce RTX 3090 Ti GAMING TRIO 24G *TOP ZUSTAND*](https://www.ebay.de/itm/257885141125?_skw=RTX+3090&hash=item3c0b26f885:g:dpsAAeSwCfVrEq4~) | hadde0815 | ok |
-| **€1.699,00** | €1.478,13 | 70,79/GB | Gebraucht | [MSI GeForce RTX 3090 Gaming X TRIO 24G 24GB GDDR6X Grafikkarte , refurbed](https://www.ebay.de/itm/820440750613?_skw=RTX+3090&hash=itembf06145a15:g:wLYAAeSwiDZrFC85) | hytebytes | ok |
 | **€1.699,00** | €1.478,13 | 70,79/GB | Gebraucht | [EVGA GeForce RTX 3090 FTW3 ULTRA GAMING 24GB GDDR6X PCIe RGB + EK-Quantum WaKü](https://www.ebay.de/itm/128232891962?_skw=RTX+3090&hash=item1ddb46a63a:g:fDAAAeSw-Z5rEpQK) | cpasemann2k16 | ok |
-| **€1.699,00** | €1.478,13 | 70,79/GB | Gebraucht | [EVGA GeForce RTX 3090 FTW3 Ultra, 24G-P5-3987-KR, 24GB GDDR6X *ovp*](https://www.ebay.de/itm/287734650900?_skw=RTX+3090&hash=item42fe525814:g:8Q0AAeSwvG9q-dqm) | paramedic-xtreme | ok · was €1.799,00 on 2026-11-17 |
+| **€1.699,00** | €1.478,13 | 70,79/GB | Gebraucht | [MSI GeForce RTX 3090 SUPRIM X 24GB GDDR6X Grafikkarte mit OVP!](https://www.ebay.de/itm/860161475332?_skw=RTX+3090&hash=itemc8459e8304:g:-xAAAeSw~1hrAEIi) | themegadinesen1 | ok · was €1.799,00 on 2026-11-27 |
 | **€1.699,00** | €1.478,13 | 70,79/GB | Gebraucht | [EVGA GeForce RTX 3090 FTW3 ULTRA GAMING – 24 GB GDDR6X – Sehr guter Zustand](https://www.ebay.de/itm/960279647208?_skw=RTX+3090&hash=itemdf952093e8:g:0ukAAeSwymZrFR9J) | beagle_h | ok |
 | **€1.699,99** | €1.478,99 | 70,83/GB | Gebraucht | [GIGABYTE GeForce RTX 3090 GAMING OC 24GB GDDR6X Grafikkarte, refurbed](https://www.ebay.de/itm/820435081670?_skw=RTX+3090&hash=itembf05bdd9c6:g:pnIAAeSwxPdrCYPU) | hytebytes | ok |
 | **€1.699,99** | €1.478,99 | 70,83/GB | Gebraucht | [PNY NVIDIA GEFORCE RTX 3090 24GB❗LOKALE KI/ LOCAL KI/GAMING ❗OVP](https://www.ebay.de/itm/377667754894?_skw=RTX+3090&hash=item57eec09b8e:g:PokAAeSwKMZrAwNz) | yane_1182 | ok |
@@ -718,40 +720,42 @@ _Window €1.328–2.550 · median **€1.600,00** · cheapest **€1.400,00** �
 | **€1.749,99** | €1.522,49 | 72,92/GB | Gebraucht | [Zotac Gaming GeForce RTX 3090 Ti AMP Extreme Holo, 24GB GDDR6X Grafikkarte](https://www.ebay.de/itm/860177496407?_skw=RTX+3090&hash=itemc84692f957:g:h0EAAeSwZB9qWrkZ) | power-builds | ok |
 | **€1.749,99** | €1.522,49 | 72,92/GB | Gebraucht | [EVGA GeForce RTX 3090 FTW3 Ultra Gaming 24GB GDDR6X - Top Zustand](https://www.ebay.de/itm/860207146739?_skw=RTX+3090&hash=itemc8485766f3:g:ctQAAeSw65BqYoEc) | power-builds | ok |
 | **€1.750,00** | €1.522,50 | 72,92/GB | Gebraucht | [NVIDIA RTX 3090 Grafikkarte GAMING  GeForce ZOTAC 24GB GDDR6X HDMI DP PCIe](https://www.ebay.de/itm/168848374090?_skw=RTX+3090&hash=item275025b94a:g:KZAAAeSwHS5q8LN2) | sareu_98 | ok · was €1.800,00 on 2026-11-09 |
+| **€1.750,00** | €1.522,50 | 72,92/GB | Gebraucht | [NVIDIA GeForce RTX 3090 Founders Edition 24GB - FULL SET - keine Kratzer](https://www.ebay.de/itm/137990049380?_skw=RTX+3090&hash=item2020d90e64:g:pZYAAeSwYDVrFZ~9) | ct-ck-4711 | ok |
 | **€1.790,00** | €1.557,30 | 74,58/GB | Gebraucht | [ZOTAC GAMING nvidia Geforce RTX 3090 Trinity 24GB GDDR6X Grafikkarte GPU](https://www.ebay.de/itm/407387710259?_skw=RTX+3090&hash=item5eda332333:g:R7IAAeSwHQZrBrDB) | ben_966092 | ok |
 | **€1.799,00** | €1.565,13 | 74,96/GB | Gebraucht | [NVIDIA GeForce RTX 3090 Founders Edition + OVP & Rechnung](https://www.ebay.de/itm/800942735992?_skw=RTX+3090&hash=itemba7be84278:g:hRwAAeSwSohqxDgS) | lucatauer | ok · was €1.899,00 on 2026-11-20 |
 | **€1.799,00** | €1.565,13 | 74,96/GB | Gebraucht | [GIGABYTE AORUS GeForce RTX 3090 XTREME 24GB GDDR6X Grafikkarte GPU NEUWERTIG](https://www.ebay.de/itm/314392881428?_skw=RTX+3090&hash=item493346a914:g:I4kAAOSwSWpj6VDB) | john_wh17 | ok |
 | **€1.799,00** | €1.565,13 | 74,96/GB | Gebraucht | [Nvidia Gainward GeForce RTX 3090 Phoenix 24GB Grafikkarte PCI x16 Ray Tracing](https://www.ebay.de/itm/287783076860?_skw=RTX+3090&hash=item43013543fc:g:RQ8AAeSw-X5rFT-~) | denju-42 | ok |
 
-## RTX 3090 Ti (4 items)
+## RTX 3090 Ti (5 items)
 
-_Window €1.400–2.699 · median **€1.774,99** · cheapest **€1.699,00** · 0 at/near buy-low · 30d €1.900,00→€1.774,99 (30d) · median €73,96/GB_
+_Window €1.400–2.699 · median **€1.799,00** · cheapest **€1.699,00** · 0 at/near buy-low · 30d €1.900,00→€1.799,00 (30d) · median €74,96/GB_
 
 | Price | Net (−13 %) | €/GB | Condition | Title | Seller | Note |
 |---|---|---|---|---|---|---|
 | **€1.699,00** | €1.478,13 | 70,79/GB | Gebraucht | [MSI GeForce RTX 3090 Ti GAMING TRIO 24G *TOP ZUSTAND*](https://www.ebay.de/itm/257885141125?_skw=RTX+3090+Ti&hash=item3c0b26f885:g:dpsAAeSwCfVrEq4~) | hadde0815 | ok |
 | **€1.749,99** | €1.522,49 | 72,92/GB | Gebraucht | [Zotac Gaming GeForce RTX 3090 Ti AMP Extreme Holo, 24GB GDDR6X Grafikkarte](https://www.ebay.de/itm/860177496407?_skw=RTX+3090+Ti&hash=itemc84692f957:g:h0EAAeSwZB9qWrkZ) | power-builds | ok |
+| **€1.799,00** | €1.565,13 | 74,96/GB | Gebraucht | [INNO3D GeForce RTX 3090 Ti X3 OC 24GB GDDR6X DP/HDMI N309T3-246XX](https://www.ebay.de/itm/267865200072?_skw=RTX+3090+Ti&hash=item3e5e0295c8:g:BOUAAeSwul1rFYuG) | tomek_zii | ok |
 | **€1.800,00** | €1.566,00 | 75,00/GB | Gebraucht | [GIGABYTE GeForce RTX 3090 Ti NVIDIA Grafikkarte / 24GB GDDR6X VRAM / AI](https://www.ebay.de/itm/168907103788?_skw=RTX+3090+Ti&hash=item2753a5de2c:g:OxcAAeSw0XhrD~4V) | deezfleez423 | ok |
 | **€1.899,99** | €1.652,99 | 79,17/GB | Gebraucht | [Palit GeForce RTX 3090 Ti GameRock, 24GB GDDR6X GPU Grafikkarte - Top Zustand](https://www.ebay.de/itm/860207112353?_skw=RTX+3090+Ti&hash=itemc84856e0a1:g:EYIAAeSwvJhrFG1Y) | power-builds | ok |
 
 ## RTX 4060 Ti 16GB (8 items)
 
-_Window €560–1.065 · median **€719,99** · cheapest **€650,00** · 0 at/near buy-low · 30d €679,99→€719,99 (30d) · median €45,00/GB_
+_Window €560–1.065 · median **€719,99** · cheapest **€675,00** · 0 at/near buy-low · 30d €699,99→€719,99 (30d) · median €45,00/GB_
 
 | Price | Net (−13 %) | €/GB | Condition | Title | Seller | Note |
 |---|---|---|---|---|---|---|
-| **€650,00** | €565,50 | 40,62/GB | Gebraucht | [MSI NVIDIA GeForce RTX 4060 Ti Gaming X Slim 16GB GDDR6 Grafikkarte](https://www.ebay.de/itm/800998457994?_skw=RTX+4060+Ti+16GB&hash=itemba7f3a828a:g:hXkAAeSwwONrEa2R) | soeren_keick | ok · was €700,00 on 2026-12-04 |
+| **€675,00** | €587,25 | 42,19/GB | Gebraucht | [ASUS Dual Nvidia GeForce RTX 4060 ti 16GB - Top Zustand!](https://www.ebay.de/itm/307321308822?_skw=RTX+4060+Ti+16GB&hash=item478dc70696:g:XqQAAeSw~cRrFXoF) | domsch2781 | ok |
 | **€700,00** | €609,00 | 43,75/GB | Gebraucht | [GIGABYTE GeForce RTX 4060 Ti Gaming OC 16G, 16GB GDDR6 GPU Grafikkarte](https://www.ebay.de/itm/920168526381?_skw=RTX+4060+Ti+16GB&hash=itemd63e51722d:g:52kAAeSwR8xrCvI5) | alexanderteck | ok |
 | **€700,00** | €609,00 | 43,75/GB | Gebraucht | [MSI GeForce RTX 4060 Ti GAMING X SLIM WHITE 16GB, DisplayPort/HDMI](https://www.ebay.de/itm/147700834542?_skw=RTX+4060+Ti+16GB&hash=item2263a7e0ee:g:8~0AAeSwaLprCZWl) | youngbandorich | ok |
 | **€719,99** | €626,39 | 45,00/GB | Gebraucht | [MSI GeForce RTX 4060 Ti Gaming X Slim 16GB GDDR6 Grafikkarte - Top Zustand](https://www.ebay.de/itm/860135662909?_skw=RTX+4060+Ti+16GB&hash=itemc84414a53d:g:7qUAAeSwVpZq9Ql0) | power-builds | ok |
 | **€719,99** | €626,39 | 45,00/GB | Gebraucht | [GIGABYTE GeForce RTX 4060 Ti Aero OC 16G, 16GB GDDR6 Grafikkarte GPU - Top](https://www.ebay.de/itm/860187434641?_skw=RTX+4060+Ti+16GB&hash=itemc8472a9e91:g:XNQAAeSwDB5rDDG6) | power-builds | ok |
 | **€724,99** | €630,74 | 45,31/GB | Gebraucht | [ASUS Dual GeForce RTX 4060 Ti Advanced 16GB GDDR6 GPU Grafikkarte - Top Zustand](https://www.ebay.de/itm/860155951409?_skw=RTX+4060+Ti+16GB&hash=itemc8454a3931:g:J2oAAeSwpx9qVm83) | power-builds | ok |
 | **€750,00** | €652,50 | 46,88/GB | Gebraucht | [MSI GeForce RTX 4060 Ti Gaming X Slim 16G – 16 GB – sehr guter Zustand – OVP](https://www.ebay.de/itm/377648247195?_skw=RTX+4060+Ti+16GB&hash=item57ed96f19b:g:FL0AAeSwEvlq-dz7) | vladpank-0 | ok · was €800,00 on 2026-11-16 |
-| **€839,00** | €729,93 | 52,44/GB | Gebraucht | [MSI GeForce RTX 4060 Ti GAMING X SLIM 16GB GDDR6 – Top Zustand – mit OVP](https://www.ebay.de/itm/227571976158?_skw=RTX+4060+Ti+16GB&hash=item34fc58c7de:g:g4YAAeSwRVxq1AL-) | rejsell | ok · was €734,00 on 2026-10-18 |
+| **€818,00** | €711,66 | 51,12/GB | Gebraucht | [MSI GeForce RTX 4060 Ti GAMING X SLIM 16GB GDDR6 – Top Zustand – mit OVP](https://www.ebay.de/itm/227571976158?_skw=RTX+4060+Ti+16GB&hash=item34fc58c7de:g:g4YAAeSwRVxq1AL-) | rejsell | ok · was €734,00 on 2026-10-18 |
 
-## RTX 4070 Ti Super (8 items)
+## RTX 4070 Ti Super (7 items)
 
-_Window €1.100–2.175 · median **€1.524,50** · cheapest **€1.200,00** · 1 at/near buy-low · 30d €1.300,00→€1.524,50 (30d) · median €95,28/GB_
+_Window €1.100–2.203 · median **€1.499,00** · cheapest **€1.200,00** · 1 at/near buy-low · 30d €1.375,00→€1.499,00 (30d) · median €93,69/GB_
 
 | Price | Net (−13 %) | €/GB | Condition | Title | Seller | Note |
 |---|---|---|---|---|---|---|
@@ -762,20 +766,19 @@ _Window €1.100–2.175 · median **€1.524,50** · cheapest **€1.200,00** �
 | **€1.550,00** | €1.348,50 | 96,88/GB | Gebraucht | [Palit GeForce RTX 4070 Ti SUPER JetStream OC 16 GB GDDR6X HDMI DP PCI-E  #334592](https://www.ebay.de/itm/800834938481?_skw=RTX+4070+Ti+Super&hash=itemba757b6671:g:DqEAAeSwj3xomRsX) | survivalt_47 | ok · was €1.150,00 on 2026-10-25 |
 | **€1.560,04** | €1.357,23 | 97,50/GB | Gebraucht | [ASUS TUF Gaming GeForce RTX 4070 Ti SUPER White 16GB GDDR6X GPU getestet](https://www.ebay.de/itm/206365794917?_skw=RTX+4070+Ti+Super&hash=item300c5c2265:g:TPMAAeSwb5ZqOHXK) | risingsungaming | ok |
 | **€1.595,00** | €1.387,65 | 99,69/GB | Gebraucht | [ASUS ROG STRIX GeForce RTX 4070 Ti SUPER 16GB GDDR6X GAMING Graphics Card](https://www.ebay.de/itm/186307833185?_skw=RTX+4070+Ti+Super&hash=item2b60cfed61:g:3awAAOSw1thl1H2Q) | sinobright | ok |
-| **€1.746,14** | €1.519,14 | 109,13/GB | Gebraucht | [Palit GeForce RTX 4070 Ti SUPER GameRock Triple Fan Grafikkarte NED47TS019T2-](https://www.ebay.de/itm/117547771308?_skw=RTX+4070+Ti+Super&hash=item1b5e64a5ac:g:~YAAAeSwHShrCyJ~) | dr_nine | ok · was €1.733,63 on 2026-11-29 |
 
 ## RTX 4080 Super (17 items)
 
-_Window €1.192–2.400 · median **€1.650,00** · cheapest **€1.249,00** · 2 at/near buy-low · 30d €1.450,00→€1.650,00 (30d) · median €103,12/GB_
+_Window €1.194–2.400 · median **€1.650,00** · cheapest **€1.300,00** · 1 at/near buy-low · 30d €1.423,73→€1.650,00 (30d) · median €103,12/GB_
 
 | Price | Net (−13 %) | €/GB | Condition | Title | Seller | Note |
 |---|---|---|---|---|---|---|
-| **€1.249,00** | €1.086,63 | 78,06/GB | Gebraucht | [MSI GeForce RTX 4080 Super Expert 16GB GDDR6X PCIe 4.0 HDMI&DP - Limited Edition](https://www.ebay.de/itm/257875132895?_skw=RTX+4080+Super&hash=item3c0a8e41df:g:QPwAAeSwqW5rCZIU) | 3011alex3011 | 🔥 at/near buy-low target · was €1.499,00 on 2026-11-27 |
 | **€1.300,00** | €1.131,00 | 81,25/GB | Gebraucht | [GIGABYTE NVIDIA GeForce RTX 4080 SUPER 16GB GAMING OC 16G Grafikkarte](https://www.ebay.de/itm/336904144448?_skw=RTX+4080+Super&hash=item4e710d4640:g:OQQAAeSwu-1q3ggZ) | ti_848438 | 🔥 at/near buy-low target |
 | **€1.450,00** | €1.261,50 | 90,62/GB | Gebraucht | [MSI GeForce RTX 4080 Super 16G Gaming X Slim – Top Zustand / OVP & Rechnung](https://www.ebay.de/itm/800940227997?_skw=RTX+4080+Super&hash=itemba7bc1fd9d:g:GQ4AAeSwAbVq-RMO) | abdushe_13 | ok · was €1.600,00 on 2026-11-20 |
 | **€1.450,00** | €1.261,50 | 90,62/GB | Gebraucht | [ASUS TUF Gaming GeForce RTX 4080 SUPER OC Edition 16GB GDDR6X](https://www.ebay.de/itm/267842642508?_skw=RTX+4080+Super&hash=item3e5caa624c:g:GpcAAeSwPHRq9zWj) | knipknap1 | ok |
 | **€1.460,19** | €1.270,37 | 91,26/GB | Used | [ASUS ROG Strix GeForce RTX 4080 SUPER OC 16GB](https://www.ebay.de/itm/178171935132?_skw=RTX+4080+Super&hash=item297bdff99c:g:t9gAAeSwefZqGBoG) | k20252025 | ok · was €1.370,20 on 2026-09-08 |
 | **€1.499,00** | €1.304,13 | 93,69/GB | Gebraucht | [Gigabyte GeForce RTX 4080 Super Gaming OC 16GB – Sehr guter Zustand – OVP](https://www.ebay.de/itm/227618867266?_skw=RTX+4080+Super&hash=item34ff244842:g:Ly0AAeSwnIRq~IRN) | rikyscara_dvn | ok |
+| **€1.499,99** | €1.304,99 | 93,75/GB | Gebraucht | [ZOTAC GAMING GeForce RTX 4080 SUPER AMP DLSS 3 16GB GDDR6X](https://www.ebay.de/itm/366865936295?_skw=RTX+4080+Super&hash=item556ae9efa7:g:AQMAAeSw0j5rFsKd) | techloop_shop | ok |
 | **€1.550,00** | €1.348,50 | 96,88/GB | Gebraucht | [GigaByte GeForce GTX 4080super Aero oc 16G](https://www.ebay.de/itm/407356294511?_skw=RTX+4080+Super&hash=item5ed853c56f:g:QlQAAeSwinZq9Mrm) | jeakohn-0 | ok |
 | **€1.599,00** | €1.391,13 | 99,94/GB | Gebraucht | [ZOTAC GAMING GeForce RTX 4080 SUPER Trinity Black Edition 16GB GDDR6X](https://www.ebay.de/itm/168857586010?_skw=RTX+4080+Super&hash=item2750b2495a:g:zlgAAeSwRSVq9efS) | devilstore | ok · was €1.699,00 on 2026-11-13 |
 | **€1.650,00** | €1.435,50 | 103,12/GB | Gebraucht | [Yingtong RTX4080 SUPER 16G Sakura Pupil Water Sugar OC](https://www.ebay.de/itm/117514001430?_skw=RTX+4080+Super&hash=item1b5c615c16:g:UiAAAeSwnDxq8rtS) | newdisk | ok |
@@ -788,30 +791,31 @@ _Window €1.192–2.400 · median **€1.650,00** · cheapest **€1.249,00** �
 | **€2.177,27** | €1.894,22 | 136,08/GB | Gebraucht | [ZOTAC Gaming GeForce RTX 4080 SUPER Trinity Black Edition 16GB GDDR6X Gebraucht](https://www.ebay.de/itm/117547778818?_skw=RTX+4080+Super&hash=item1b5e64c302:g:xaIAAeSwH69rCyN9) | dr_nine | ok · was €2.161,67 on 2026-11-29 |
 | **€2.253,36** | €1.960,42 | 140,84/GB | Gebraucht | [GIGABYTE GeForce RTX 4080 SUPER GAMING OC 16G Grafikkarte Gebraucht](https://www.ebay.de/itm/117547798609?_skw=RTX+4080+Super&hash=item1b5e651051:g:cHoAAeSwS6FrCyU-) | dr_nine | ok · was €2.237,21 on 2026-11-29 |
 
-## RTX 5060 (5 items)
+## RTX 5060 (9 items)
 
-_Window €693–1.459 · median **€962,08** · cheapest **€750,00** · 1 at/near buy-low · 30d €849,50→€962,08 (30d) · median €60,13/GB_
+_Window €693–1.459 · median **€800,00** · cheapest **€700,00** · 2 at/near buy-low · 30d €899,00→€800,00 (30d) · median €50,00/GB_
 
 | Price | Net (−13 %) | €/GB | Condition | Title | Seller | Note |
 |---|---|---|---|---|---|---|
-| **€750,00** | €652,50 | 46,88/GB | Gebraucht | [Gainward GeForce RTX 5060 Ti Ghost OC 16GB GDDR7 PCIe x16 HDMI/DP](https://www.ebay.de/itm/820440237715?_skw=RTX+5060+16GB&hash=itembf060c8693:g:xpEAAeSwauFrFAJ4) | ligier36 | 🔥 at/near buy-low target |
-| **€899,00** | €782,13 | 56,19/GB | Gebraucht | [GIGABYTE NVIDIA GeForce RTX 5060 Ti 16GB GDDR7 VRAM](https://www.ebay.de/itm/168899861070?_skw=RTX+5060+16GB&hash=item2753375a4e:g:AAAAAeSwvMFrA0c1) | notebook_store_kiel | ok |
+| **€700,00** | €609,00 | 43,75/GB | Gebraucht | [Gainward GeForce RTX 5060 Ti Ghost OC 16GB GDDR7 PCIe x16 HDMI/DP](https://www.ebay.de/itm/820440237715?_skw=RTX+5060+16GB&hash=itembf060c8693:g:xpEAAeSwauFrFAJ4) | ligier36 | 🔥 at/near buy-low target · was €750,00 on 2026-12-05 |
+| **€750,00** | €652,50 | 46,88/GB | Gebraucht | [GIGABYTE NVIDIA GeForce RTX 5060 Ti Gaming 16GB Grafikkarte 3 Lüfter](https://www.ebay.de/itm/880184633918?_skw=RTX+5060+16GB&hash=itemccef17aa3e:g:rvUAAeSwamZrFcp6) | marcobackes | 🔥 at/near buy-low target |
+| **€799,99** | €695,99 | 50,00/GB | Gebraucht | [PNY GeForce RTX  5060 TI 16GB OC GDDR7 PCIe 5.0 NVIDIA Grafikkarte GPU OVP -TOP!](https://www.ebay.de/itm/128238661838?_skw=RTX+5060+16GB&hash=item1ddb9eb0ce:g:XRkAAeSwD3drFtk~) | sk-handy-de | ok |
+| **€800,00** | €696,00 | 50,00/GB | Gebraucht | [Palit NVIDIA GeForce RTX 5060 Ti Infinity 3 16GB GDDR7 PCIe x16 DP/HDMI](https://www.ebay.de/itm/147717044785?_skw=RTX+5060+16GB&hash=item22649f3a31:g:tfMAAeSwh95rFas8) | lu1523 | ok |
+| **€800,00** | €696,00 | 50,00/GB | Gebraucht | [Palit GeForce RTX 5060 Ti 16GB GDDR7 Grafikkarte (Infinity 3 / White OC) – Top Z](https://www.ebay.de/itm/287783715563?_skw=RTX+5060+16GB&hash=item43013f02eb:g:~wsAAeSwnTVrFboi) | mar-axe | ok |
+| **€899,00** | €782,13 | 56,19/GB | Gebraucht | [GIGABYTE NVIDIA GeForce RTX 5060 Ti 16GB GDDR7 VRAM](https://www.ebay.de/itm/168910672438?_skw=RTX+5060+16GB&hash=item2753dc5236:g:AAAAAeSwvMFrA0c1) | notebook_store_kiel | ok |
 | **€962,08** | €837,01 | 60,13/GB | Gebraucht | [Palit GeForce RTX 5060 Ti White OC (NVIDIA 16GB GDDR7) Grafikkarte - B-Ware](https://www.ebay.de/itm/189005865454?_skw=RTX+5060+16GB&hash=item2c01a0a1ee:g:0kIAAeSwD75qTS4H) | arltcomputergmbh | ok · was €829,56 on 2026-09-29 |
 | **€1.140,65** | €992,37 | 71,29/GB | Gebraucht | [ASUS TUF Gaming GeForce RTX 5060 Ti 16GB OC Edition Grafikkarte unbenutzt](https://www.ebay.de/itm/206364089197?_skw=RTX+5060+16GB&hash=item300c421b6d:g:VEoAAeSwPuhqOGQ0) | risingsungaming | ok · was €1.101,09 on 2026-10-24 |
 | **€1.199,00** | €1.043,13 | 74,94/GB | Gebraucht | [MSI GeForce RTX 5060 Ti 16GB GAMING TRIO OC WHITE Graphics card](https://www.ebay.de/itm/366831853618?_skw=RTX+5060+16GB&hash=item5568e1e032:g:AaQAAeSwno5rA~Yd) | quark32 | ok |
 
-## RTX 5070 16GB (15 items)
+## RTX 5070 16GB (12 items)
 
-_Window €1.119–2.240 · median **€1.589,00** · cheapest **€1.269,00** · 1 at/near buy-low · 30d €1.484,00→€1.589,00 (30d) · median €99,31/GB_
+_Window €1.119–2.286 · median **€1.649,00** · cheapest **€1.272,31** · 1 at/near buy-low · 30d €1.445,81→€1.649,00 (30d) · median €103,06/GB_
 
 | Price | Net (−13 %) | €/GB | Condition | Title | Seller | Note |
 |---|---|---|---|---|---|---|
-| **€1.269,00** | €1.104,03 | 79,31/GB | Gebraucht | [Gainward GeForce RTX 5070 Ti Phoenix-S NVIDIA 16 GB GDDR7](https://www.ebay.de/itm/327459944830?_skw=RTX+5070+16GB&hash=item4c3e22397e:g:c~gAAeSwU-tq-1IU) | horstadler | 🔥 at/near buy-low target · was €1.300,00 on 2026-11-17 |
-| **€1.299,00** | €1.130,13 | 81,19/GB | Gebraucht | [GIGABYTE GeForce RTX 5070 Ti WINDFORCE OC SFF 16G Grafikkarte - 16GB GDDR7 2.1a](https://www.ebay.de/itm/257881033700?_skw=RTX+5070+16GB&hash=item3c0ae84be4:g:5CcAAeSwWrJrDzqy) | raab_hs | ok · was €1.333,00 on 2026-12-01 |
-| **€1.299,00** | €1.130,13 | 81,19/GB | Gebraucht | [MSI GeForce RTX 5070 Ti 16G VENTUS 3X OC 16GB GDDR7 Grafikkarte 3x DP - 1x HDMI](https://www.ebay.de/itm/128166751250?_skw=RTX+5070+16GB&hash=item1dd7556c12:g:-uUAAeSwBfJq5kr7) | agathekitzelstiel | ok · was €1.333,00 on 2026-11-26 |
+| **€1.272,31** | €1.106,91 | 79,52/GB | Gebraucht | [GIGABYTE GeForce RTX 5070 Ti WINDFORCE OC SFF 16G Grafikkarte - 16GB GDDR7 2.1a](https://www.ebay.de/itm/257881033700?_skw=RTX+5070+16GB&hash=item3c0ae84be4:g:5CcAAeSwWrJrDzqy) | raab_hs | 🔥 at/near buy-low target · was €1.333,00 on 2026-12-01 |
 | **€1.300,00** | €1.131,00 | 81,25/GB | Gebraucht | [MSI GeForce RTX 5070 Ti 16G VENTUS 3X OC 16GB GDDR7 Grafikkarte OVP + Zubehör](https://www.ebay.de/itm/377606352843?_skw=RTX+5070+16GB&hash=item57eb17afcb:g:qaoAAeSwdzJq44qF) | konstantin-tech | ok |
-| **€1.399,00** | €1.217,13 | 87,44/GB | Gebraucht | [ZOTAC RTX 5070 Ti AMP Extreme Infinity 16GB – Rechnung+Garantie – neu vergriffen](https://www.ebay.de/itm/257834427365?_skw=RTX+5070+16GB&hash=item3c082123e5:g:n1sAAeSwk-Jq6zbR) | kuestendackel | ok · was €1.468,00 on 2026-11-06 |
-| **€1.400,00** | €1.218,00 | 87,50/GB | Gebraucht | [ASUS Prime OC GeForce RTX 5070 Ti 16GB GDDR7](https://www.ebay.de/itm/168906032322?_skw=RTX+5070+16GB&hash=item27539584c2:g:ITgAAeSwCBBrE3ZV) | kavaksell | ok |
+| **€1.349,00** | €1.173,63 | 84,31/GB | Gebraucht | [ZOTAC RTX 5070 Ti AMP Extreme Infinity 16GB – Rechnung+Garantie – neu vergriffen](https://www.ebay.de/itm/257834427365?_skw=RTX+5070+16GB&hash=item3c082123e5:g:n1sAAeSwk-Jq6zbR) | kuestendackel | ok · was €1.468,00 on 2026-11-06 |
 | **€1.500,00** | €1.305,00 | 93,75/GB | Gebraucht | [ASUS TUF Gaming GeForce RTX 5070 Ti OC Grafikkarte 16GB GDDR7](https://www.ebay.de/itm/880178425185?_skw=RTX+5070+16GB&hash=itemcceeb8ed61:g:isAAAeSwPelrExDo) | playfootball | ok |
 | **€1.589,00** | €1.382,43 | 99,31/GB | Gebraucht | [Gigabyte GeForce RTX 5070 Ti EAGLE 16GB GDDR7 Graphics Card GV-N507TEAGLE-16GD](https://www.ebay.de/itm/940124599078?_skw=RTX+5070+16GB&hash=itemdae3caf326:g:Xy4AAeSw49lrCD52) | 42u.lt | ok |
 | **€1.649,00** | €1.434,63 | 103,06/GB | Gebraucht | [MSI GeForce RTX 5070 Ti 16G VENTUS 3X OC 16GB GDDR7 Graphics Card](https://www.ebay.de/itm/940124585747?_skw=RTX+5070+16GB&hash=itemdae3cabf13:g:X7MAAeSwgAVrCDvA) | 42u.lt | ok |
@@ -824,7 +828,7 @@ _Window €1.119–2.240 · median **€1.589,00** · cheapest **€1.269,00** �
 
 ## Tesla P40 (50 items)
 
-_Window €219–434 · median **€277,99** · cheapest **€249,67** · 5 at/near buy-low · 30d €263,50→€277,99 (30d) · median €11,58/GB_
+_Window €221–434 · median **€277,99** · cheapest **€249,67** · 5 at/near buy-low · 30d €263,50→€277,99 (30d) · median €11,58/GB_
 
 | Price | Net (−13 %) | €/GB | Condition | Title | Seller | Note |
 |---|---|---|---|---|---|---|
@@ -856,12 +860,12 @@ _Window €219–434 · median **€277,99** · cheapest **€249,67** · 5 at/n
 | **€277,99** | €241,85 | 11,58/GB | Gebraucht | [Nvidia Tesla P40 24GB DDR5 GPU Accelerator Card Dual PCI-E 3.0 x16 For Servers](https://www.ebay.de/itm/318216008205?_skw=Tesla+P40&hash=item4a1726f20d:g:1-8AAeSwVJVp8LYP) | wyl1201 | ok |
 | **€279,00** | €242,73 | 11,62/GB | Gebraucht | [Nvidia Tesla P40 24GB GPU GDDR5 PCI-E 3.0 x16 Accelerator Graphics Card](https://www.ebay.de/itm/287550643193?_skw=Tesla+P40&hash=item42f35a9bf9:g:Ks8AAeSwrBFqkWOg) | zebracomputer | ok |
 | **€279,00** | €242,73 | 11,62/GB | Gebraucht | [NVIDIA Tesla P40 24GB DDR5 GPU Accelerator Card Dual PCI-E 3.0 x16 FOR SERVERS](https://www.ebay.de/itm/137187005643?_skw=Tesla+P40&hash=item1ff0fb94cb:g:8xMAAeSw59BpzSEF) | jinhuafeng2025 | ok · was €275,00 on 2026-08-23 |
-| **€289,00** | €251,43 | 12,04/GB | Gebraucht | [Nvidia Tesla P40 GPU 24GB GDDR5 PCIE x16 Beschleunigerkarte 900-2G610-0000-000](https://www.ebay.de/itm/365655148874?_skw=Tesla+P40&hash=item5522bec94a:g:wjMAAOSw0PpjrrB-) | quark32 | ok |
-| **€289,00** | €251,43 | 12,04/GB | Gebraucht | [NVIDIA Tesla P40 24GB GDDR5 PCIe Server‑Beschleuniger‑GPU 900‑2G610‑0000‑000](https://www.ebay.de/itm/358895662693?_skw=Tesla+P40&hash=item538fd93665:g:t8YAAeSwyudqdbS0) | terratechnologies | ok |
 | **€289,00** | €251,43 | 12,04/GB | Gebraucht | [Nvidia Tesla P40 GPU 24GB GDDR5 PCIE Accelerator Card with Cooling Fan](https://www.ebay.de/itm/227123632909?_skw=Tesla+P40&hash=item34e19f9b0d:g:R~AAAeSwB9lpN-Bk) | diskclubs-eu | ok |
 | **€289,00** | €251,43 | 12,04/GB | Gebraucht | [NVIDIA Tesla P40 PG610 24GB DDR5 GPU Accelerator Video Card Dual PCI-E 3.0 x16](https://www.ebay.de/itm/405102081902?_skw=Tesla+P40&hash=item5e51f7376e:g:QxYAAOSwNjZmlMj5) | plcsuppliers | ok · was €269,00 on 2026-08-23 |
 | **€289,00** | €251,43 | 12,04/GB | Gebraucht | [NVIDIA Tesla P40 24GB DDR5 GPU Accelerator Card Dual PCI-E 3.0 x16 FOR SERVERS](https://www.ebay.de/itm/287698932052?_skw=Tesla+P40&hash=item42fc315154:g:XukAAeSwajJq6F8t) | galaxylink | ok · was €265,00 on 2026-11-02 |
 | **€289,00** | €251,43 | 12,04/GB | Gebraucht | [FedEx Nvidia Tesla P40 24GB GPU GDDR5 PCIE Accelerator Card 900-2G610-0000-000](https://www.ebay.de/itm/227117448253?_skw=Tesla+P40&hash=item34e1413c3d:g:ousAAeSwYlxpMo19) | diskclubs-eu | ok |
+| **€289,00** | €251,43 | 12,04/GB | Gebraucht | [Nvidia Tesla P40 GPU 24GB GDDR5 PCIE x16 Beschleunigerkarte 900-2G610-0000-000](https://www.ebay.de/itm/365655148874?_skw=Tesla+P40&hash=item5522bec94a:g:wjMAAOSw0PpjrrB-) | quark32 | ok |
+| **€289,00** | €251,43 | 12,04/GB | Gebraucht | [NVIDIA Tesla P40 24GB GDDR5 PCIe Server‑Beschleuniger‑GPU 900‑2G610‑0000‑000](https://www.ebay.de/itm/358895662693?_skw=Tesla+P40&hash=item538fd93665:g:t8YAAeSwyudqdbS0) | terratechnologies | ok |
 | **€289,88** | €252,20 | 12,08/GB | Gebraucht | [NVIDIA Tesla P40 24GB GDDR5 PCI-E 3.0 x 16 GPU Accelerator Graphics Video Card](https://www.ebay.de/itm/145062724061?_skw=Tesla+P40&hash=item21c66981dd:g:nVMAAOSwGg5kR3pp) | jiawen2018 | ok |
 | **€289,99** | €252,29 | 12,08/GB | Gebraucht | [NVIDIA Tesla P40 24GB DDR5 GPU Accelerator Card Dual PCI-E 3.0 x16 FOR SERVERS](https://www.ebay.de/itm/168652554047?_skw=Tesla+P40&hash=item274479bf3f:g:LnUAAeSwF5BqlU2G) | muzoon_industry_2 | ok · was €259,99 on 2026-09-08 |
 | **€294,78** | €256,46 | 12,28/GB | Gebraucht | [NVIDIA Tesla P40 24GB GDDR5 Server‑GPU PCIe‑Beschleuniger mit Lüfter](https://www.ebay.de/itm/358895662925?_skw=Tesla+P40&hash=item538fd9374d:g:uxwAAeSwvgtqdbSy) | terratechnologies | ok |
@@ -871,17 +875,17 @@ _Window €219–434 · median **€277,99** · cheapest **€249,67** · 5 at/n
 | **€299,88** | €260,90 | 12,49/GB | Gebraucht | [Nvidia Tesla P40 24GB GPU Card GDDR5 Graphics video cards](https://www.ebay.de/itm/166718685369?_skw=Tesla+P40&hash=item26d13540b9:g:6YIAAOSw9-9kguuM) | xiaoyan2012 | ok · was €295,00 on 2026-08-23 |
 | **€305,98** | €266,20 | 12,75/GB | Gebraucht | [NVIDIA Tesla P40 24GB DDR5 GPU Accelerator Card Dual PCI-E 3.0 x16 FOR SERVERS](https://www.ebay.de/itm/404597861234?_skw=Tesla+P40&hash=item5e33e96b72:g:LmEAAOSwKEJk9uB0) | ebl-2377 | ok · was €275,98 on 2026-08-23 |
 | **€309,00** | €268,83 | 12,88/GB | Gebraucht | [Nvidia Tesla P40 24GB GPU GDDR5 PCIE Graphics Accelerator Card with Cooling Fan](https://www.ebay.de/itm/287533956221?_skw=Tesla+P40&hash=item42f25bfc7d:g:roMAAeSwTtFqhXG9) | galaxylink | ok · was €295,00 on 2026-08-23 |
-| **€320,00** | €278,40 | 13,33/GB | Gebraucht | [NVIDIA Tesla P40 24GB GDDR5 Card PCI-E](https://www.ebay.de/itm/287783112354?_skw=Tesla+P40&hash=item430135cea2:g:R6gAAeSw7phrFUYL) | *max | ok |
 | **€324,26** | €282,11 | 13,51/GB | Gebraucht | [Nvidia Tesla P40 GPU 24GB GDDR5 PCIE Accelerator Card with Cooling Fan](https://www.ebay.de/itm/820046722794?_skw=Tesla+P40&hash=itembeee97f6ea:g:UpoAAeSwrj5qjd~D) | terratechnologies | ok |
 | **€329,00** | €286,23 | 13,71/GB | Gebraucht | [Nvidia Tesla P40 24GB GPU GDDR5 PCIE x16 Accelerator Card 900-2G610-0000-000](https://www.ebay.de/itm/397376532697?_skw=Tesla+P40&hash=item5c857cb0d9:g:w-AAAeSwRStpOOnY) | yiermei | ok · was €361,79 on 2026-08-25 |
 | **€337,59** | €293,70 | 14,07/GB | Gebraucht | [Nvidia Tesla P40 24GB GDDR5 PCI-E 3.0 x16 GPU Accelerator  Graphics Card w Cable](https://www.ebay.de/itm/820078457563?_skw=Tesla+P40&hash=itembef07c32db:g:QBkAAeSw0t5p~0HK) | it_yun | ok · was €279,00 on 2026-09-08 |
 | **€339,00** | €294,93 | 14,12/GB | Gebraucht | [24GB P40 Nvidia Tesla GPU GDDR5 PCIE x16 Accelerator Card 900-2G610-0000-000](https://www.ebay.de/itm/397860599843?_skw=Tesla+P40&hash=item5ca256f823:g:GQcAAeSwXSNp5fRZ) | yiermei | ok |
 | **€340,00** | €295,80 | 14,17/GB | Gebraucht | [NVIDIA Tesla P40 24GB GDDR5 GPU](https://www.ebay.de/itm/840180282010?_skw=Tesla+P40&hash=itemc39ea5b29a:g:1xEAAeSwOCJrDgvD) | jo_897608 | ok |
 | **€349,00** | €303,63 | 14,54/GB | Gebraucht | [NVIDIA Tesla P40 24GB GDDR5 GPU Accelerator](https://www.ebay.de/itm/900133697633?_skw=Tesla+P40&hash=itemd194263861:g:rRcAAeSw-0NrDSFW) | 145mhz | ok |
+| **€367,93** | €320,10 | 15,33/GB | Gebraucht | [Nvidia Tesla P40 24 GB GPU Accelerator Grafikkarte mit 8-Pin CPU / EPS12V](https://www.ebay.de/itm/366829614370?_skw=Tesla+P40&hash=item5568bfb522:g:7dcAAeSwyuNrAq12) | lar-utk-0flrmsm6mv | ok |
 
 ## Tesla T4 (22 items)
 
-_Window €540–1.038 · median **€667,50** · cheapest **€539,99** · 5 at/near buy-low · 30d €699,33→€667,50 (30d) · median €41,72/GB_
+_Window €536–1.038 · median **€667,50** · cheapest **€539,99** · 5 at/near buy-low · 30d €699,00→€667,50 (30d) · median €41,72/GB_
 
 | Price | Net (−13 %) | €/GB | Condition | Title | Seller | Note |
 |---|---|---|---|---|---|---|
@@ -890,7 +894,7 @@ _Window €540–1.038 · median **€667,50** · cheapest **€539,99** · 5 at
 | **€559,99** | €487,19 | 35,00/GB | Gebraucht | [NVIDIA Tesla T4 16GB GDDR6 PCIE GPU Graphics Accelerator Card](https://www.ebay.de/itm/407410242420?_skw=Tesla+T4&hash=item5edb8af374:g:GIAAAeSw-B9rEobo) | muzoon_official_store | 🔥 at/near buy-low target |
 | **€581,58** | €505,97 | 36,35/GB | Gebraucht | [NVIDIA Tesla T4 16GB GDDR6 PCI-E 3.0 x16 Beschleunigerkarte](https://www.ebay.de/itm/327478328684?_skw=Tesla+T4&hash=item4c3f3abd6c:g:bs4AAeSwqcpqvtw6) | t-traderz | 🔥 at/near buy-low target · was €578,41 on 2026-11-26 |
 | **€599,00** | €521,13 | 37,44/GB | Gebraucht | [Nvidia Tesla T4 16GB Tensor AI VDI Computing Server GPU 8-TFlops PCIe x16 Fanles](https://www.ebay.de/itm/407394625160?_skw=Tesla+T4&hash=item5eda9ca688:g:obMAAeSwIFxrCnES) | a30-136 | 🔥 at/near buy-low target |
-| **€629,26** | €547,46 | 39,33/GB | Gebraucht | [HP NVIDIA Tesla T4 16GB Graphics Accelerator \| P09571-001](https://www.ebay.de/itm/377401226418?_skw=Tesla+T4&hash=item57deddb4b2:g:22cAAeSwOfRqdcyd) | etb-technologies | ok · was €612,25 on 2026-08-23 |
+| **€629,97** | €548,07 | 39,37/GB | Gebraucht | [HP NVIDIA Tesla T4 16GB Graphics Accelerator \| P09571-001](https://www.ebay.de/itm/377401226418?_skw=Tesla+T4&hash=item57deddb4b2:g:22cAAeSwOfRqdcyd) | etb-technologies | ok · was €612,25 on 2026-08-23 |
 | **€648,50** | €564,20 | 40,53/GB | Gebraucht | [Dell NVIDIA Tesla T4 16GB GDDR6 PCI-E 3.0 x16 Beschleunigerkarte](https://www.ebay.de/itm/237210507896?_skw=Tesla+T4&hash=item373ad91a78:g:V1EAAeSwMUxq4j9D) | t-traderz | ok |
 | **€649,00** | €564,63 | 40,56/GB | Gebraucht | [NVIDIA Tesla T4 16GB - KI Grafikkarte - LLM - Inferenz](https://www.ebay.de/itm/940070292271?_skw=Tesla+T4&hash=itemdae08e4b2f:g:ghEAAeSw~Qtq0MgL) | maximume*bayer* | ok · was €749,00 on 2026-11-06 |
 | **€650,00** | €565,50 | 40,62/GB | Gebraucht | [NVIDIA Tesla T4 16GB GDDR6 PCIe GPU - KI / LLM Inferenz - 2 Stück verfügbar](https://www.ebay.de/itm/237197642652?_skw=Tesla+T4&hash=item373a14cb9c:g:1x8AAeSweixrAhVW) | zecorrr | ok |
@@ -910,13 +914,12 @@ _Window €540–1.038 · median **€667,50** · cheapest **€539,99** · 5 at
 
 ## ThinkCentre M720q (50 items)
 
-_Window €160–314 · median **€209,50** · cheapest **€166,00** · 8 at/near buy-low · 30d €192,00→€209,50 (30d)_
+_Window €161–314 · median **€209,50** · cheapest **€166,00** · 7 at/near buy-low · 30d €192,00→€209,50 (30d)_
 
 | Price | Net (−13 %) | €/GB | Condition | Title | Seller | Note |
 |---|---|---|---|---|---|---|
 | **€166,00** | €144,42 | — | Gebraucht | [*3Jahre GEWL* Lenovo ThinkCentre M720q Tiny i3 8Gen 8GB 240GB SSD 2.5' wi10](https://www.ebay.de/itm/117480422721?_skw=ThinkCentre+M720q&hash=item1b5a60fd41:g:4ZwAAeSwGb9q2eZc) | dealo24_de | 🔥 at/near buy-low target |
 | **€169,99** | €147,89 | — | Gebraucht | [Lenovo ThinkCentre M720q  i3-9100T 8GB 250GB SSD Win 11 Pro HDMI DEFEKT](https://www.ebay.de/itm/307007740004?_skw=ThinkCentre+M720q&hash=item477b165864:g:gSgAAeSwzqVqMqXX) | bodymatrix_eu | 🔥 at/near buy-low target |
-| **€170,00** | €147,90 | — | Gebraucht | [Lenovo ThinkCentre M720q Tiny Mini PC i5-8400T 8GB 128GB SSD Win11 Pro](https://www.ebay.de/itm/168907320240?_skw=ThinkCentre+M720q&hash=item2753a92bb0:g:FskAAeSwFZBrFEDE) | fffan0_3 | 🔥 at/near buy-low target |
 | **€173,00** | €150,51 | — | Gebraucht | [*3Jahre GEWL* Lenovo ThinkCentre M720q Tiny i3 8Gen 8GB 160GB HDD 2.5' W11H](https://www.ebay.de/itm/117480647197?_skw=ThinkCentre+M720q&hash=item1b5a646a1d:g:nVYAAeSwx3lq2glG) | dealo24_de | 🔥 at/near buy-low target |
 | **€175,00** | €152,25 | — | Gebraucht | [*3Jahre GEWL* Lenovo ThinkCentre M720q Tiny i3 9Gen 8GB 160GB HDD 2.5' wi10](https://www.ebay.de/itm/128150350799?_skw=ThinkCentre+M720q&hash=item1dd65b2bcf:g:NU8AAeSwt8tq2gmx) | dealo24_de | 🔥 at/near buy-low target |
 | **€175,00** | €152,25 | — | Gebraucht | [🔥🔥 Lenovo ThinkCentre M720q Tiny PC - i5-8400T - 8GB DDR4 RAM M.2  inkl PSU](https://www.ebay.de/itm/257823669311?_skw=ThinkCentre+M720q&hash=item3c077cfc3f:g:5tAAAeSwTpVp3Lon) | steffi.graf | 🔥 at/near buy-low target |
@@ -930,6 +933,7 @@ _Window €160–314 · median **€209,50** · cheapest **€166,00** · 8 at/n
 | **€192,00** | €167,04 | — | Gebraucht | [*3Jahre GEWL* Lenovo ThinkCentre M720q Tiny i5 8Gen 8GB 160GB HDD 2.5' wi10](https://www.ebay.de/itm/117550518639?_skw=ThinkCentre+M720q&hash=item1b5e8e916f:g:HGAAAeSws-Fq2glg) | dealo24_de | ok |
 | **€193,00** | €167,91 | — | Gebraucht | [*3Jahre GEWL* Lenovo ThinkCentre M720q Tiny i3 8Gen 8GB 240GB SSD 2.5' W11P](https://www.ebay.de/itm/117480422677?_skw=ThinkCentre+M720q&hash=item1b5a60fd15:g:LToAAeSwtPVq2eZT) | dealo24_de | ok |
 | **€194,69** | €169,38 | — | Used | [lenovo thinkcentre m720q tiny Desktop i5 8th Gen 256GB SSD 8GB RAM Win 10 PRO](https://www.ebay.de/itm/255872209349?_skw=ThinkCentre+M720q&hash=item3b932c11c5:g:ahQAAOSwMFdjlMtL) | mr_r0b0t | ok · was €186,85 on 2026-09-08 |
+| **€199,00** | €173,13 | — | Gebraucht | [Mini PC Lenovo ThinkCentre M720q Tiny i5-8400T 1,7Ghz 16GB M720 optische Mängel](https://www.ebay.de/itm/257888030845?_skw=ThinkCentre+M720q&hash=item3c0b53107d:g:f-AAAeSw5SdrFaF8) | darya-international | ok |
 | **€199,00** | €173,13 | — | Gebraucht | [*3Jahre GEWL* Lenovo ThinkCentre M720q Tiny i3 9Gen 8GB 240GB SSD 2.5' W11H](https://www.ebay.de/itm/117480425935?_skw=ThinkCentre+M720q&hash=item1b5a6109cf:g:Ii8AAeSwFyVq2edq) | dealo24_de | ok |
 | **€200,00** | €174,00 | — | Gebraucht | [*3Jahre GEWL* Lenovo ThinkCentre M720q Tiny i3 8Gen 16GB 160GB HDD 2.5' wi10](https://www.ebay.de/itm/128150347745?_skw=ThinkCentre+M720q&hash=item1dd65b1fe1:g:e6QAAeSwHddq2gk-) | dealo24_de | ok |
 | **€200,00** | €174,00 | — | Gebraucht | [*3Jahre GEWL* Lenovo ThinkCentre M720q Tiny i5 8Gen 8GB 240GB SSD 2.5' wi10](https://www.ebay.de/itm/128225300394?_skw=ThinkCentre+M720q&hash=item1ddad2cfaa:g:mxoAAeSw2I9q2eag) | dealo24_de | ok |
@@ -967,11 +971,12 @@ _Window €160–314 · median **€209,50** · cheapest **€166,00** · 8 at/n
 
 ## ThinkCentre M920q (50 items)
 
-_Window €227–448 · median **€299,50** · cheapest **€237,00** · 7 at/near buy-low · 30d €274,95→€299,50 (30d)_
+_Window €228–448 · median **€299,00** · cheapest **€237,00** · 8 at/near buy-low · 30d €274,95→€299,00 (30d)_
 
 | Price | Net (−13 %) | €/GB | Condition | Title | Seller | Note |
 |---|---|---|---|---|---|---|
 | **€237,00** | €206,19 | — | Gebraucht | [*3Jahre GEWL* Lenovo ThinkCentre M920q Tiny i3 8Gen 8GB 240GB SSD wi10 RX560](https://www.ebay.de/itm/128213893208?_skw=ThinkCentre+M920q&hash=item1dda24c058:g:h~oAAeSwLetrBVlu) | dealo24_de | 🔥 at/near buy-low target |
+| **€250,00** | €217,50 | — | Gebraucht | [Lenovo ThinkCentre M920q Tiny / Core i5-8500T 2.1GHz / 16 GB / 256 GB + 1 TB](https://www.ebay.de/itm/267865421083?_skw=ThinkCentre+M920q&hash=item3e5e05f51b:g:8JcAAeSw4qBrA0QR) | gordons_edv | 🔥 at/near buy-low target |
 | **€250,00** | €217,50 | — | Gebraucht | [Lenovo ThinkCentre M920q,Mini-PC,Win 11P, Intel Core i5-8500T 8GB RAM 256GB SSD](https://www.ebay.de/itm/227629756494?_skw=ThinkCentre+M920q&hash=item34ffca704e:g:kdEAAeSwihprBWac) | billy300fps | 🔥 at/near buy-low target |
 | **€252,00** | €219,24 | — | Gebraucht | [*3Jahre GEWL* Lenovo ThinkCentre M920q Tiny i3 8Gen 8GB 240GB SSD W11H RX560](https://www.ebay.de/itm/128213893145?_skw=ThinkCentre+M920q&hash=item1dda24c019:g:kwQAAeSwcQxrBVlm) | dealo24_de | 🔥 at/near buy-low target |
 | **€254,00** | €220,98 | — | Gebraucht | [*3Jahre GEWL* Lenovo ThinkCentre M920q Tiny i3 9Gen 8GB 240GB SSD wi10 RX560](https://www.ebay.de/itm/117539543182?_skw=ThinkCentre+M920q&hash=item1b5de7188e:g:mhUAAeSwEalrBVrQ) | dealo24_de | 🔥 at/near buy-low target |
@@ -1007,7 +1012,6 @@ _Window €227–448 · median **€299,50** · cheapest **€237,00** · 7 at/n
 | **€323,00** | €281,01 | — | Gebraucht | [*3Jahre GEWL* Lenovo ThinkCentre M920q Tiny i3 9Gen 8GB 480GB SSD wi10 RX560](https://www.ebay.de/itm/128213900552?_skw=ThinkCentre+M920q&hash=item1dda24dd08:g:gvsAAeSwDP1rBVrk) | dealo24_de | ok |
 | **€324,00** | €281,88 | — | Gebraucht | [*3Jahre GEWL* Lenovo ThinkCentre M920q Tiny i3 9Gen 16GB 240GB SSD W11P RX560](https://www.ebay.de/itm/117539542547?_skw=ThinkCentre+M920q&hash=item1b5de71613:g:jIUAAeSwcUFrBVqJ) | dealo24_de | ok |
 | **€329,00** | €286,23 | — | Gebraucht | [Lenovo ThinkCentre M920q](https://www.ebay.de/itm/267837304861?_skw=ThinkCentre+M920q&hash=item3e5c58f01d:g:Q3IAAeSwkqhq9al~) | kennasek | ok |
-| **€329,00** | €286,23 | — | Gebraucht | [Lenovo ThinkCentre M920q Tiny Core i7 8700T 3,2GHz, 6-Core, 16GB, 240GB, Win11](https://www.ebay.de/itm/126748482699?_skw=ThinkCentre+M920q&hash=item1d82cc5c8b:g:h~wAAeSw4aJrB18N) | dec_decadi | ok |
 | **€329,00** | €286,23 | — | Gebraucht | [Lenovo ThinkCentre M920Q i7-8700 16GB 256GB NVMe SSD WIN 11 MINI-PC](https://www.ebay.de/itm/147292180605?_skw=ThinkCentre+M920q&hash=item224b4c507d:g:VcoAAOSwE1NlpjfI) | notebook-pro | ok · was €333,00 on 2026-09-23 |
 | **€330,00** | €287,10 | — | Gebraucht | [*3Jahre GEWL* Lenovo ThinkCentre M920q Tiny i5 8Gen 16GB 240GB SSD W11H RX560](https://www.ebay.de/itm/128231105124?_skw=ThinkCentre+M920q&hash=item1ddb2b6264:g:zjQAAeSwGatrEVHQ) | dealo24_de | ok |
 | **€331,00** | €287,97 | — | Gebraucht | [*3Jahre GEWL* Lenovo ThinkCentre M920q Tiny i5 9Gen 16GB 240GB SSD wi10 RX560](https://www.ebay.de/itm/128213901064?_skw=ThinkCentre+M920q&hash=item1dda24df08:g:j4QAAeSwUiRrBVsK) | dealo24_de | ok |
@@ -1024,7 +1028,7 @@ _Window €227–448 · median **€299,50** · cheapest **€237,00** · 7 at/n
 
 ## X99 Mainboard (50 items)
 
-_Window €151–287 · median **€199,00** · cheapest **€155,00** · 6 at/near buy-low · 30d €188,95→€199,00 (30d)_
+_Window €151–288 · median **€199,00** · cheapest **€155,00** · 6 at/near buy-low · 30d €187,27→€199,00 (30d)_
 
 | Price | Net (−13 %) | €/GB | Condition | Title | Seller | Note |
 |---|---|---|---|---|---|---|
@@ -1032,8 +1036,8 @@ _Window €151–287 · median **€199,00** · cheapest **€155,00** · 6 at/n
 | **€159,00** | €138,33 | — | Gebraucht | [Asus X99-A Mainboard Sockel 2011-3 ATX  DDR4 SATA 6Gb/s, USB 3.0, PCIe 3.0, M.2](https://www.ebay.de/itm/860079440718?_skw=X99+Mainboard&hash=itemc840bac34e:g:nUkAAeSwYsZq5gWi) | avrora_1984 | 🔥 at/near buy-low target · was €169,00 on 2026-11-01 |
 | **€159,00** | €138,33 | — | Gebraucht | [MSI X99A GODLIKE + Intel i7-6850K + be quiet! Dark Rock 3 (CPU perf issue)](https://www.ebay.de/itm/168274812263?_skw=X99+Mainboard&hash=item272df5dd67:g:eXkAAeSw0z9pyx9H) | ahmedyk | 🔥 at/near buy-low target |
 | **€160,72** | €139,83 | — | Gebraucht | [MSI X99A SLI PLUS MS-7885 Ver. 1.1 DDR4 ATX Mainboard LGA 2011-3 + I/O Shield](https://www.ebay.de/itm/306589261534?_skw=X99+Mainboard&hash=item476224dede:g:hrgAAeSwstBpDfPx) | d-jane2011 | 🔥 at/near buy-low target |
-| **€163,28** | €142,05 | — | Gebraucht | [ASUS X99-A: LGA2011-3 X99 ATX DDR4 Unterstützt ECC/REG RAM](https://www.ebay.de/itm/820324891654?_skw=X99+Mainboard&hash=itembeff2c7c06:g:kSUAAeSwUtlrAyE~) | clnplus | 🔥 at/near buy-low target |
 | **€163,90** | €142,59 | — | Gebraucht | [MSI X99A SLI Plus X99 Intel X99 Mainboard ATX Sockel 2011-3 TEILDEFEKT   #327282](https://www.ebay.de/itm/117488908664?_skw=X99+Mainboard&hash=item1b5ae27978:g:QUcAAeSw339q37u4) | computer-store-berlin | 🔥 at/near buy-low target · was €139,00 on 2026-10-27 |
+| **€165,42** | €143,92 | — | Gebraucht | [ASUS X99-A: LGA2011-3 X99 ATX DDR4 Unterstützt ECC/REG RAM](https://www.ebay.de/itm/820324891654?_skw=X99+Mainboard&hash=itembeff2c7c06:g:jhsAAeSw039q7fJm) | clnplus | 🔥 at/near buy-low target |
 | **€173,92** | €151,31 | — | Gebraucht | [Gigabyte GA-X99-UD4 + E5-2630V4: LGA2011-3 X99 ATX DDR4 Unterstützt ECC/REG RAM](https://www.ebay.de/itm/358791678489?_skw=X99+Mainboard&hash=item5389a68a19:g:FRAAAeSwiclrAyvI) | clnplus | ok |
 | **€175,00** | €152,25 | — | Gebraucht | [Gigabyte GA-X99-UD4 Intel X99 Mainboard ATX Sockel 2011-3  + Verpackung](https://www.ebay.de/itm/357880044129?_skw=X99+Mainboard&hash=item5353501a61:g:VtMAAeSwLdVpEKlK) | flojg-33 | ok |
 | **€179,00** | €155,73 | — | Gebraucht | [ASRock X99E-ITX/ac Mini-ITX Top Zustand](https://www.ebay.de/itm/117347255092?_skw=X99+Mainboard&hash=item1b52710334:g:3cAAAeSwQGhqdyUQ) | derdelidder | ok · was €189,00 on 2026-10-09 |
@@ -1049,13 +1053,13 @@ _Window €151–287 · median **€199,00** · cheapest **€155,00** · 6 at/n
 | **€189,99** | €165,29 | — | Gebraucht | [Asus X99-A II Mainboard (Sockel LGA2011-3; Broadwell-E; 8 DDR4 Slots; inkl. OVP)](https://www.ebay.de/itm/407405899963?_skw=X99+Mainboard&hash=item5edb48b0bb:g:lM8AAeSwKJ5q9e37) | ms4323 | ok |
 | **€190,00** | €165,30 | — | Gebraucht | [MSI x99a Raider (2011-3) + i7 CPU + Kühler](https://www.ebay.de/itm/156180734930?_skw=X99+Mainboard&hash=item245d18e3d2:g:hY4AAOSwGlFmKMd4) | x-2-3-1 | ok |
 | **€191,64** | €166,73 | — | Gebraucht | [Dell Alienware Area 51 R2 LGA 2011-3 DDR4 ATX Desktop Motherboard XJKKD](https://www.ebay.de/itm/800972041804?_skw=X99+Mainboard&hash=itemba7da76e4c:g:PIoAAeSwM0NqqDn0) | trreusegroup | ok |
-| **€192,00** | €167,04 | — | Gebraucht | [Asus Intel X99-S Socket 2011-3 Native chipset X99 DDR4 workstaion motherboard](https://www.ebay.de/itm/365655083320?_skw=X99+Mainboard&hash=item5522bdc938:g:zrcAAOSwjkpmTwkf) | quark32 | ok |
 | **€192,00** | €167,04 | — | Gebraucht | [Asus Intel  X99-S Socket 2011-3 Native chipset X99 DDR4 workstaion motherboard](https://www.ebay.de/itm/176388156309?_skw=X99+Mainboard&hash=item29118dab95:g:cUYAAOSwDndmTG8g) | zepenl-0 | ok |
+| **€192,00** | €167,04 | — | Gebraucht | [Asus Intel X99-S Socket 2011-3 Native chipset X99 DDR4 workstaion motherboard](https://www.ebay.de/itm/365655083320?_skw=X99+Mainboard&hash=item5522bdc938:g:zrcAAOSwjkpmTwkf) | quark32 | ok |
 | **€195,00** | €169,65 | — | Gebraucht | [MSI X99S Mpower 7885-012R Intel X99 ATX Mainboard Sockel LGA 2011-3 LM mit Proze](https://www.ebay.de/itm/267608205171?_skw=X99+Mainboard&hash=item3e4eb12773:g:TNIAAeSwPsRptwki) | markt73079 | ok |
-| **€199,00** | €173,13 | — | Gebraucht | [Supermicro X10DRI-T4+ dual X99V3 V4 Server Motherboard C612 four port 10 Gigabit](https://www.ebay.de/itm/365654063774?_skw=X99+Mainboard&hash=item5522ae3a9e:g:XzcAAOSwZSNkWLY~) | quark32 | ok |
 | **€199,00** | €173,13 | — | Gebraucht | [ASRock Fatal1ty X99M Killer/3.1 Motherboard M-ATX Intel X99 LGA2011-3 CORE XEON](https://www.ebay.de/itm/116557772776?_skw=X99+Mainboard&hash=item1b236277e8:g:eNgAAOSwnHBn-i7S) | newdisk | ok |
 | **€199,00** | €173,13 | — | Gebraucht | [ASRock Fatal1ty X99M Killer/3.1 Motherboard M-ATX Intel X99 LGA2011-3 CORE XEON](https://www.ebay.de/itm/176578997600?_skw=X99+Mainboard&hash=item291cedad60:g:5yUAAOSw4l5m5V-8) | zepenl-0 | ok |
 | **€199,00** | €173,13 | — | Gebraucht | [Ultramicro X10DRI-T4+dual X99V3 V4 server motherboard C612 four port 10 Gigabit](https://www.ebay.de/itm/286673469858?_skw=X99+Mainboard&hash=item42bf1201a2:g:MDYAAOSwQ3hkWfVP) | ruixiu | ok |
+| **€199,00** | €173,13 | — | Gebraucht | [Supermicro X10DRI-T4+ dual X99V3 V4 Server Motherboard C612 four port 10 Gigabit](https://www.ebay.de/itm/365654063774?_skw=X99+Mainboard&hash=item5522ae3a9e:g:XzcAAOSwZSNkWLY~) | quark32 | ok |
 | **€199,14** | €173,25 | — | Gebraucht | [ASROCK X99 TAICHI: LGA2011-3 X99 ATX DDR4 Dual LAN WI-FI unterstützt ECC/REG RAM](https://www.ebay.de/itm/358685896882?_skw=X99+Mainboard&hash=item53835870b2:g:pUMAAeSwgxhqKLWq) | clnplus | ok · was €197,79 on 2026-11-06 |
 | **€200,00** | €174,00 | — | Gebraucht | [5x lot ASUS Z10PA-U8 Mainboard X99 C612 \| LGA 2011-3 DDR4 Posten - 19% MwST.](https://www.ebay.de/itm/398237710329?_skw=X99+Mainboard&hash=item5cb8d137f9:g:Z4UAAeSwlONpzQG1) | hardwareparts24 | ok |
 | **€201,99** | €175,73 | — | Gebraucht | [Aufrüstkit X99 Intel 14x bis 3,3 GHz bis 128GB DDR4 Mainboard + CPU + RAM](https://www.ebay.de/itm/355808212393?_skw=X99+Mainboard&hash=item52d7d275a9:g:F3EAAeSwXghrDYiR) | alpha.gmbh | ok |
@@ -1068,8 +1072,8 @@ _Window €151–287 · median **€199,00** · cheapest **€155,00** · 6 at/n
 | **€229,00** | €199,23 | — | Gebraucht | [ASUS X99-DELUXE II Motherboard Intel X99 LGA 2011-V3 DDR4 M.2 ATX crossfire sli](https://www.ebay.de/itm/127804065147?_skw=X99+Mainboard&hash=item1dc1b7457b:g:448AAeSwRiNp2hKi) | newdisk | ok |
 | **€229,00** | €199,23 | — | Gebraucht | [ASUS X99-DELUXE II Motherboard Intel X99 LGA 2011-V3 DDR4 M.2 ATX crossfire sli](https://www.ebay.de/itm/364216042444?_skw=X99+Mainboard&hash=item54ccf7c3cc:g:xKIAAOSwb~FkNlvi) | quark_12 | ok |
 | **€229,00** | €199,23 | — | Gebraucht | [ASUS X99-A II Intel X99 ATX Mainboard Sockel LGA 2011-3 (#4869)](https://www.ebay.de/itm/166765240557?_skw=X99+Mainboard&hash=item26d3fba0ed:g:Ub0AAOSwz3doBzV9) | hardware_galaxy | ok |
-| **€230,00** | €200,10 | — | Gebraucht | [ASUS Z10PA-U8 Motherboard LGA2011-3  XEON E5-1600 2600 v4 v3 x99 ATX-MB DDR4](https://www.ebay.de/itm/365655196775?_skw=X99+Mainboard&hash=item5522bf8467:g:lSMAAOSwhp9kZKyB) | quark32 | ok |
 | **€230,00** | €200,10 | — | Gebraucht | [ASRock Fatal1ty X99 Professional ATX LGA2011-3 DDR4 8DIMM SLI M.2](https://www.ebay.de/itm/960238244147?_skw=X99+Mainboard&hash=itemdf92a8d133:g:lMoAAeSwHC1rBW28) | darkpunchezz-1 | ok |
+| **€230,00** | €200,10 | — | Gebraucht | [ASUS Z10PA-U8 Motherboard LGA2011-3  XEON E5-1600 2600 v4 v3 x99 ATX-MB DDR4](https://www.ebay.de/itm/365655196775?_skw=X99+Mainboard&hash=item5522bf8467:g:lSMAAOSwhp9kZKyB) | quark32 | ok |
 | **€234,06** | €203,63 | — | Gebraucht | [ASUS X99-DELUXE II Mainboard Intel X99 LGA 2011-V3 DDR4 M.2 ATX crossfire sli](https://www.ebay.de/itm/398025266732?_skw=X99+Mainboard&hash=item5cac27962c:g:D8AAAeSwfN5qISSH) | yiermei | ok |
 | **€235,00** | €204,45 | — | Gebraucht | [ASUS Z10PA-U8 LGA2011-3  XEON E5-1600 2600 v4 v3 x99 Intel C612 ATX-MB DDR4](https://www.ebay.de/itm/286641956775?_skw=X99+Mainboard&hash=item42bd3127a7:g:1KsAAOSw3tVnLHyy) | ruixiu | ok |
 | **€239,00** | €207,93 | — | Gebraucht | [Asus ROG STRIX X99 GAMING lga2011-3 A-motherboard e3 e5-2699 v3v4 CrossFireX sli](https://www.ebay.de/itm/176571968664?_skw=X99+Mainboard&hash=item291c826c98:g:XgAAAOSwphFm4sHt) | zepenl-0 | ok |
@@ -1077,11 +1081,11 @@ _Window €151–287 · median **€199,00** · cheapest **€155,00** · 6 at/n
 | **€239,00** | €207,93 | — | Gebraucht | [ASUS ROG RAMPAGE V EDITION 10 Motherboard Intel X99 LGA 2011-V3 DDR4 M.2 E-ATX](https://www.ebay.de/itm/147696781637?_skw=X99+Mainboard&hash=item22636a0945:g:gkcAAeSwAFRpqkJn) | bloodgin_20 | ok |
 | **€239,00** | €207,93 | — | Gebraucht | [ASUS X99-DELUXE Motherboard ATX Intel X99 LGA2011-3 DDR4 64GB SATA3 M.2 SPDIF](https://www.ebay.de/itm/286682880894?_skw=X99+Mainboard&hash=item42bfa19b7e:g:g6IAAOSw-r5mVDAW) | ruixiu | ok |
 | **€239,00** | €207,93 | — | Gebraucht | [ASUS X99-DELUXE Motherboard ATX Intel X99 LGA2011-3 DDR4 64GB SATA3 M.2 SPDIF](https://www.ebay.de/itm/127213857445?_skw=X99+Mainboard&hash=item1d9e896aa5:g:u6YAAeSwMCJoZlpf) | newdisk | ok |
-| **€239,00** | €207,93 | — | Gebraucht | [ASUS ROG RAMPAGE V EDITION 10 Motherboard Intel X99 LGA 2011-V3 DDR4 M.2 E-ATX](https://www.ebay.de/itm/397680565403?_skw=X99+Mainboard&hash=item5c979bdc9b:g:gkcAAeSwAFRpqkJn) | yiermei | ok |
+| **€240,64** | €209,36 | — | Gebraucht | [ASUS X99-DELUXE Motherboard ATX Intel X99 LGA2011-3 DDR4 64GB SATA3 M.2 SPDIF](https://www.ebay.de/itm/396417059042?_skw=X99+Mainboard&hash=item5c4c4c48e2:g:mskAAOSwlgxnXS~m) | yiermei | ok |
 
 ## Xeon E5-2690v4 (7 items)
 
-_Window €41–78 · median **€50,19** · cheapest **€47,59** · 0 at/near buy-low · 30d €50,19→€50,19 (30d)_
+_Window €41–78 · median **€50,19** · cheapest **€47,59** · 0 at/near buy-low · 30d €51,70→€50,19 (30d)_
 
 | Price | Net (−13 %) | €/GB | Condition | Title | Seller | Note |
 |---|---|---|---|---|---|---|
