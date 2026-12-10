@@ -2,13 +2,13 @@
   {
     "query": "AMD Ryzen AI Max 395 (Strix Halo)",
     "file": "AMD-Ryzen-AI-Max-395-Strix-Halo.csv",
-    "rows": 1,
+    "rows": 2,
     "capacity_gb": null
   },
   {
     "query": "DDR4 RDIMM 32GB",
     "file": "DDR4-RDIMM-32GB.csv",
-    "rows": 41,
+    "rows": 42,
     "capacity_gb": 32
   },
   {
@@ -62,7 +62,7 @@
   {
     "query": "HP Z8 G4 Workstation",
     "file": "HP-Z8-G4-Workstation.csv",
-    "rows": 10,
+    "rows": 4,
     "capacity_gb": null
   },
   {
@@ -74,7 +74,7 @@
   {
     "query": "Mac Studio Ultra",
     "file": "Mac-Studio-Ultra.csv",
-    "rows": 14,
+    "rows": 15,
     "capacity_gb": null
   },
   {
@@ -98,7 +98,7 @@
   {
     "query": "RTX 3090",
     "file": "RTX-3090.csv",
-    "rows": 48,
+    "rows": 46,
     "capacity_gb": 24
   },
   {
@@ -110,7 +110,7 @@
   {
     "query": "RTX 4060 Ti 16GB",
     "file": "RTX-4060-Ti-16GB.csv",
-    "rows": 10,
+    "rows": 11,
     "capacity_gb": 16
   },
   {
@@ -122,13 +122,13 @@
   {
     "query": "RTX 4080 Super",
     "file": "RTX-4080-Super.csv",
-    "rows": 19,
+    "rows": 20,
     "capacity_gb": 16
   },
   {
     "query": "RTX 5060",
     "file": "RTX-5060.csv",
-    "rows": 9,
+    "rows": 5,
     "capacity_gb": 16
   },
   {
@@ -152,7 +152,7 @@
   {
     "query": "ThinkCentre M720q",
     "file": "ThinkCentre-M720q.csv",
-    "rows": 49,
+    "rows": 50,
     "capacity_gb": null
   },
   {
@@ -170,7 +170,7 @@
   {
     "query": "Xeon E5-2690v4",
     "file": "Xeon-E5-2690v4.csv",
-    "rows": 7,
+    "rows": 8,
     "capacity_gb": null
   }
 ]
