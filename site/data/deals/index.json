@@ -8,7 +8,7 @@
   {
     "query": "DDR4 RDIMM 32GB",
     "file": "DDR4-RDIMM-32GB.csv",
-    "rows": 42,
+    "rows": 44,
     "capacity_gb": 32
   },
   {
@@ -20,7 +20,7 @@
   {
     "query": "DDR5 32GB",
     "file": "DDR5-32GB.csv",
-    "rows": 31,
+    "rows": 34,
     "capacity_gb": 32
   },
   {
@@ -74,7 +74,7 @@
   {
     "query": "Mac Studio Ultra",
     "file": "Mac-Studio-Ultra.csv",
-    "rows": 16,
+    "rows": 14,
     "capacity_gb": null
   },
   {
@@ -86,7 +86,7 @@
   {
     "query": "Nvidia Quadro RTX",
     "file": "Nvidia-Quadro-RTX.csv",
-    "rows": 23,
+    "rows": 25,
     "capacity_gb": null
   },
   {
@@ -110,7 +110,7 @@
   {
     "query": "RTX 4060 Ti 16GB",
     "file": "RTX-4060-Ti-16GB.csv",
-    "rows": 11,
+    "rows": 10,
     "capacity_gb": 16
   },
   {
@@ -128,13 +128,13 @@
   {
     "query": "RTX 5060",
     "file": "RTX-5060.csv",
-    "rows": 5,
+    "rows": 4,
     "capacity_gb": 16
   },
   {
     "query": "RTX 5070 16GB",
     "file": "RTX-5070-16GB.csv",
-    "rows": 13,
+    "rows": 16,
     "capacity_gb": 16
   },
   {
