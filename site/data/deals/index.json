@@ -2,13 +2,13 @@
   {
     "query": "DDR4 RDIMM 32GB",
     "file": "DDR4-RDIMM-32GB.csv",
-    "rows": 37,
+    "rows": 42,
     "capacity_gb": 32
   },
   {
     "query": "DDR4 RDIMM 64GB",
     "file": "DDR4-RDIMM-64GB.csv",
-    "rows": 45,
+    "rows": 47,
     "capacity_gb": 64
   },
   {
@@ -32,7 +32,7 @@
   {
     "query": "EliteDesk 800 G4 Mini",
     "file": "EliteDesk-800-G4-Mini.csv",
-    "rows": 23,
+    "rows": 22,
     "capacity_gb": null
   },
   {
@@ -56,7 +56,7 @@
   {
     "query": "HP Z8 G4 Workstation",
     "file": "HP-Z8-G4-Workstation.csv",
-    "rows": 3,
+    "rows": 4,
     "capacity_gb": null
   },
   {
@@ -68,19 +68,19 @@
   {
     "query": "Mac Studio Ultra",
     "file": "Mac-Studio-Ultra.csv",
-    "rows": 14,
+    "rows": 9,
     "capacity_gb": null
   },
   {
     "query": "NVMe SSD 2TB",
     "file": "NVMe-SSD-2TB.csv",
-    "rows": 49,
+    "rows": 50,
     "capacity_gb": null
   },
   {
     "query": "Nvidia Quadro RTX",
     "file": "Nvidia-Quadro-RTX.csv",
-    "rows": 25,
+    "rows": 24,
     "capacity_gb": null
   },
   {
@@ -104,7 +104,7 @@
   {
     "query": "RTX 4060 Ti 16GB",
     "file": "RTX-4060-Ti-16GB.csv",
-    "rows": 12,
+    "rows": 11,
     "capacity_gb": 16
   },
   {
@@ -122,19 +122,19 @@
   {
     "query": "RTX 5060",
     "file": "RTX-5060.csv",
-    "rows": 5,
+    "rows": 6,
     "capacity_gb": 16
   },
   {
     "query": "RTX 5070 16GB",
     "file": "RTX-5070-16GB.csv",
-    "rows": 17,
+    "rows": 13,
     "capacity_gb": 16
   },
   {
     "query": "Tesla P40",
     "file": "Tesla-P40.csv",
-    "rows": 42,
+    "rows": 41,
     "capacity_gb": 24
   },
   {
@@ -158,13 +158,13 @@
   {
     "query": "X99 Mainboard",
     "file": "X99-Mainboard.csv",
-    "rows": 48,
+    "rows": 49,
     "capacity_gb": null
   },
   {
     "query": "Xeon E5-2690v4",
     "file": "Xeon-E5-2690v4.csv",
-    "rows": 9,
+    "rows": 10,
     "capacity_gb": null
   }
 ]
