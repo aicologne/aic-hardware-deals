@@ -20,7 +20,7 @@
   {
     "query": "DDR5 32GB",
     "file": "DDR5-32GB.csv",
-    "rows": 31,
+    "rows": 30,
     "capacity_gb": 32
   },
   {
@@ -44,7 +44,7 @@
   {
     "query": "EliteDesk 800 G5 Mini",
     "file": "EliteDesk-800-G5-Mini.csv",
-    "rows": 12,
+    "rows": 14,
     "capacity_gb": null
   },
   {
@@ -62,7 +62,7 @@
   {
     "query": "HP Z8 G4 Workstation",
     "file": "HP-Z8-G4-Workstation.csv",
-    "rows": 4,
+    "rows": 8,
     "capacity_gb": null
   },
   {
@@ -86,13 +86,13 @@
   {
     "query": "Nvidia Quadro RTX",
     "file": "Nvidia-Quadro-RTX.csv",
-    "rows": 25,
+    "rows": 22,
     "capacity_gb": null
   },
   {
     "query": "OptiPlex 3070 Micro",
     "file": "OptiPlex-3070-Micro.csv",
-    "rows": 16,
+    "rows": 15,
     "capacity_gb": null
   },
   {
@@ -110,7 +110,7 @@
   {
     "query": "RTX 4060 Ti 16GB",
     "file": "RTX-4060-Ti-16GB.csv",
-    "rows": 3,
+    "rows": 2,
     "capacity_gb": 16
   },
   {
@@ -122,25 +122,25 @@
   {
     "query": "RTX 4080 Super",
     "file": "RTX-4080-Super.csv",
-    "rows": 14,
+    "rows": 17,
     "capacity_gb": 16
   },
   {
     "query": "RTX 5060",
     "file": "RTX-5060.csv",
-    "rows": 5,
+    "rows": 6,
     "capacity_gb": 16
   },
   {
     "query": "RTX 5070 16GB",
     "file": "RTX-5070-16GB.csv",
-    "rows": 15,
+    "rows": 16,
     "capacity_gb": 16
   },
   {
     "query": "Tesla P40",
     "file": "Tesla-P40.csv",
-    "rows": 35,
+    "rows": 36,
     "capacity_gb": 24
   },
   {
