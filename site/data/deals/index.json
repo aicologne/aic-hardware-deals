@@ -2,13 +2,13 @@
   {
     "query": "AMD Ryzen AI Max 395 (Strix Halo)",
     "file": "AMD-Ryzen-AI-Max-395-Strix-Halo.csv",
-    "rows": 2,
+    "rows": 1,
     "capacity_gb": null
   },
   {
     "query": "DDR4 RDIMM 32GB",
     "file": "DDR4-RDIMM-32GB.csv",
-    "rows": 38,
+    "rows": 39,
     "capacity_gb": 32
   },
   {
@@ -20,7 +20,7 @@
   {
     "query": "DDR5 32GB",
     "file": "DDR5-32GB.csv",
-    "rows": 45,
+    "rows": 47,
     "capacity_gb": 32
   },
   {
@@ -62,7 +62,7 @@
   {
     "query": "HP Z8 G4 Workstation",
     "file": "HP-Z8-G4-Workstation.csv",
-    "rows": 9,
+    "rows": 10,
     "capacity_gb": null
   },
   {
@@ -86,7 +86,7 @@
   {
     "query": "Nvidia Quadro RTX",
     "file": "Nvidia-Quadro-RTX.csv",
-    "rows": 23,
+    "rows": 24,
     "capacity_gb": null
   },
   {
@@ -104,7 +104,7 @@
   {
     "query": "RTX 3090 Ti",
     "file": "RTX-3090-Ti.csv",
-    "rows": 7,
+    "rows": 9,
     "capacity_gb": 24
   },
   {
@@ -116,7 +116,7 @@
   {
     "query": "RTX 4070 Ti Super",
     "file": "RTX-4070-Ti-Super.csv",
-    "rows": 9,
+    "rows": 10,
     "capacity_gb": 16
   },
   {
@@ -128,7 +128,7 @@
   {
     "query": "RTX 5060",
     "file": "RTX-5060.csv",
-    "rows": 7,
+    "rows": 6,
     "capacity_gb": 16
   },
   {
@@ -140,13 +140,13 @@
   {
     "query": "Tesla P40",
     "file": "Tesla-P40.csv",
-    "rows": 36,
+    "rows": 38,
     "capacity_gb": 24
   },
   {
     "query": "Tesla T4",
     "file": "Tesla-T4.csv",
-    "rows": 19,
+    "rows": 21,
     "capacity_gb": 16
   },
   {
@@ -164,13 +164,13 @@
   {
     "query": "X99 Mainboard",
     "file": "X99-Mainboard.csv",
-    "rows": 48,
+    "rows": 47,
     "capacity_gb": null
   },
   {
     "query": "Xeon E5-2690v4",
     "file": "Xeon-E5-2690v4.csv",
-    "rows": 12,
+    "rows": 13,
     "capacity_gb": null
   }
 ]
